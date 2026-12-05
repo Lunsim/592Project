@@ -12,7 +12,7 @@ Switches (each experiment in EXPERIMENTS.md changes exactly one against a named 
                                             or KG facts for the diagnoses of the retrieved cases (R3)
   --retriever   dense | tfidf               case retriever: MedRAG's embedding, or TF-IDF on Case Text (R1)
   --case-select nearest | distinct          top-k cases, or best case per distinct diagnosis (R2)
-  --case-k      1 | 3                       number of retrieved cases in the prompt (Step C2)
+    --case-k      K                           number of retrieved cases in the prompt
   --case-use    plain | compare             MedRAG's wording, or "compare the patient with each case" (Step C2)
   --kg          original | repaired         MedRAG's KG, or the repaired KG (Step B; see src/kg.py)
   --kg-retriever medrag | profile | whole | symptom   default: medrag for original, profile for repaired

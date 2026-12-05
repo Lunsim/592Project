@@ -62,5 +62,16 @@ python3 src/run.py --system {llm,rag,medrag} --split {dev,balanced} [switches]
 python3 -c "import sys; sys.path.insert(0,'src'); import evaluate; print(evaluate.summarize('dev', reference='medrag_fixed'))"
 ```
 
+Run the TF-IDF top-5 Naive RAG comparison on the dev split (five nearest cases, no KG):
+
+```
+python3 src/run.py --system rag --prompt fixed --split dev --retriever tfidf --case-k 5 --case-use compare
+```
+
+The retrieval-depth ablation evaluates K=1, 3, 5, and 10 with the same prompt,
+retriever, split, and comparison instruction. Append `--dry-run` to verify prompt
+construction without API calls. Results are saved under `results/dev/` and can be
+resumed from cached predictions.
+
 Runs are resumable and cached. Reproduce the milestone with `milestone/run_milestone.sh`
 (no API calls while `results/milestone/` is present).

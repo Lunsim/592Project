@@ -80,6 +80,15 @@ We first compare retrievers by **how often they find the true disease** (hit@1, 
 
 **Only if A1 shows case retrieval is a big bottleneck:** C2 = give the top-3 retrieved cases and ask the model to compare them with the patient. (1 run, optional)
 
+**Retrieval-depth ablation:** hold the fixed prompt, TF-IDF retriever, dev split,
+and case-comparison instruction constant; vary only K across 1, 3, 5, and 10.
+All four runs completed on the 551-case dev split. L3 accuracy was 87.84%,
+89.47%, 90.38%, and 90.93%, respectively. Average prompt-plus-completion tokens
+per case were 2,356, 2,926, 3,477, and 4,861. Each run significantly exceeded
+MedRAG on paired L3 accuracy (McNemar p < 0.001). The increase from top-5 to
+top-10 was not significant (p = 0.607), despite the higher token cost; top-5 is
+the practical default based on this dev-set trade-off.
+
 ### Step D: Check the improvement is real
 
 | Check | Why | Runs |
@@ -128,7 +137,7 @@ This is the proposal's "hybrid retrieval and reranking" item.
 | Step A: oracles | 2 |
 | Steps B and C: improvements | 2 (+1 optional) |
 | Step D: compute check and held-out | 5 |
-| **Total** | **12–13 runs**, about 10 min each |
+| **Total** | **15–16 runs**, about 10 min each (including optional runs and the retrieval-depth ablation) |
 
 Each run with API calls is confirmed with the user first.
 

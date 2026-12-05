@@ -2,6 +2,7 @@
 .env
 # local / OS
 .DS_Store
+.venv/
 __pycache__/
 *.pyc
 # LLM and embedding caches (large; regenerated on demand)
