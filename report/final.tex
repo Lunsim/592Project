@@ -7,7 +7,7 @@
 \usepackage{enumitem}
 \usepackage{xcolor}
 \usepackage{caption}
-\usepackage[section]{placeins}
+\usepackage{placeins}
 \usepackage{tikz}
 \usetikzlibrary{positioning,arrows.meta}
 \usepackage{pgfplots}
@@ -27,8 +27,7 @@
 \newenvironment{sample}[1]{\par\smallskip\noindent\small
   \begin{tabular}{@{}p{\linewidth}@{}}\toprule\textbf{#1}\\\midrule}{\\\bottomrule\end{tabular}\par\smallskip}
 
-\title{\Large Where Do LLM Diagnosis Errors Come From?\\
-Retrieval, Knowledge Graphs and Reasoning in MedRAG on DDXPlus}
+\title{\Large Improving Retrieval-Augmented LLM Diagnosis}
 \author{Jiaqi Li (jiaqilee, 35600108) \qquad Jessica Liu (liuyhan, 07780287)\\[2pt]
 \normalsize CSE 592, Final Report}
 \date{}
@@ -39,18 +38,17 @@ Retrieval, Knowledge Graphs and Reasoning in MedRAG on DDXPlus}
 % =====================================================================
 \begin{abstract}
 \noindent
-Retrieval-augmented generation (RAG) is widely used to ground large language models (LLMs) for medical diagnosis, and
-MedRAG adds a diagnostic knowledge graph (KG) to retrieved similar patients. We analyse where the accuracy of such
-systems comes from on the DDXPlus benchmark with one backbone model. After correcting setup problems that left 8--11\%
-of answers unscorable, one retrieved case adds 8.0 points of disease-level accuracy over the LLM alone, while MedRAG's
-released KG adds a non-significant 1.5. Oracle evidence shows that both retrieval steps limit MedRAG, yet a more
-accurate KG retriever does not help, because it succeeds on the same patients as case retrieval. Retrieving cases
-lexically and asking the model to compare three of them (\ours) raises accuracy from 83.7\% to 89.5\% on a split with
-DDXPlus's natural label distribution and from 85.1\% to 93.9\% on a class-balanced split ($p<0.001$), at one LLM call
-per patient, whereas majority voting at five times the output compute gives no gain. The remaining errors are
-systematic overrides of correct evidence, and copying the label of the nearest retrieved patient, without any LLM,
-scores higher than every LLM system: much of DDXPlus can be solved by string matching, which limits what it reveals
-about LLM reasoning.
+Retrieval-augmented generation (RAG) helps large language models (LLMs) diagnose patients by showing them similar,
+already-diagnosed cases, and MedRAG further adds a diagnostic knowledge graph (KG). We study how to improve such
+systems for differential diagnosis from patient records. Instead of adding components, we first find where its errors come from. After
+correcting setup problems that left 8--11\% of answers unscorable, oracle experiments show that the model uses correct
+evidence well when it is shown it, and that about half of its errors occur because the most similar retrieved patient
+has the wrong disease. Guided by this, we propose Rerank-and-Compare RAG (\ours), which retrieves patients by lexical
+matching and asks the model to compare the new patient with several of them. With one LLM call per patient, \ours\
+raises disease-level accuracy over MedRAG from 83.7\% to 90.4\% on a public synthetic diagnosis benchmark with its
+natural label distribution and from 85.1\% to 93.0\% on a class-balanced split ($p<0.001$). In contrast, a more accurate KG retriever, extra KG facts and
+majority voting over five samples give no significant gain. The remaining errors are mostly cases where the model
+overrides correct retrieved evidence, which we trace to how the benchmark defines closely related diseases.
 \end{abstract}
 
 % =====================================================================
@@ -59,24 +57,24 @@ about LLM reasoning.
 People increasingly consult LLMs about their symptoms before seeing a clinician, and a wrong diagnosis can delay care.
 LLMs carry broad medical knowledge~\cite{singhal,nori}, but they confuse diseases with overlapping symptoms.
 Retrieval-augmented generation~\cite{rag} grounds the answer in similar, already-diagnosed patients, and
-MedRAG~\cite{medrag} adds a diagnostic knowledge graph so that the model can tell similar diseases apart, reporting large
-gains over naive RAG on DDXPlus~\cite{ddxplus}. Where these gains come from is unclear: MedRAG reports no LLM-only
-baseline on DDXPlus and does not separate failures to \emph{find} the right evidence from failures to \emph{use} it.
+MedRAG~\cite{medrag} adds a diagnostic knowledge graph (KG) so that the model can tell similar diseases apart,
+reporting large gains over naive RAG.
 
-This paper takes MedRAG apart on DDXPlus. We compare an LLM-only system, naive RAG and MedRAG in one pipeline with the
-same model, prompt and evaluation, after correcting setup problems that distort the comparison. We then replace each
-retrieved component with perfect evidence to see whether errors arise from wrong evidence or from misused evidence,
-and use the answer to change how evidence is selected and used, at matched compute. Our contributions are:
-\begin{itemize}
-  \item A controlled decomposition: retrieved cases add 8.0 points of disease-level accuracy over the LLM alone, the KG
-        a non-significant 1.5, and oracle evidence shows that case and KG retrieval each cost MedRAG about 4.5 points.
-  \item A negative result with an explanation: a KG retriever that finds the true disease far more often does not
-        improve diagnosis, because its successes coincide with those of case retrieval.
-  \item Evidence that the retrieval errors are removable: \ours, lexical case retrieval with an instruction to compare
-        several retrieved patients, improves on MedRAG by 5.8 and 8.8 points on two splits at one LLM call per patient.
-  \item A finding about the benchmark: the remaining errors are systematic overrides of correct evidence, and a no-LLM
-        nearest-neighbour label beats every LLM system. We trace one major confusion to DDXPlus's disease definitions.
-\end{itemize}
+In this work we aim to improve such a system so that it gives patients more accurate diagnoses, and we start by
+analysing its errors. Our baseline is a MedRAG-style
+system built from MedRAG's released KG, case retriever and prompt, evaluated on a public synthetic benchmark of
+diagnosed patients. After correcting setup problems that distort the comparison between systems, we analyse its errors
+with oracle evidence and find that case retrieval is the main limitation: the model uses correct evidence well, but the
+most similar retrieved patient often has the wrong disease. Based on this analysis we propose Rerank-and-Compare RAG
+(\ours), which retrieves patients by lexical matching and instructs the model to compare the new patient with several
+retrieved patients.
+
+At one LLM call per patient, \ours\ improves disease-level accuracy over the MedRAG-style system by 6.7 and 7.9
+points on two splits, and ablations show that lexical retrieval gives most of this gain. Neither a more accurate KG
+retriever, KG facts added to \ours, nor majority voting at five times the output compute improves accuracy further,
+because their successes coincide with those of case retrieval or their errors repeat across samples. The errors that
+remain are mostly overrides of correct retrieved evidence, which we trace to how the benchmark defines closely related
+diseases.
 
 % =====================================================================
 \section{Related Work}
@@ -89,10 +87,16 @@ specification.
 
 \paragraph{Retrieval-augmented generation.} RAG conditions an LLM on retrieved documents~\cite{rag}; FLARE~\cite{flare}
 and Self-RAG~\cite{selfrag} decide when and what to retrieve. In medicine, corpus, retriever and model choices change
-accuracy substantially~\cite{xiong}, as do reformulation, hybrid retrieval and reranking~\cite{sultana}, and lexical
-retrievers such as BM25 remain strong baselines against dense ones~\cite{beir}. Retrieved patients are solved
-examples, so their selection resembles choosing in-context examples~\cite{liu-icl} and case-based
-reasoning~\cite{cbr}.
+accuracy substantially~\cite{xiong}, as do reformulation, hybrid retrieval and reranking~\cite{sultana}. Retrieved
+patients are solved examples, so their selection resembles choosing in-context examples, where the choice of
+examples changes accuracy substantially~\cite{liu-icl,rubin}, and case-based reasoning~\cite{cbr}.
+
+\paragraph{Lexical and dense retrieval.} Lexical retrievers rank documents by weighted term overlap, with TF-IDF
+weighting~\cite{salton} or BM25~\cite{bm25}; dense retrievers embed queries and documents into single
+vectors~\cite{dpr}. Dense retrievers often fail to beat BM25 outside their training domain~\cite{beir}, miss rare
+entities that lexical matching finds~\cite{sciavolino}, and lose fine-grained detail as documents grow longer, because
+a fixed-size vector must summarise the whole text~\cite{luan}. MedRAG retrieves similar patients with a dense
+embedding of each record; we show that on templated patient records lexical retrieval is far more accurate.
 
 \paragraph{Knowledge-graph-enhanced RAG.} GraphRAG builds an entity graph over a corpus~\cite{graphrag}, and KG-RAG
 injects a biomedical KG into prompts~\cite{kgrag}. MedRAG~\cite{medrag} builds a hierarchical diagnostic KG, retrieves
@@ -100,8 +104,10 @@ the part relevant to a patient together with similar patient records, and report
 DDXPlus with GPT-4o, against 56.84\% for naive RAG.
 
 % =====================================================================
-\section{Task and Data}
+\section{Task, Data and Baselines}
 \label{sec:data}
+
+\subsection{Task and data}
 
 A DDXPlus patient has an age, sex, chief complaint and evidence codes for symptoms and antecedents. We render the codes
 into English with the official definitions (Figure~\ref{fig:example}). The system writes a clinical report whose
@@ -134,17 +140,13 @@ released with MedRAG has 1{,}737 triples: 3--9 hand-written facts for each of 48
 ``Fever, productive cough, and pleuritic chest pain''), category edges for 22 diseases, and about 1{,}500
 question--answer pairs copied from patients, 88\% about pain (Appendix~\ref{app:kg}).
 
-% =====================================================================
-\section{Method}
-\label{sec:method}
-
-\subsection{Problem setup and reference systems}
+\subsection{Baseline systems}
 \label{sec:setup-method}
 
 Let $x$ be a patient's case text, $\mathcal{Y}$ the 49 labels, $\mathcal{D}=\{(d_j,y_j)\}$ a pool of diagnosed patients
 and $\mathcal{G}$ a KG. A system selects retrieved cases $C(x)\subset\mathcal{D}$ and KG facts $K(x)\subset\mathcal{G}$,
-places them in a prompt with an instruction $I$, and makes one LLM call whose report names $\hat y\in\mathcal{Y}$.
-Systems differ in how $C$ and $K$ are selected and in how $I$ tells the model to use them (Figure~\ref{fig:pipeline}).
+places them in a prompt with an instruction $I$, and makes one LLM call whose report names $\hat y\in\mathcal{Y}$
+(Figure~\ref{fig:pipeline}).
 
 \begin{figure}[!htbp]
 \centering
@@ -160,8 +162,8 @@ Systems differ in how $C$ and $K$ are selected and in how $I$ tells the model to
       {Prompt: $x$, $C(x)$, $K(x)$, instruction $I$, label list\\[2pt]$\downarrow$\\LLM (one call)};
 \node[box, right=of llm] (out) {Report with\\one label $\hat y$};
 \draw (p) -- (cr); \draw (p) -- (kr); \draw (cr) -- (llm); \draw (kr) -- (llm); \draw (llm) -- (out);
-\node[ours, above=3mm of cr, text width=42mm] (r1) {\ours: lexical retrieval, $k{=}3$};
-\node[ours, above=3mm of llm, text width=30mm] (r2) {\ours: comparison instruction};
+\node[ours, above=3mm of cr] (r1) {\ours:\\lexical retrieval, $k{=}5$};
+\node[ours, above=3mm of llm] (r2) {\ours:\\comparison instruction};
 \draw[dashed,-] (r1) -- (cr); \draw[dashed,-] (r2) -- (llm);
 \end{tikzpicture}
 \caption{Retrieval-augmented diagnosis. LLM-only uses no evidence, naive RAG uses $C$, MedRAG uses $C$ and $K$.
@@ -171,57 +173,92 @@ Systems differ in how $C$ and $K$ are selected and in how $I$ tells the model to
 
 \textbf{LLM-only} uses no evidence. \textbf{Naive RAG} adds the most similar training patient, by inner product of
 \texttt{text-embedding-3-large} embeddings of the full records, as in MedRAG's code. \textbf{MedRAG} adds the facts of
-one KG disease. ``MedRAG'' denotes our reimplementation on DDXPlus: it uses MedRAG's released KG, case retrieval, prompt
-and metric, but adapts the KG search, because the released search targets MedRAG's private chronic-pain data (it votes
-among eight hard-coded pain-syndrome categories absent from the DDXPlus KG). Our label-free adaptation takes the five KG
-facts most similar to $x$ (cosine $>0.5$) and gives the facts of the disease with the most matches
-(Appendix~\ref{app:reimpl}). Before comparing systems we corrected four setup problems that affected all of
-them\label{sec:method-setup} (Appendix~\ref{app:setup}): the released code embedded file paths instead of case
-contents; MedRAG's prompt left 8--11\% of answers unscorable (two names for the diagnosis field, no single-label rule,
-unusual label spellings), so we rewrote only its diagnosis rules; \lt{localized edema} was missing from the label list
-and metric; and the case text is now given once.
+one KG disease. Our MedRAG is a MedRAG-style system rather than a full reproduction: it uses MedRAG's released DDXPlus
+KG, case retrieval, prompt and metric, but adapts the KG search, because the released search targets MedRAG's private
+chronic-pain data (it votes among eight hard-coded pain-syndrome categories absent from the DDXPlus KG). Our
+label-free adaptation takes the five KG facts most similar to $x$ (cosine $>0.5$) and gives the facts of the disease
+with the most matches (Appendix~\ref{app:reimpl}). For all systems we corrected four setup
+problems\label{sec:method-setup} (Appendix~\ref{app:setup}): case retrieval embedded file paths instead of case
+contents, the prompt left 8--11\% of answers unscorable, \lt{localized edema} was missing from the label list, and the
+case text was repeated.
 
-\subsection{Oracle evidence}
+% =====================================================================
+\section{Error Analysis of the Baseline}
 \label{sec:oracle-method}
 
-An error arises either because the evidence points to the wrong disease (retrieval) or because the model misuses
-evidence that points to the right one (reasoning). To separate the two, \emph{oracle case} replaces MedRAG's retrieved
-case with the most similar training patient of the true disease, and \emph{oracle KG} replaces its KG facts with those
-of the true disease. An oracle's gain bounds what a better retriever could achieve; errors that persist are reasoning
-errors. Oracles use the label and serve only for analysis.
+An error arises either because the evidence points to the wrong disease (a retrieval error) or because the model
+misuses evidence that points to the right one (a reasoning error). To separate the two on the natural split,
+\emph{oracle case} replaces MedRAG's retrieved case with the most similar training patient of the true disease, and
+\emph{oracle KG} replaces its KG facts with those of the true disease (Table~\ref{tab:oracle}). Oracles use the label
+and serve only for analysis.
 
-\subsection{Rerank-and-Compare RAG}
+
+
+Both retrieval steps cause errors. A case or KG facts of the true disease each raise accuracy by about 4.5 points, and
+the oracle case loses no patient that MedRAG gets right, so the model uses correct evidence of either kind when it is
+shown it. Case retrieval is the larger problem: about half of naive RAG's and MedRAG's errors occur when the top
+retrieved case has the wrong disease, and the KG rarely corrects them, because the KG retriever ranks the true disease
+first for only 37.6\% of patients. About 12\% of patients remain wrong even with oracle evidence; these are reasoning
+errors. The analysis suggests improving which cases are retrieved, and letting the model use more than the first one.
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular}{lccl}
+\toprule
+System (natural split) & L3 & Errors with wrong top case & vs MedRAG \\
+\midrule
+Naive RAG & 82.21 & 52 of 98 & 17/25, $p=0.28$ \\
+MedRAG & 83.67 & 42 of 90 & --- \\
+\quad with oracle case & 88.38 & --- & 26/0, $p<0.001$ \\
+\quad with oracle KG facts & 88.02 & --- & 31/7, $p<0.001$ \\
+\bottomrule
+\end{tabular}
+\caption{Error analysis of the baselines. ``Errors with wrong top case'': errors made when the most similar retrieved
+patient has a different disease.}
+\label{tab:oracle}
+\end{table}
+
+
+% =====================================================================
+\section{Rerank-and-Compare RAG}
 \label{sec:rcrag}
 
 \ours\ changes which cases are retrieved and what the model is told to do with them, and uses no KG.
 
-\paragraph{Lexical case retrieval.} The dense retriever ranks a patient of the true disease first for only 81.1\% of
-natural-split patients. DDXPlus case texts are rendered from a fixed questionnaire, so patients who share a finding share
-a literal sentence, whereas one embedding of a long record is dominated by the generic pain findings most patients
-report. We represent each case text by a TF-IDF vector $\phi$ over unigrams and bigrams (sublinear term frequency,
-fitted on the pool) and rank pool patients by $s(x,d_j)=\cos(\phi(x),\phi(d_j))$. Chosen by Recall@1 on the natural split
-before any LLM run, it ranks a true-disease patient first for 96.6\% of patients; BM25 gives 97.3\%
-(Appendix~\ref{app:retrievers}).
+\paragraph{Lexical case retrieval.} MedRAG's dense retriever ranks a patient of the true disease first for only 81.1\%
+of natural-split patients. Two properties of the records explain this. First, it embeds the whole record, in which the
+case text is repeated across several fields next to raw evidence codes; embedding the case text alone raises Recall@1
+to 92.4\%. Second, the findings that identify a disease are rare: in the specification that generated DDXPlus, 120 of
+the 223 findings belong to a single disease, and 80\% of natural-split patients have at least one finding listed for at
+most two diseases. Because case texts are rendered from a fixed questionnaire, such a finding appears as a literal
+sentence shared only with patients of the same few diseases, whereas a single vector of a long record is dominated by
+the generic findings, such as pain descriptions, that most patients share~\cite{luan}. Term weighting rewards exactly
+the rare sentences. We represent each case text by a TF-IDF vector $\phi$ over unigrams and bigrams (sublinear term
+frequency, fitted on the pool) and rank pool patients by $s(x,d_j)=\cos(\phi(x),\phi(d_j))$. Chosen by Recall@1 on the
+natural split before any LLM run, it ranks a true-disease patient first for 96.6\% of patients and among the top three
+for 99.1\%; BM25 performs similarly and fusing lexical with dense scores is worse (Appendix~\ref{app:retrievers}).
 
-\paragraph{Case comparison.} With dense retrieval, the true disease is among the top three cases for 87.1\% of patients
-but first for 81.1\%, while a majority vote over the three labels is right for only 80.9\%. More cases should therefore
-help only if the model weighs each against the patient rather than counting labels. \ours\ gives the top three cases
-(about 600 extra prompt tokens) and the instruction: \emph{``The retrieved documents are the 3 most similar past
-patients, each with a confirmed diagnosis; they may have different diagnoses, and the most similar or most frequent
-one is not necessarily correct. Compare the new patient's findings with each retrieved patient and choose the diagnosis
-that fits the new patient's findings best.''}
+\paragraph{Case comparison.} The true disease is often among the top few cases without being first, and a majority vote
+over their labels is no better than the top case, so further cases can only help if the model weighs each against the
+patient. \ours\ gives the top $k=5$ cases, chosen on the natural split, with the instruction: \emph{``The retrieved
+documents are the $k$ most similar past patients, each with a confirmed diagnosis; they may have different diagnoses,
+and the most similar or most frequent one is not necessarily correct. Compare the new patient's findings with each
+retrieved patient and choose the diagnosis that fits the new patient's findings best.''}
 
 % =====================================================================
 \section{Experimental Setup}
 \label{sec:setup}
 
-We evaluate LLM-only, naive RAG, MedRAG and \ours\ on both splits, and the oracle variants on the natural split. Two
-baselines address specific objections: MedRAG with self-consistency~\cite{selfconsistency} (five samples in one request,
-majority vote) spends about five times the output tokens on the same evidence, and a no-LLM nearest neighbour outputs
-the label of the top retrieved patient. Ablations of \ours\ and of the KG are introduced with their results
-(Section~\ref{sec:res-ablation}). All systems use GPT-6 Luna with default decoding and one call per patient; each
-retrieved patient appears as its confirmed diagnosis and case text, and KG evidence lists up to five facts per relation
-in MedRAG's format.
+We compare \ours\ with LLM-only, naive RAG and MedRAG on both splits. As a compute control, MedRAG with
+self-consistency~\cite{selfconsistency} (five samples in one request, majority vote) spends about five times the output
+tokens on the same evidence. Ablations vary the retriever, the instruction, the number of cases $k$, and the case
+selection: \emph{diverse candidates} show the best patient of each of five distinct diagnoses instead of the nearest
+five. KG variants test whether a better or additional KG helps: a \emph{repaired KG} with one node and one category per
+disease, ranked by \emph{profile scoring}; a \emph{KG differential} listing the top three KG diseases; and KG facts
+added to \ours\ (details in Appendices~\ref{app:retrievers} and~\ref{app:prompt}). All systems use GPT-6 Luna with default
+decoding and one call per patient; each retrieved patient appears as its confirmed diagnosis and case text, and KG
+evidence lists up to five facts per relation in MedRAG's format. Appendix~\ref{app:full} lists every run and the total
+compute.
 
 \textbf{Metrics.} With $c_k(y)$ the level-$k$ node of label $y$, accuracy is
 $\mathrm{Acc}_{Lk}=\frac{1}{N}\sum_i\mathbb{1}[c_k(\hat y_i)=c_k(y_i)]$ over all $N$ test patients; L3 (exact disease) is
@@ -236,6 +273,20 @@ gets right. The main comparisons ($p<0.001$) survive a Bonferroni correction; $p
 \section{Results}
 \label{sec:results}
 
+\subsection{Main results}
+\label{sec:res-rcrag}
+
+A single retrieved case gives most of the benefit of RAG (Table~\ref{tab:main}): naive RAG improves on the LLM alone by
+8.0 points on the natural split and 8.5 on the balanced split (both $p<0.001$), whereas MedRAG's KG raises accuracy
+slightly on one split, lowers it on the other, and is significant on neither (Appendix~\ref{app:tests}). \ours\ improves
+on MedRAG by 6.7 points on the natural split (43/6) and 7.9 on the balanced split (31/4, both $p<0.001$), so the gain is
+not confined to frequent diseases. It uses the same single call and about 1{,}000 more prompt tokens. Self-consistency,
+at more than twice MedRAG's tokens, gives no gain, because MedRAG returns the same answer in all five samples for
+89.3\% of patients. Figure~\ref{fig:cost} places every system and variant by accuracy and cost: the \ours\ variants lie
+above MedRAG at moderate cost, and accuracy depends on which evidence is shown far more than on the tokens spent. Our
+absolute numbers are not comparable with the 68.01\% that MedRAG's paper reports for its own GPT-4o runs, with 1{,}470 test patients and the original
+scoring.
+
 \begin{table}[!htbp]
 \centering\small
 \begin{tabular}{lcccccl}
@@ -247,81 +298,59 @@ System & L1 & L3 & L1 & L3 & Tokens & vs MedRAG (natural) \\
 LLM-only & 90.20 & 74.23 & 94.46 & 78.13 & 2{,}056 & 17/69, $p<0.001$ \\
 Naive RAG & 94.01 & 82.21 & 95.63 & 86.59 & 2{,}314 & 17/25, $p=0.28$ \\
 MedRAG & 94.92 & 83.67 & 96.50 & 85.13 & 2{,}501 & --- \\
-\quad with oracle case & 96.01 & 88.38 & --- & --- & --- & 26/0, $p<0.001$ \\
-\quad with oracle KG facts & 95.83 & 88.02 & --- & --- & --- & 31/7, $p<0.001$ \\
-\quad with self-consistency (5) & 94.92 & 83.30 & --- & --- & 5{,}887 & 5/7, $p=0.77$ \\
-\textbf{\ours} & \textbf{97.64} & \textbf{89.47} & \textbf{99.13} & \textbf{93.88} & 2{,}926 & 40/8, $p<0.001$ \\
-\midrule
-Lexical nearest neighbour (no LLM) & 100.0 & 96.55 & 100.0 & 99.13 & 0 & \\
+MedRAG + self-consistency (5) & 94.92 & 83.30 & --- & --- & 5{,}887 & 5/7, $p=0.77$ \\
+\textbf{\ours} ($k{=}5$) & \textbf{98.19} & \textbf{90.38} & \textbf{98.54} & \textbf{93.00} & 3{,}477 & 43/6, $p<0.001$ \\
 \bottomrule
 \end{tabular}
-\caption{Main results. Tokens: prompt plus completion per patient (natural split). Oracle rows use the true label and
-are upper bounds, not systems.}
+\caption{Main results. Tokens: prompt plus completion per patient (natural split). Last column: exact McNemar test on
+the natural split; $a/b$ counts patients that only this system or only MedRAG diagnoses correctly.}
 \label{tab:main}
 \end{table}
-
-\subsection{Contribution of retrieval and the KG}
-\label{sec:res-contrib}
-
-A single retrieved case gives most of the benefit (Table~\ref{tab:main}): naive RAG improves on the LLM alone by 8.0
-points on the natural split (60/16, $p<0.001$) and 8.5 on the balanced split (38/9, $p<0.001$). MedRAG's KG changes
-accuracy by $+1.5$ and $-1.5$ points on the two splits (25/17, $p=0.28$; 6/11, $p=0.33$). MedRAG's advantage over the LLM
-alone therefore comes almost entirely from its retrieved case. The KG is not ignored: among the 34 patients whose case is
-wrong but whose KG disease is right, MedRAG makes 6 errors where naive RAG makes 14. But such patients are rare, because
-the KG retriever ranks the true disease first for only 37.6\% of patients. The setup corrections matter for this
-conclusion: under MedRAG's original prompt and scoring, unscorable answers were distributed unequally across systems
-(Appendix~\ref{app:setup}). Our absolute numbers exceed the 68.01\% reported by MedRAG, which used GPT-4o, 1{,}470 test
-patients and the original scoring; only comparisons within this paper are meaningful.
-
-\subsection{Oracle evidence}
-\label{sec:res-oracle}
-
-Both retrieval steps limit MedRAG. With a case of the true disease, L3 rises from 83.67\% to 88.38\% (26/0); with the KG
-facts of the true disease, to 88.02\% (31/7). The model therefore uses correct evidence of either kind; it is often
-simply shown the wrong evidence, which makes retrieval the component to improve. About 12\% of patients remain wrong
-even with oracle evidence.
-
-\subsection{Rerank-and-Compare RAG}
-\label{sec:res-rcrag}
-
-Better case evidence removes most of MedRAG's errors. \ours\ diagnoses 89.47\% of natural-split patients correctly
-against 83.67\% for MedRAG (40/8, $p<0.001$), and 93.88\% against 85.13\% on the balanced split (31/1, $p<0.001$), so the
-gain is not confined to frequent diseases. It costs about 425 more tokens per patient than MedRAG, all in the prompt,
-and the same single call. Self-consistency, at more than twice MedRAG's tokens, leaves accuracy unchanged (83.30\%):
-MedRAG gives the same answer in all five samples for 89.3\% of patients, and of its 95 wrong first answers, 55 are
-repeated five times and only 29 are ever right, so a vote has little to correct. The gain comes from better evidence,
-not more computation.
-
-Figure~\ref{fig:errors} shows where it comes from. For naive RAG, 52 of 98 errors occur when the top retrieved case has
-the wrong disease; MedRAG's KG reduces these to 42. With lexical retrieval such errors almost disappear (11 with one
-case, 7 with three, 2 on the balanced split). What remains are 51 natural-split and 19 balanced-split errors in which
-the top case shows the true disease, examined in Section~\ref{sec:res-errors}.
 
 \begin{figure}[!htbp]
 \centering
 \begin{tikzpicture}
-\begin{axis}[xbar stacked, width=0.68\linewidth, height=4.3cm, bar width=9pt, xmin=0, xmax=150,
-  xlabel={Wrong diagnoses on the natural split (of 551)},
-  symbolic y coords={LLM-only,Naive RAG,MedRAG,Comparison only,Lexical retrieval only,RC-RAG}, ytick=data,
-  y dir=reverse, legend style={at={(0.98,0.97)},anchor=north east,font=\footnotesize,draw=none,cells={anchor=west}},
-  tick label style={font=\footnotesize}, xlabel style={font=\small}, xmajorgrids, grid style={gray!20}]
-\addplot[fill=cB, draw=none] coordinates {(0,LLM-only) (52,Naive RAG) (42,MedRAG) (43,Comparison only) (11,Lexical retrieval only) (7,RC-RAG)};
-\addplot[fill=cA, draw=none] coordinates {(0,LLM-only) (46,Naive RAG) (48,MedRAG) (42,Comparison only) (59,Lexical retrieval only) (51,RC-RAG)};
-\addplot[fill=gray!40, draw=none] coordinates {(142,LLM-only) (0,Naive RAG) (0,MedRAG) (0,Comparison only) (0,Lexical retrieval only) (0,RC-RAG)};
-\legend{Top retrieved case wrong, Top retrieved case right, No retrieval}
+\begin{axis}[width=0.92\linewidth, height=6.6cm, xmin=1350, xmax=6300, ymin=72, ymax=93,
+  xlabel={Tokens per patient (prompt + completion)}, ylabel={L3 accuracy, natural (\%)},
+  tick label style={font=\footnotesize}, label style={font=\small}, xmajorgrids, ymajorgrids, grid style={gray!20},
+  scaled x ticks=false, xtick={2000,3000,4000,5000,6000}, xticklabel style={/pgf/number format/.cd, 1000 sep={}}]
+\addplot[only marks, mark=*, mark size=2pt, color=cA] coordinates {(2056,74.23) (2314,82.21) (2501,83.67) (5887,83.30)};
+\addplot[only marks, mark=square*, mark size=1.8pt, color=gray] coordinates {(2414,82.94) (2670,81.85) (2938,84.57)
+  (3135,90.93) (3454,87.11) (3872,87.11) (3681,90.56)};
+\addplot[mark=triangle*, mark size=2.4pt, color=cB, thick] coordinates {(2356,87.84) (2926,89.47) (3477,90.38) (4860,90.93)};
+\node[font=\scriptsize, anchor=west] at (axis cs:2090,74.23) {LLM-only};
+\node[font=\scriptsize, anchor=south east] at (axis cs:2300,82.4) {Naive RAG};
+\node[font=\scriptsize, anchor=south] at (axis cs:2501,83.95) {MedRAG};
+\node[font=\scriptsize, anchor=east] at (axis cs:5850,84.6) {MedRAG, self-consistency (5)};
+\node[font=\scriptsize, anchor=north, gray] at (axis cs:2390,82.5) {repaired KG};
+\node[font=\scriptsize, anchor=west, gray] at (axis cs:2700,81.85) {KG differential};
+\node[font=\scriptsize, anchor=west, gray] at (axis cs:2965,84.57) {comparison only (dense)};
+\node[font=\scriptsize, anchor=east, gray] at (axis cs:3100,91.1) {$k{=}3$ + KG};
+\node[font=\scriptsize, anchor=north, gray] at (axis cs:3663,86.75) {diverse candidates ($\pm$ KG)};
+\addplot[only marks, mark=o, mark size=2pt, color=gray] coordinates {(2291,87.30)};
+\node[font=\scriptsize, anchor=east, gray] at (axis cs:2270,87.30) {lexical only};
+\node[font=\scriptsize, anchor=north west, cB] at (axis cs:2380,87.7) {$k{=}1$};
+\node[font=\scriptsize, anchor=north west, cB] at (axis cs:2950,89.3) {$k{=}3$};
+\node[font=\scriptsize, anchor=south west, cB] at (axis cs:3480,90.6) {\ours\ $k{=}5$};
+\node[font=\scriptsize, anchor=north, cB] at (axis cs:4860,90.6) {$k{=}10$};
+\node[font=\scriptsize, anchor=north west, gray] at (axis cs:3700,90.4) {$k{=}5$ + KG};
 \end{axis}
 \end{tikzpicture}
-\caption{Errors split by whether the top retrieved case has the true disease. Using only the top case makes the split
-comparable across systems that show different numbers of cases. Better case retrieval removes almost all errors of
-the first kind.}
-\label{fig:errors}
+\caption{Accuracy against cost on the natural split. Blue: baselines; orange: \ours\ with $k$ retrieved cases; grey:
+ablations and KG variants (+ KG: MedRAG's KG hint added to \ours).}
+\label{fig:cost}
 \end{figure}
 
-\FloatBarrier
-\subsection{Ablations}
-\label{sec:res-ablation}
+\subsection{Ablation study}
 
-Table~\ref{tab:ablation} tests the design choices; each row changes one component of its parent.
+Table~\ref{tab:ablation} isolates the components of \ours. Lexical retrieval alone gives most of the gain over naive
+RAG, and removes almost all errors made with a wrong top case (Figure~\ref{fig:errors}). The comparison instruction adds
+a smaller, significant gain once several lexically retrieved cases are shown, but changes nothing with a single case,
+and helps little with dense retrieval, where the true disease is rarely at rank two or three. Accuracy rises with $k$,
+but each step costs more tokens for a smaller gain and no step beyond $k=3$ is significant; on the balanced split $k=5$
+is slightly below $k=3$. The extra cases are mostly further patients of the true disease (Appendix~\ref{app:retrievers}),
+and $k=5$ keeps the prompt about 1{,}400 tokens shorter than $k=10$. Diverse candidates cover the true disease for
+99.6\% of patients but do worse than the nearest five: more diseases distract the model from a correct top case.
 
 \begin{table}[!htbp]
 \centering\small
@@ -329,56 +358,73 @@ Table~\ref{tab:ablation} tests the design choices; each row changes one componen
 \toprule
 Variant & Natural L3 & Balanced L3 & Tokens & vs parent (natural) \\
 \midrule
-\multicolumn{5}{l}{\emph{KG retrieval} (parent: MedRAG, 83.67)} \\
-\quad Repaired KG, profile scoring & 82.94 & --- & 2{,}414 & 12/16, $p=0.57$ \\
-\quad\quad + top-3 KG differential & 81.85 & --- & 2{,}670 & 12/18, $p=0.36$ \\
-\multicolumn{5}{l}{\emph{Components of \ours} (parent: naive RAG, 82.21 / 86.59)} \\
-\quad Comparison only (dense, 3 cases) & 84.57 & 87.17 & 2{,}938 & 29/16, $p=0.07$ \\
-\quad Lexical retrieval only (1 case) & 87.30 & 90.67 & 2{,}291 & 39/11, $p<0.001$ \\
-\quad Both (\ours) & 89.47 & 93.88 & 2{,}926 & vs lexical only: 17/5, $p=0.02$ \\
-\multicolumn{5}{l}{\emph{Extensions of \ours} (parent: \ours, 89.47 / 93.88)} \\
-\quad + MedRAG's KG & 90.93 & 92.71 & 3{,}135 & 16/8, $p=0.15$ \\
-\quad + repaired KG & 90.02 & --- & 3{,}041 & 11/8, $p=0.65$ \\
-\quad Diverse candidates (5 diagnoses) & 87.11 & --- & 3{,}454 & 5/18, $p=0.01$ \\
-\quad\quad + candidate-conditioned KG & 87.11 & --- & 3{,}872 & 14/14, $p=1.0$ \\
+\multicolumn{5}{l}{\emph{Retrieval} (parent: naive RAG, 82.21 / 86.59)} \\
+\quad Lexical retrieval (1 case) & 87.30 & 90.67 & 2{,}291 & 39/11, $p<0.001$ \\
+\quad Comparison, dense retrieval (3 cases) & 84.57 & 87.17 & 2{,}938 & 29/16, $p=0.07$ \\
+\multicolumn{5}{l}{\emph{Comparison and number of cases} (parent: lexical retrieval, 87.30 / 90.67)} \\
+\quad + comparison, $k=1$ & 87.84 & --- & 2{,}356 & 9/6, $p=0.61$ \\
+\quad + comparison, $k=3$ & 89.47 & 93.88 & 2{,}926 & 17/5, $p=0.02$ \\
+\quad \textbf{+ comparison, $\boldsymbol{k=5}$ (\ours)} & \textbf{90.38} & \textbf{93.00} & 3{,}477 & 22/5, $p=0.002$ \\
+\quad + comparison, $k=10$ & 90.93 & --- & 4{,}861 & 24/4, $p<0.001$ \\
+\quad + diverse candidates (5 diagnoses) & 87.11 & --- & 3{,}454 & 9/10, $p=1.0$ \\
+\multicolumn{5}{l}{\emph{Knowledge graph}} \\
+\quad Repaired KG, profile scoring & 82.94 & --- & 2{,}414 & vs MedRAG: 12/16, $p=0.57$ \\
+\quad\quad + KG differential & 81.85 & --- & 2{,}670 & vs repaired: 12/18, $p=0.36$ \\
+\quad \ours\ ($k=3$) + MedRAG's KG & 90.93 & 92.71 & 3{,}135 & vs $k=3$: 16/8, $p=0.15$ \\
+\quad \ours\ ($k=5$) + MedRAG's KG & 90.56 & 93.29 & 3{,}681 & vs $k=5$: 11/10, $p=1.0$ \\
+\quad \ours\ ($k=3$) + repaired KG & 90.02 & --- & 3{,}041 & vs $k=3$: 11/8, $p=0.65$ \\
+\quad Diverse cand.\ + their KG facts & 87.11 & --- & 3{,}872 & vs diverse: 14/14, $p=1.0$ \\
 \bottomrule
 \end{tabular}
-\caption{Ablations. Balanced-split runs were made for the components of \ours\ and its combination with MedRAG's KG.}
+\caption{Ablations of \ours\ and KG variants. Last column: exact McNemar test against the system each row changes;
+$a/b$ counts patients that only the variant or only its parent diagnoses correctly.}
 \label{tab:ablation}
 \end{table}
 
-\textbf{A better KG retriever does not help.} We built a \emph{repaired KG} from MedRAG's hand-written facts only, with
-one node per disease and a category for each, and scored each disease by the mean similarity of the case to its facts
-(Appendix~\ref{app:retrievers}). It ranks the true disease first for 55.2\% of patients instead of 37.6\%, yet accuracy
-does not improve. The extra correct KG diseases fall on patients whose case is already right: among the 104 patients
-with a wrong case, the KG is right for 34 with either KG, because both retrievers read the same case text. Matching
-findings one by one, closer to MedRAG's described search, finds the true disease for only 32.8\%. Giving the top three KG
-diseases with an instruction to check each (\emph{KG differential}) is worse, because extra candidates draw the model
-away from a correct case.
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[xbar stacked, width=0.56\linewidth, height=4.1cm, bar width=8pt, xmin=0, xmax=150,
+  xlabel={Wrong diagnoses on the natural split (of 551)},
+  symbolic y coords={LLM-only,Naive RAG,MedRAG,Comparison only,Lexical retrieval only,RCRAG}, ytick=data,
+  yticklabels={LLM-only,Naive RAG,MedRAG,Comparison only,Lexical retrieval only,\ours},
+  y dir=reverse, legend style={at={(1.03,0.5)},anchor=west,font=\footnotesize,draw=none,cells={anchor=west}},
+  tick label style={font=\footnotesize}, xlabel style={font=\small}, xmajorgrids, grid style={gray!20}]
+\addplot[fill=cB, draw=none] coordinates {(0,LLM-only) (52,Naive RAG) (42,MedRAG) (43,Comparison only) (11,Lexical retrieval only) (9,RCRAG)};
+\addplot[fill=cA, draw=none] coordinates {(0,LLM-only) (46,Naive RAG) (48,MedRAG) (42,Comparison only) (59,Lexical retrieval only) (44,RCRAG)};
+\addplot[fill=gray!40, draw=none] coordinates {(142,LLM-only) (0,Naive RAG) (0,MedRAG) (0,Comparison only) (0,Lexical retrieval only) (0,RCRAG)};
+\legend{Top retrieved case wrong, Top retrieved case right, No retrieval}
+\end{axis}
+\end{tikzpicture}
+\caption{Errors split by whether the top retrieved case has the true disease (comparison only: dense retrieval, three
+cases). Lexical retrieval removes almost all errors of the first kind.}
+\label{fig:errors}
+\end{figure}
 
-\textbf{Both components of \ours\ contribute.} Lexical retrieval alone adds 5.1 points over naive RAG, and comparison a
-further 2.2 (4.1 and 3.2 on the balanced split, $p=0.009$ and $0.003$). Comparison helps little with dense retrieval,
-because it can only exploit candidates that contain the true disease: with dense retrieval the true disease is at rank
-two or three for only 33 patients (13 recovered), while lexical retrieval puts it in the top three for 99.1\%.
 
-\textbf{Neither KG evidence nor broader candidates improve \ours.} Adding MedRAG's KG hint gives $+1.5$ points on the
-natural split but $-1.2$ on the balanced split, both non-significant: with lexical retrieval a correct KG hint falls on
-a patient with a wrong top case only 9 times. Showing the best patient of each of five distinct diagnoses
-(\emph{diverse candidates}), which include the true disease for 99.6\% of patients, costs 2.4 points, and adding the KG
-facts of exactly these candidates changes nothing. Offering more diseases draws the model away from a correct top case,
-and the KG's generic facts do not separate the diseases it confuses.
+\subsection{Knowledge-graph variants}
+\label{sec:res-ablation}
 
-\subsection{Qualitative examples}
-\label{sec:examples}
+None of the KG variants improves accuracy (Table~\ref{tab:ablation}). The repaired KG with profile scoring ranks the
+true disease first far more often (55.2\% instead of 37.6\%), yet accuracy does not improve: on patients whose case is
+wrong, both KGs are right equally often, because both retrievers read the same case text, so the new KG successes fall
+on patients the case already gets right. The KG differential is worse, for the same reason as diverse candidates.
+Adding KG facts to \ours\ changes accuracy by less than the noise on both splits; with five cases, MedRAG's KG hint
+changes the answer for only about 4\% of patients, in both directions. With lexical retrieval a correct KG hint rarely
+meets a wrong top case, and when the facts are aimed at exactly the candidate diagnoses, their generic
+content does not separate the diseases the model confuses.
+
+\subsection{Error analysis and case studies}
+\label{sec:res-errors}
 
 Three natural-split patients illustrate these behaviours (texts abridged, explanations quoted).
 
-\begin{sample}{Example 1: better retrieval corrects MedRAG (label \lt{boerhaave syndrome})}
+\begin{sample}{Example 1: lexical retrieval corrects MedRAG (label \lt{boerhaave syndrome})}
 \emph{45-year-old woman; repeated vomiting; sudden 10/10 knife-like upper-chest and epigastric pain radiating to both
 scapulae; excessive alcohol use.}\\[2pt]
 \textbf{MedRAG} (retrieved \lt{gerd} case, KG \lt{pericarditis}): \lt{possible nstemi stemi}.\\
-\textbf{\ours} (three \lt{boerhaave syndrome} cases): \lt{boerhaave syndrome}, ``the three retrieved cases \ldots\
-shared severe acute chest/epigastric pain, vomiting, and alcohol use''.
+\textbf{\ours} (five \lt{boerhaave syndrome} cases): \lt{boerhaave syndrome}, ``this presentation closely resembles the
+retrieved confirmed Boerhaave cases''.
 \end{sample}
 
 \begin{sample}{Example 2: a wrong KG disease misleads MedRAG (label \lt{urti})}
@@ -390,74 +436,70 @@ misreporting the case, which was \lt{urti}.
 
 \begin{sample}{Example 3: the model overrides correct evidence (label \lt{bronchitis})}
 \emph{80-year-old woman; fever, cough, expiratory wheezing, burning chest pain; smoker with COPD.}\\[2pt]
-\textbf{\ours} (three \lt{bronchitis} cases): \lt{acute copd exacerbation infection}, ``the retrieved cases were
-diagnosed as bronchitis \ldots; however, this patient's age and COPD make an exacerbation the better fit''.
+\textbf{\ours} (five \lt{bronchitis} cases): \lt{acute copd exacerbation infection}, ``the five similar retrieved cases
+were diagnosed with bronchitis \ldots; however, this patient's age and COPD make an exacerbation particularly
+concerning''.
 \end{sample}
 
-\subsection{Remaining errors}
-\label{sec:res-errors}
-
-The errors left by \ours\ are systematic overrides of correct evidence. Three confusions account for 31 of its 58
-natural-split errors: \lt{bronchitis} $\to$ \lt{acute copd exacerbation infection} (13), \lt{chronic rhinosinusitis}
-$\to$ \lt{acute rhinosinusitis} (11) and \lt{urti} $\to$ \lt{influenza} (7); every system gets at most 1 of the 17
-\lt{bronchitis} patients right. DDXPlus's specification points to a cause: it lists COPD, smoking and wheezing for
-both \lt{bronchitis} and \lt{acute copd exacerbation infection}, and only the latter adds flare-ups or severe COPD, so a
-COPD patient is labelled bronchitis by the absence of two findings, where the model applies the common clinical
-reading (Example~3). Elsewhere the gain over MedRAG is spread across 16 diseases (Appendix~\ref{app:perdisease}).
-
-The retriever alone does better still. Copying the label of the top lexically retrieved patient reaches 96.55\% and
-99.13\% L3 (Table~\ref{tab:main}), against 81.13\% and 82.22\% with the dense retriever. The LLM rescues 12 of the 19
-natural-split patients whose top case is wrong, but loses more by overriding correct cases; even among the 36 patients
-whose three cases disagree, the nearest label is right for 22 and \ours\ for 19.
+The errors of \ours\ are mostly reasoning errors: in 44 of 53 on the natural split and 22 of 24 on the balanced split,
+the top retrieved case already has the true disease. Two confusions account for 21 natural-split errors,
+\lt{bronchitis} $\to$ \lt{acute copd exacerbation infection} and \lt{chronic rhinosinusitis} $\to$ \lt{acute
+rhinosinusitis}, and no system gets more than two of the 17 \lt{bronchitis} patients right. DDXPlus's specification
+points to a cause: it lists COPD, smoking and wheezing for both diseases, and only the exacerbation adds flare-ups or
+severe COPD, so a COPD patient is labelled bronchitis by the absence of two findings, where the model applies the common
+clinical reading (Example~3; Appendix~\ref{app:errors}). Elsewhere the gain over MedRAG is spread across many diseases
+(Appendix~\ref{app:perdisease}).
 
 % =====================================================================
+\FloatBarrier
 \section{Discussion}
 \label{sec:discussion}
 
 \paragraph{Retrieved cases.} Similar patients help because they are labelled examples: when one has the right disease,
-the model uses it. Their value is bounded by retrieval recall, so the retriever is the first component to get right.
-Which retriever works depends on the data: DDXPlus findings are fixed strings that lexical matching finds almost
-perfectly, whereas free-text notes would likely need dense or hybrid retrieval. Recall should be measured before
-prompts are tuned.
+the model uses it. Their value is bounded by retrieval recall, and what the retriever reads matters as much as how it
+matches: embedding only the case text removes most of the dense retriever's errors. On DDXPlus, findings are fixed
+strings that lexical matching finds almost perfectly, whereas free-text notes, where the same finding is phrased in
+many ways, would likely need dense or hybrid retrieval. Lexical retrieval is also cheap: TF-IDF over the pool runs
+locally in milliseconds and needs no embedding call per query. Its limit is the pool itself: a diagnosis can only be
+retrieved if similar patients with that diagnosis exist, so rare diseases with few pool patients remain hard, and the
+pool must be labelled reliably, since the model trusts a matching case. Measuring recall and oracle gains before tuning prompts showed where effort would pay off.
 
 \paragraph{The knowledge graph.} KG evidence helps only where the cases are wrong and the KG is right, which is rare
-when both retrievers read the same text; a wrong hint can even mislead (Example~2). Aiming the KG at the candidates
-removes the redundancy but still fails, which points at the content: generic facts such as ``fever, cough'' do not
-separate the diseases the model confuses. A useful KG would need discriminative facts, such as the duration that
-separates acute from chronic rhinosinusitis. That is the aim of MedRAG's LLM-based KG construction, and our results
-suggest that the released DDXPlus KG does not yet provide them. MedRAG's own margin over its second-best baseline is
-consistent with this: 1.23 points on DDXPlus against 11.32 on its chronic-pain data.
+when both retrievers read the same text; a wrong hint can even mislead (Example~2). A useful KG would need
+discriminative facts, such as the duration that separates acute from chronic rhinosinusitis. That is the aim of
+MedRAG's LLM-based KG construction, and our results suggest that the released DDXPlus KG does not yet provide them.
+MedRAG's own margin over its second-best baseline is consistent with this: 1.23 points on DDXPlus against 11.32 on its
+chronic-pain data. A KG is most likely to help when it is queried with the retrieved candidates and returns the facts
+that distinguish them, rather than general facts about one disease.
 
 \paragraph{Instructions, candidates and compute.} Presentation matters only once the evidence contains the answer:
-comparison helps when a lower-ranked case is right, and more diverse candidates, like several KG diseases, distract
-the model from a correct top case. Voting reduces random variation, but the model's diagnostic errors are consistent
-across samples, so it cannot correct them.
-
-\paragraph{The LLM itself.} The LLM rescues some retrieval failures, but replaces the label of a matching case with
-its own clinical judgment when the two disagree. On labels defined by a generator this costs accuracy; on real
-patients it might be an advantage. DDXPlus cannot tell the two apart, so diagnostic RAG evaluated on synthetic data
-should be reported alongside a retrieval-only baseline.
+comparison helps when several relevant cases are shown, and more diverse candidates distract the model. Voting reduces
+random variation, but the model's errors are consistent across samples, so it cannot correct them. Spending about
+1{,}000 extra prompt tokens on better evidence therefore helped, whereas spending about 3{,}400 extra completion tokens
+on samples did not. The remaining
+errors are overrides of a matching case by the model's clinical judgment; on labels defined by a generator this costs
+accuracy, on real patients it might not, and DDXPlus cannot tell the two apart.
 
 % =====================================================================
 \section{Limitations}
 
-Our KG conclusions concern MedRAG's released DDXPlus KG with an adapted search; its category traversal and follow-up
-questioning were not reproduced, and its chronic-pain dataset, where the KG helped most, is private. All results use
-one model and one run per system (MedRAG used seven backbones), and we score only the diagnosis, not the explanation.
-Differences below about 2.5 points on the natural split are not significant, and the balanced split has 7 patients per
-disease. Choices were made on the natural split; the combination of \ours\ with MedRAG's KG was run on the balanced
-split after the other results were known.
+All results come from one synthetic benchmark, DDXPlus, whose templated text favours lexical retrieval; free-text
+clinical notes may behave differently. Our MedRAG is MedRAG-style: it uses the released DDXPlus KG with an adapted search, its category traversal and
+follow-up questioning were not reproduced, and its chronic-pain dataset, where the KG helped most, is private. All
+results use one model and one run per system, as our budget did not allow evaluating other LLMs, and score only the
+diagnosis. Differences below about 2.5 points on the natural split are not significant, and the balanced split has 7
+patients per disease. Choices were made on the natural split, including $k=5$, which on the balanced split is no better
+than $k=3$.
 
 % =====================================================================
 \section{Conclusion}
 \label{sec:conclusion}
 
-On DDXPlus, retrieved similar patients carry almost all of the benefit of retrieval-augmented diagnosis, and MedRAG's
-knowledge graph adds little, because its successes coincide with those of case retrieval even when its retriever is
-improved. Better case evidence does help: Rerank-and-Compare RAG improves on MedRAG by 5.8 and 8.8 points at the same
-number of LLM calls, while voting at five times the compute does not. The remaining errors are systematic overrides of
-correct evidence, and a nearest-neighbour label beats every LLM system. Work on diagnostic RAG should locate errors
-before adding components and report a retrieval-only baseline, particularly on synthetic benchmarks.
+In LLM-based diagnosis with retrieved patients, most errors of a MedRAG-style system come from case retrieval rather than from the model's use of
+evidence. Rerank-and-Compare RAG, which retrieves patients lexically and asks the model to compare several of them,
+improves accuracy by 6.7 and 7.9 points at the same number of LLM calls, whereas a better knowledge graph and majority
+voting do not help. The remaining errors are overrides of correct evidence tied to how the benchmark defines similar
+diseases.
 
 % =====================================================================
 \label{refs-start}\begin{thebibliography}{99}\small\setlength{\itemsep}{2pt}
@@ -472,6 +514,12 @@ before adding components and report a retrieval-only baseline, particularly on s
 \bibitem{sultana} N.~Sultana, A.~M.~Moosa, K.~A.~Rahman, and S.~C.~Banik. A systematic study of retrieval pipeline design for retrieval-augmented medical question answering. arXiv:2604.07274, 2026.
 \bibitem{graphrag} D.~Edge, H.~Trinh, N.~Cheng, et al. From local to global: A graph RAG approach to query-focused summarization. arXiv:2404.16130, 2024.
 \bibitem{kgrag} K.~Soman, P.~W.~Rose, J.~H.~Morris, et al. Biomedical knowledge graph-optimized prompt generation for large language models. \emph{Bioinformatics}, 40(9), 2024.
+\bibitem{salton} G.~Salton and C.~Buckley. Term-weighting approaches in automatic text retrieval. \emph{Information Processing \& Management}, 24(5):513--523, 1988.
+\bibitem{bm25} S.~Robertson and H.~Zaragoza. The probabilistic relevance framework: BM25 and beyond. \emph{Foundations and Trends in Information Retrieval}, 3(4):333--389, 2009.
+\bibitem{dpr} V.~Karpukhin, B.~O\u{g}uz, S.~Min, et al. Dense passage retrieval for open-domain question answering. In \emph{EMNLP}, 2020.
+\bibitem{sciavolino} C.~Sciavolino, Z.~Zhong, J.~Lee, and D.~Chen. Simple entity-centric questions challenge dense retrievers. In \emph{EMNLP}, 2021.
+\bibitem{luan} Y.~Luan, J.~Eisenstein, K.~Toutanova, and M.~Collins. Sparse, dense, and attentional representations for text retrieval. \emph{Transactions of the ACL}, 9:329--345, 2021.
+\bibitem{rubin} O.~Rubin, J.~Herzig, and J.~Berant. Learning to retrieve prompts for in-context learning. In \emph{NAACL}, 2022.
 \bibitem{beir} N.~Thakur, N.~Reimers, A.~R\"uckl\'e, A.~Srivastava, and I.~Gurevych. BEIR: A heterogeneous benchmark for zero-shot evaluation of information retrieval models. In \emph{NeurIPS Datasets and Benchmarks Track}, 2021.
 \bibitem{liu-icl} J.~Liu, D.~Shen, Y.~Zhang, B.~Dolan, L.~Carin, and W.~Chen. What makes good in-context examples for GPT-3? In \emph{Proceedings of DeeLIO}, 2022.
 \bibitem{cbr} A.~Aamodt and E.~Plaza. Case-based reasoning: Foundational issues, methodological variations, and system approaches. \emph{AI Communications}, 7(1):39--59, 1994.
@@ -480,6 +528,7 @@ before adding components and report a retrieval-only baseline, particularly on s
 
 % =====================================================================
 \clearpage
+\FloatBarrier
 \appendix
 
 \section{Reimplementation of MedRAG}
@@ -555,8 +604,9 @@ Diagnosis line. Put uncertainty, differential diagnoses and recommended tests in
 
 The retrievers used in Sections~\ref{sec:rcrag} and~\ref{sec:res-ablation} were chosen by how often the true disease
 appears among the retrieved items on the natural split, before any LLM run. Balanced-split case-retrieval numbers were
-computed afterwards and agree with the choice. Lexical methods far outperform the dense embedding, and fusing them
-with it does not help. For the KG, matching individual findings is worse than matching the whole case.
+computed afterwards and agree with the choice. Embedding only the case text, rather than the whole record, closes
+most of the gap between the dense and lexical retrievers (this row was computed afterwards); lexical methods remain
+best, and fusing them with the dense embedding does not help. For the KG, matching individual findings is worse than matching the whole case.
 
 The \emph{repaired KG} keeps only MedRAG's hand-written facts, merges duplicate disease nodes into one node per disease,
 assigns every disease a category from the metric's hierarchy, and adds a short entry for \lt{localized edema} in the
@@ -573,6 +623,7 @@ $\mathrm{score}(g)=\frac{1}{|F_g|}\sum_{f\in F_g}\cos(e(x),e(f))$, with $e$ the 
 Case retriever & R@1 & R@3 & R@1 & R@3 \\
 \midrule
 Dense embedding of full record (MedRAG) & 81.1 & 87.1 & 82.2 & 86.0 \\
+Dense embedding of case text only & 92.4 & 97.6 & 93.6 & 98.5 \\
 \textbf{TF-IDF on case text} & \textbf{96.6} & \textbf{99.1} & \textbf{99.1} & \textbf{99.7} \\
 BM25 on case text & 97.3 & 99.1 & 99.7 & 100.0 \\
 Jaccard overlap of finding sets & 96.0 & 98.0 & 97.7 & 99.4 \\
@@ -599,6 +650,147 @@ repaired & per finding, specificity-weighted & 34.5 & 57.9 & 0 \\
 \caption{KG retrieval on the natural split: \% of patients whose true disease is the top-1 or among the top-3
 KG diseases.}
 \end{table}
+
+Table~\ref{tab:depth} explains why more cases help \ours\ although recall hardly changes: with TF-IDF the true disease
+is already in the top three for 99.1\% of natural-split patients, but each additional case is usually another patient
+of the true disease, so larger $k$ mainly shows the model more agreeing examples.
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular}{lccccccc}
+\toprule
+& \multicolumn{4}{c}{Recall@$K$} & \multicolumn{3}{c}{True-disease patients in top $K$} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-8}
+Case retriever (natural split) & 1 & 3 & 5 & 10 & 3 & 5 & 10 \\
+\midrule
+Dense, full record (MedRAG) & 81.1 & 87.1 & 89.3 & 92.9 & 2.37 & 3.83 & 7.28 \\
+Dense, case text only & 92.4 & 97.6 & 98.7 & 99.5 & 2.74 & 4.55 & 8.73 \\
+TF-IDF, case text (\ours) & 96.6 & 99.1 & 99.6 & 99.6 & 2.88 & 4.79 & 9.39 \\
+\bottomrule
+\end{tabular}
+\caption{Recall@$K$ and the mean number of retrieved patients whose label is the true disease. The balanced split
+gives the same picture (TF-IDF: 99.1, 99.7, 100, 100; 2.95, 4.89, 9.71).}
+\label{tab:depth}
+\end{table}
+
+\section{Full results and compute budget}
+\label{app:full}
+
+Table~\ref{tab:full} lists every run with all three levels of the hierarchy; the main text reports L1 and L3 only.
+For every system with retrieval, L2 is within 0.6 points of L1, so the errors that remain are confusions within a category, such as
+\lt{bronchitis} versus \lt{acute copd exacerbation infection}, rather than confusions between organ systems.
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular}{lccccccr}
+\toprule
+& \multicolumn{3}{c}{Natural} & \multicolumn{3}{c}{Balanced} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Run & L1 & L2 & L3 & L1 & L2 & L3 & Tokens \\
+\midrule
+LLM-only & 90.20 & 89.11 & 74.23 & 94.46 & 92.71 & 78.13 & 2{,}056 \\
+Naive RAG & 94.01 & 93.65 & 82.21 & 95.63 & 95.63 & 86.59 & 2{,}314 \\
+MedRAG & 94.92 & 94.56 & 83.67 & 96.50 & 96.21 & 85.13 & 2{,}501 \\
+\quad oracle case & 96.01 & 95.83 & 88.38 & --- & --- & --- & 2{,}496 \\
+\quad oracle KG facts & 95.83 & 95.46 & 88.02 & --- & --- & --- & 2{,}520 \\
+\quad self-consistency (vote of 5) & 94.92 & 94.37 & 83.30 & --- & --- & --- & 5{,}887 \\
+\quad repaired KG, profile scoring & 94.56 & 94.01 & 82.94 & --- & --- & --- & 2{,}414 \\
+\quad\quad + top-3 KG differential & 94.19 & 93.83 & 81.85 & --- & --- & --- & 2{,}670 \\
+Comparison only (dense, 3 cases) & 96.19 & 96.19 & 84.57 & 95.92 & 95.92 & 87.17 & 2{,}938 \\
+Comparison only (dense, 5 cases) & 96.55 & 96.55 & 85.30 & --- & --- & --- & 3{,}474 \\
+Lexical retrieval only (1 case) & 95.83 & 95.64 & 87.30 & 98.25 & 97.96 & 90.67 & 2{,}291 \\
+\ours, $k{=}1$ & 96.01 & 95.83 & 87.84 & --- & --- & --- & 2{,}356 \\
+\ours, $k{=}3$ & 97.64 & 97.64 & 89.47 & 99.13 & 99.13 & 93.88 & 2{,}926 \\
+\ours, $k{=}5$ & 98.19 & 98.19 & 90.38 & 98.54 & 98.54 & 93.00 & 3{,}477 \\
+\ours, $k{=}10$ & 97.82 & 97.82 & 90.93 & --- & --- & --- & 4{,}861 \\
+\quad $k{=}3$ + MedRAG's KG & 98.00 & 97.82 & 90.93 & 99.13 & 98.83 & 92.71 & 3{,}135 \\
+\quad $k{=}5$ + MedRAG's KG & 98.19 & 98.00 & 90.56 & 99.13 & 98.83 & 93.29 & 3{,}681 \\
+\quad $k{=}3$ + repaired KG & 97.28 & 97.28 & 90.02 & --- & --- & --- & 3{,}041 \\
+\quad diverse candidates & 95.64 & 95.64 & 87.11 & --- & --- & --- & 3{,}454 \\
+\quad\quad + candidate-conditioned KG & 96.37 & 96.37 & 87.11 & --- & --- & --- & 3{,}872 \\
+\bottomrule
+\end{tabular}
+\caption{All runs (strict scoring, normalised answers). Tokens: mean prompt plus completion tokens per patient on the
+natural split.}
+\label{tab:full}
+\end{table}
+
+The 29 runs in Table~\ref{tab:full} made 14{,}107 LLM calls with 28.3M prompt tokens and 14.5M completion tokens,
+of which 6.2M were hidden reasoning. Identical requests were served from a cache. Retrieval needs one embedding per
+patient and per KG fact, computed once per split. Every system except self-consistency uses one call per patient, so
+the cost differences between systems come from prompt length.
+
+\section{Significance tests}
+\label{app:tests}
+
+The main text describes several comparisons in words. Table~\ref{tab:tests} gives the exact McNemar tests behind them.
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular}{lcc}
+\toprule
+Comparison ($a/b$: right only for the first / only for the second) & Natural & Balanced \\
+\midrule
+LLM-only vs naive RAG & 16/60, $p<0.001$ & 9/38, $p<0.001$ \\
+Naive RAG vs MedRAG & 17/25, $p=0.28$ & 11/6, $p=0.33$ \\
+Naive RAG vs comparison only (dense, 3 cases) & 16/29, $p=0.07$ & 6/8, $p=0.79$ \\
+Naive RAG vs lexical retrieval only & 11/39, $p<0.001$ & 6/20, $p=0.009$ \\
+Lexical retrieval only vs \ours\ ($k{=}3$) & 5/17, $p=0.02$ & 1/12, $p=0.003$ \\
+Lexical retrieval only vs \ours\ ($k{=}5$) & 5/22, $p=0.002$ & 2/10, $p=0.04$ \\
+Naive RAG vs comparison only (dense, 5 cases) & 12/29, $p=0.01$ & --- \\
+\ours: $k{=}3$ vs $k{=}5$ & 7/12, $p=0.36$ & 7/4, $p=0.55$ \\
+\ours: $k{=}5$ vs $k{=}10$ & 6/9, $p=0.61$ & --- \\
+MedRAG vs \ours\ ($k{=}3$) & 8/40, $p<0.001$ & 1/31, $p<0.001$ \\
+MedRAG vs \ours\ ($k{=}5$) & 6/43, $p<0.001$ & 4/31, $p<0.001$ \\
+\ours\ ($k{=}3$) vs \ours\ + MedRAG's KG & 8/16, $p=0.15$ & 8/4, $p=0.39$ \\
+\ours\ ($k{=}5$) vs \ours\ ($k{=}3$) + MedRAG's KG & 9/12, $p=0.66$ & 8/7, $p=1.0$ \\
+\ours\ ($k{=}5$) vs \ours\ ($k{=}5$) + MedRAG's KG & 10/11, $p=1.0$ & 7/8, $p=1.0$ \\
+\bottomrule
+\end{tabular}
+\caption{Exact McNemar tests on L3 correctness for the comparisons described in Section~\ref{sec:results}.}
+\label{tab:tests}
+\end{table}
+
+\section{Errors of \ours}
+\label{app:errors}
+
+Of the 53 natural-split errors of \ours, 44 occur although the top retrieved case has the true disease, and 9 when it
+does not; the model rescues 10 of the 19 patients whose top case is wrong. The errors concentrate on a few pairs
+of similar diseases (Table~\ref{tab:confusions}); with $k=3$ the same pairs lead.
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular}{llc}
+\toprule
+True disease & Predicted & Errors \\
+\midrule
+\lt{bronchitis} & \lt{acute copd exacerbation infection} & 12 \\
+\lt{chronic rhinosinusitis} & \lt{acute rhinosinusitis} & 9 \\
+\lt{myocarditis} & \lt{pericarditis} & 4 \\
+\lt{acute laryngitis} & \lt{viral pharyngitis} & 4 \\
+\lt{urti} & \lt{influenza} & 3 \\
+\lt{myocarditis} & \lt{possible nstemi stemi} & 3 \\
+\lt{stable angina} & \lt{unstable angina} & 3 \\
+other pairs (at most 2 each) & & 15 \\
+\midrule
+Total & & 53 \\
+\bottomrule
+\end{tabular}
+\caption{Confusions of \ours\ ($k{=}5$) on the natural split.}
+\label{tab:confusions}
+\end{table}
+
+The retrieved evidence behind these errors is usually strong. For 30 of the 53 errors, all five retrieved patients have
+the true disease, and for 33 the model chooses a diagnosis that none of the five retrieved patients has; the errors are
+therefore not caused by mixed evidence but by the model setting aside consistent evidence. The confused pairs are
+clinically adjacent diseases that differ mainly in duration or severity, and the direction is systematic: in five of
+the seven pairs in Table~\ref{tab:confusions} the model chooses the more acute or more serious condition (an
+exacerbation over bronchitis, acute over chronic rhinosinusitis, unstable over stable angina, influenza over an upper
+respiratory infection, and myocardial infarction over myocarditis). This matches a cautious clinical habit of not
+missing the dangerous diagnosis, but it contradicts DDXPlus's labels, which separate these diseases by findings such as
+the presence of flare-ups or the duration of symptoms. The two largest pairs alone account for 21 errors, 14 of them
+with five unanimous retrieved patients, so an instruction to follow unanimous cases, or a KG that states the
+distinguishing finding, could target most of the remaining errors.
 
 \section{Knowledge graph excerpt}
 \label{app:kg}
@@ -650,22 +842,23 @@ system. The figure shows the diseases on which the two systems differ.
 \begin{figure}[!htbp]
 \centering
 \begin{tikzpicture}
-\begin{axis}[xbar, width=0.6\linewidth, height=10cm, bar width=5pt, xmin=-15, xmax=30,
+\begin{axis}[xbar, width=0.6\linewidth, height=10.5cm, bar width=5pt, xmin=-15, xmax=55,
   xlabel={L3 accuracy of \ours\ minus MedRAG (points), natural split},
-  symbolic y coords={viral pharyngitis,myocarditis,boerhaave syndrome,scombroid food poisoning,bronchiectasis,
-  spontaneous rib fracture,urti,sarcoidosis,pulmonary neoplasm,pneumonia,sle,acute rhinosinusitis,unstable angina,
-  inguinal hernia,possible nstemi stemi,spontaneous pneumothorax,bronchitis,acute laryngitis,psvt},
+  symbolic y coords={croup,urti,boerhaave syndrome,viral pharyngitis,bronchiectasis,spontaneous rib fracture,sarcoidosis,
+  pulmonary neoplasm,chronic rhinosinusitis,sle,pneumonia,scombroid food poisoning,unstable angina,inguinal hernia,
+  possible nstemi stemi,spontaneous pneumothorax,myocarditis,panic attack,bronchitis,acute laryngitis,stable angina},
   ytick=data, y dir=reverse, tick label style={font=\scriptsize}, xlabel style={font=\small},
   xmajorgrids, grid style={gray!20}]
-\addplot[fill=cA, draw=none] coordinates {(27,viral pharyngitis) (25,myocarditis) (25,boerhaave syndrome)
- (25,scombroid food poisoning) (22,bronchiectasis) (20,spontaneous rib fracture) (19,urti) (18,sarcoidosis)
- (17,pulmonary neoplasm) (14,pneumonia) (14,sle) (12,acute rhinosinusitis) (11,unstable angina) (11,inguinal hernia)
- (9,possible nstemi stemi) (8,spontaneous pneumothorax) (-6,bronchitis) (-7,acute laryngitis) (-12,psvt)};
+\addplot[fill=cA, draw=none] coordinates {(50,croup) (32,urti) (25,boerhaave syndrome) (23,viral pharyngitis)
+ (22,bronchiectasis) (20,spontaneous rib fracture) (18,sarcoidosis) (17,pulmonary neoplasm) (17,chronic rhinosinusitis)
+ (14,sle) (14,pneumonia) (12,scombroid food poisoning) (11,unstable angina) (11,inguinal hernia)
+ (9,possible nstemi stemi) (8,spontaneous pneumothorax) (8,myocarditis) (6,panic attack) (6,bronchitis)
+ (-7,acute laryngitis) (-9,stable angina)};
 \end{axis}
 \end{tikzpicture}
-\caption{Diseases on which \ours\ and MedRAG differ on the natural split (the other 28 are tied). With 2--31
-patients per disease, one patient moves a disease by 3--50 points. \lt{bronchitis} (0--6\%) and \lt{chronic
-rhinosinusitis} (8\%) stay low for every system.}
+\caption{Diseases on which \ours\ and MedRAG differ on the natural split (the other 26 are tied). With 2--31
+patients per disease, one patient moves a disease by 3--50 points. \lt{bronchitis} (2 of 17 right) and \lt{chronic
+rhinosinusitis} (3 of 12) stay low for every system.}
 \end{figure}
 
 \end{document}

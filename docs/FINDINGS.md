@@ -571,3 +571,30 @@ Runs: `medrag_fixed_ret-tfidf_cases3_use-compare` (MedRAG's original KG and retr
 - DDXPlus definitions (release_conditions.json, used for analysis only): bronchitis and acute COPD exacerbation both
   list COPD (E_123), smoking (E_79) and wheezing (E_214); only the exacerbation adds flare-ups (E_72) and severe COPD
   (E_31). COPD patients labelled bronchitis are distinguished only by the absence of two findings.
+
+## RC-RAG with k=5 on the balanced split (final method, held-out check)
+
+Run: `rag_fixed_ret-tfidf_cases5_use-compare` on `balanced` (343 calls).
+
+| | L1 | L3 | vs MedRAG (85.13) | vs k=3 (93.88) |
+|---|---|---|---|---|
+| RC-RAG k=5 | 98.54 | 93.00 | 31/4, p<0.001 | 4/7, p=0.55 |
+
+k=5 was chosen on the natural split (90.38 vs 89.47 for k=3, not significant). On the balanced split it is slightly
+below k=3, also not significant: the choice of k barely matters; the gain over MedRAG holds (+7.9 points).
+Errors: 24, of which 22 have a correct top retrieved case.
+
+Dense case-text retrieval check (embeddings only, `results/retrieval_dense_casetext.csv`): Recall@1 rises from
+81.1 (full record) to 92.4 (case text only) on natural, 82.2 → 93.6 on balanced; TF-IDF 96.6 / 99.1. Most of the
+dense retriever's gap comes from embedding the whole record.
+
+## RC-RAG k=5 + MedRAG's KG (ablation)
+
+Runs: `medrag_fixed_ret-tfidf_cases5_use-compare` on dev (551) and balanced (343).
+
+| | Natural L3 | Balanced L3 | Tokens | vs RC-RAG k=5 |
+|---|---|---|---|---|
+| RC-RAG k=5 | 90.38 | 93.00 | 3,477 | — |
+| + MedRAG's KG | 90.56 | 93.29 | 3,681 | 11/10 p=1.0; 8/7 p=1.0 |
+
+The KG hint changes the answer for about 4% of patients, in both directions: no gain with five lexical cases, as with three.

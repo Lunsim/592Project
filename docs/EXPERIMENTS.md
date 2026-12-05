@@ -126,6 +126,7 @@ This is the proposal's "hybrid retrieval and reranking" item.
 | R | R0 TF-IDF 1-NN (no LLM) | 96.55 | 99.13 | done |
 | R | R1a / **R1** | 87.30 / **89.47** | 90.67 / **93.88** | done |
 | R | R2 / R3 | 87.11 / 87.11 | — | done |
+| R | Depth k=1/3/5/10 (TF-IDF + compare) | 87.84 / 89.47 / 90.38 / 90.93 | — / 93.88 / 93.00 / — | done |
 
 ---
 
