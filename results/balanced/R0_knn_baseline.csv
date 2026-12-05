@@ -1,0 +1,5 @@
+retriever,rule,n,L1,L2,L3
+dense,1-NN,343,93.29,92.42,82.22
+dense,majority of top 3,343,92.42,90.96,80.76
+tfidf,1-NN,343,100.0,100.0,99.13
+tfidf,majority of top 3,343,100.0,100.0,98.83

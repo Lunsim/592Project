@@ -1,0 +1,20 @@
+{
+  "system": "rag",
+  "prompt": "fixed",
+  "case": "retrieved",
+  "case_k": 3,
+  "case_use": "compare",
+  "kg": "original",
+  "kg_retriever": "medrag",
+  "kg_topn": 1,
+  "kg_use": "hint",
+  "kg_evidence": "retrieved",
+  "input": "once",
+  "samples": 1,
+  "split": "dev",
+  "model": "gpt-6-luna",
+  "workers": 12,
+  "limit": null,
+  "dry_run": false,
+  "name": "rag_fixed_cases3_use-compare"
+}

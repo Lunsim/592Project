@@ -1,0 +1,49 @@
+,KG suggests,true count,KG precision %
+acute laryngitis,90,14,14.4
+,40,0,0.0
+viral pharyngitis,39,30,17.9
+acute rhinosinusitis,29,8,24.1
+pulmonary embolism,23,18,39.1
+anemia,22,25,90.9
+atrial fibrillation,21,17,76.2
+acute pulmonary edema,21,8,4.8
+ebola,20,2,10.0
+bronchitis,19,17,15.8
+myocarditis,19,12,15.8
+bronchiectasis,18,9,38.9
+sarcoidosis,14,11,21.4
+pulmonary neoplasm,13,6,30.8
+pneumonia,12,14,33.3
+gerd,12,16,100.0
+urti,11,31,72.7
+spontaneous rib fracture,11,5,36.4
+pancreatic neoplasm,10,10,100.0
+cluster headache,10,11,100.0
+spontaneous pneumothorax,10,12,0.0
+allergic sinusitis,10,9,90.0
+acute otitis media,10,12,100.0
+pericarditis,8,13,12.5
+panic attack,7,18,71.4
+stable angina,7,11,57.1
+acute copd exacerbation infection,7,7,57.1
+inguinal hernia,7,9,100.0
+hiv initial infection,5,19,100.0
+psvt,5,8,60.0
+bronchospasm acute asthma exacerbation,4,7,100.0
+chronic rhinosinusitis,4,12,50.0
+anaphylaxis,3,16,100.0
+possible nstemi stemi,3,11,33.3
+localized edema,3,16,100.0
+boerhaave syndrome,1,8,0.0
+tuberculosis,1,7,100.0
+epiglottitis,1,11,0.0
+scombroid food poisoning,1,8,100.0
+chagas,0,2,0.0
+unstable angina,0,9,0.0
+myasthenia gravis,0,6,0.0
+sle,0,7,0.0
+guillain barre syndrome,0,12,0.0
+influenza,0,11,0.0
+acute dystonic reactions,0,20,0.0
+larygospasm,0,4,0.0
+croup,0,2,0.0

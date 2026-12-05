@@ -1,0 +1,25 @@
+{
+  "Participant No.": "train_215",
+  "Age": 1,
+  "Sex": "M",
+  "Initial Evidence": "E_166",
+  "Evidences": [
+    "E_40",
+    "E_70",
+    "E_112",
+    "E_124",
+    "E_166",
+    "E_204_@_V_10",
+    "E_209"
+  ],
+  "Case Text": "The patient is 1 years old and sex is M. Reported clinical evidence: Have you been in contact with someone who has had pertussis (whoooping cough)? Are you significantly overweight compared to people of the same height as you? Do you wheeze while inhaling or is your breathing noisy after coughing spells? Do you have asthma or have you ever had to use a bronchodilator in the past? Did you vomit after coughing? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your vaccinations up to date?",
+  "Pain Presentation and Description": "The patient is 1 years old and sex is M. Reported clinical evidence: Have you been in contact with someone who has had pertussis (whoooping cough)? Are you significantly overweight compared to people of the same height as you? Do you wheeze while inhaling or is your breathing noisy after coughing spells? Do you have asthma or have you ever had to use a bronchodilator in the past? Did you vomit after coughing? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your vaccinations up to date?",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 1 years old and sex is M. Reported clinical evidence: Have you been in contact with someone who has had pertussis (whoooping cough)? Are you significantly overweight compared to people of the same height as you? Do you wheeze while inhaling or is your breathing noisy after coughing spells? Do you have asthma or have you ever had to use a bronchodilator in the past? Did you vomit after coughing? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your vaccinations up to date?",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 1 years old and sex is M. Reported clinical evidence: Have you been in contact with someone who has had pertussis (whoooping cough)? Are you significantly overweight compared to people of the same height as you? Do you wheeze while inhaling or is your breathing noisy after coughing spells? Do you have asthma or have you ever had to use a bronchodilator in the past? Did you vomit after coughing? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your vaccinations up to date?",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 1 years old and sex is M. Reported clinical evidence: Have you been in contact with someone who has had pertussis (whoooping cough)? Are you significantly overweight compared to people of the same height as you? Do you wheeze while inhaling or is your breathing noisy after coughing spells? Do you have asthma or have you ever had to use a bronchodilator in the past? Did you vomit after coughing? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your vaccinations up to date?",
+  "Pain restriction": "The patient is 1 years old and sex is M. Reported clinical evidence: Have you been in contact with someone who has had pertussis (whoooping cough)? Are you significantly overweight compared to people of the same height as you? Do you wheeze while inhaling or is your breathing noisy after coughing spells? Do you have asthma or have you ever had to use a bronchodilator in the past? Did you vomit after coughing? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your vaccinations up to date?",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Whooping cough"
+}

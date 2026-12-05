@@ -1,0 +1,344 @@
+Participant No.,Generated Diagnosis,Normalised Diagnosis
+1,epiglottitis,epiglottitis
+2,unstable angina,unstable angina
+3,stable angina,stable angina
+4,bronchiectasis,bronchiectasis
+5,urti,urti
+6,acute pulmonary edema,acute pulmonary edema
+7,possible nstemi stemi,possible nstemi stemi
+8,panic attack,panic attack
+9,bronchitis,bronchitis
+10,spontaneous pneumothorax,spontaneous pneumothorax
+11,anaphylaxis,anaphylaxis
+12,acute pulmonary edema,acute pulmonary edema
+13,epiglottitis,epiglottitis
+14,acute rhinosinusitis,acute rhinosinusitis
+15,inguinal hernia,inguinal hernia
+16,guillain barre syndrome,guillain barre syndrome
+17,anemia,anemia
+18,ebola,ebola
+19,possible nstemi stemi,possible nstemi stemi
+20,atrial fibrillation,atrial fibrillation
+21,pericarditis,pericarditis
+22,anaphylaxis,anaphylaxis
+23,acute copd exacerbation infection,acute copd exacerbation infection
+24,urti,urti
+25,urti,urti
+26,psvt,psvt
+27,atrial fibrillation,atrial fibrillation
+28,influenza,influenza
+29,bronchiolitis,bronchiolitis
+30,atrial fibrillation,atrial fibrillation
+31,pericarditis,pericarditis
+32,influenza,influenza
+33,pericarditis,pericarditis
+34,spontaneous rib fracture,spontaneous rib fracture
+35,pulmonary embolism,pulmonary embolism
+36,croup,croup
+37,spontaneous rib fracture,spontaneous rib fracture
+38,panic attack,panic attack
+39,pericarditis,pericarditis
+40,influenza,influenza
+41,acute laryngitis,acute laryngitis
+42,pulmonary embolism,pulmonary embolism
+43,acute copd exacerbation infection,acute copd exacerbation infection
+44,sle,sle
+45,localized edema,localized edema
+46,pericarditis,pericarditis
+47,pulmonary embolism,pulmonary embolism
+48,pulmonary embolism,pulmonary embolism
+49,bronchiectasis,bronchiectasis
+50,chagas,chagas
+51,anaphylaxis,anaphylaxis
+52,acute laryngitis,acute laryngitis
+53,whooping cough,whooping cough
+54,bronchiolitis,bronchiolitis
+55,anaphylaxis,anaphylaxis
+56,atrial fibrillation,atrial fibrillation
+57,sle,sle
+58,anemia,anemia
+59,cluster headache,cluster headache
+60,panic attack,panic attack
+61,gerd,gerd
+62,pericarditis,pericarditis
+63,localized edema,localized edema
+64,bronchiectasis,bronchiectasis
+65,chronic rhinosinusitis,chronic rhinosinusitis
+66,tuberculosis,tuberculosis
+67,larygospasm,larygospasm
+68,acute dystonic reactions,acute dystonic reactions
+69,acute rhinosinusitis,acute rhinosinusitis
+70,scombroid food poisoning,scombroid food poisoning
+71,viral pharyngitis,viral pharyngitis
+72,localized edema,localized edema
+73,acute pulmonary edema,acute pulmonary edema
+74,acute rhinosinusitis,acute rhinosinusitis
+75,ebola,ebola
+76,sle,sle
+77,panic attack,panic attack
+78,cluster headache,cluster headache
+79,pneumonia,pneumonia
+80,stable angina,stable angina
+81,influenza,influenza
+82,hiv initial infection,hiv initial infection
+83,bronchiolitis,bronchiolitis
+84,influenza,influenza
+85,panic attack,panic attack
+86,pulmonary embolism,pulmonary embolism
+87,urti,urti
+88,bronchospasm acute asthma exacerbation,bronchospasm acute asthma exacerbation
+89,gerd,gerd
+90,possible nstemi stemi,possible nstemi stemi
+91,viral pharyngitis,viral pharyngitis
+92,stable angina,stable angina
+93,myasthenia gravis,myasthenia gravis
+94,whooping cough,whooping cough
+95,croup,croup
+96,atrial fibrillation,atrial fibrillation
+97,unstable angina,unstable angina
+98,gerd,gerd
+99,ebola,ebola
+100,bronchitis,bronchitis
+101,urti,urti
+102,anaphylaxis,anaphylaxis
+103,spontaneous rib fracture,spontaneous rib fracture
+104,whooping cough,whooping cough
+105,pericarditis,pericarditis
+106,bronchiolitis,bronchiolitis
+107,spontaneous pneumothorax,spontaneous pneumothorax
+108,pericarditis,pericarditis
+109,hiv initial infection,hiv initial infection
+110,sle,sle
+111,whooping cough,whooping cough
+112,acute copd exacerbation infection,acute copd exacerbation infection
+113,possible nstemi stemi,possible nstemi stemi
+114,boerhaave syndrome,boerhaave syndrome
+115,allergic sinusitis,allergic sinusitis
+116,pericarditis,pericarditis
+117,stable angina,stable angina
+118,whooping cough,whooping cough
+119,bronchospasm acute asthma exacerbation,bronchospasm acute asthma exacerbation
+120,allergic sinusitis,allergic sinusitis
+121,gerd,gerd
+122,acute otitis media,acute otitis media
+123,guillain barre syndrome,guillain barre syndrome
+124,bronchospasm acute asthma exacerbation,bronchospasm acute asthma exacerbation
+125,larygospasm,larygospasm
+126,sle,sle
+127,influenza,influenza
+128,localized edema,localized edema
+129,acute pulmonary edema,acute pulmonary edema
+130,influenza,influenza
+131,possible nstemi stemi,possible nstemi stemi
+132,allergic sinusitis,allergic sinusitis
+133,bronchospasm acute asthma exacerbation,bronchospasm acute asthma exacerbation
+134,larygospasm,larygospasm
+135,acute laryngitis,acute laryngitis
+136,possible nstemi stemi,possible nstemi stemi
+137,spontaneous pneumothorax,spontaneous pneumothorax
+138,acute rhinosinusitis,acute rhinosinusitis
+139,allergic sinusitis,allergic sinusitis
+140,viral pharyngitis,viral pharyngitis
+141,myasthenia gravis,myasthenia gravis
+142,acute copd exacerbation infection,acute copd exacerbation infection
+143,hiv initial infection,hiv initial infection
+144,pneumonia,pneumonia
+145,acute rhinosinusitis,acute rhinosinusitis
+146,pericarditis,pericarditis
+147,tuberculosis,tuberculosis
+148,possible nstemi stemi,possible nstemi stemi
+149,allergic sinusitis,allergic sinusitis
+150,inguinal hernia,inguinal hernia
+151,unstable angina,unstable angina
+152,whooping cough,whooping cough
+153,epiglottitis,epiglottitis
+154,guillain barre syndrome,guillain barre syndrome
+155,pneumonia,pneumonia
+156,viral pharyngitis,viral pharyngitis
+157,hiv initial infection,hiv initial infection
+158,acute laryngitis,acute laryngitis
+159,pancreatic neoplasm,pancreatic neoplasm
+160,cluster headache,cluster headache
+161,stable angina,stable angina
+162,boerhaave syndrome,boerhaave syndrome
+163,inguinal hernia,inguinal hernia
+164,anemia,anemia
+165,allergic sinusitis,allergic sinusitis
+166,spontaneous pneumothorax,spontaneous pneumothorax
+167,psvt,psvt
+168,pancreatic neoplasm,pancreatic neoplasm
+169,bronchospasm acute asthma exacerbation,bronchospasm acute asthma exacerbation
+170,larygospasm,larygospasm
+171,acute rhinosinusitis,acute rhinosinusitis
+172,bronchospasm acute asthma exacerbation,bronchospasm acute asthma exacerbation
+173,anaphylaxis,anaphylaxis
+174,acute copd exacerbation infection,acute copd exacerbation infection
+175,spontaneous pneumothorax,spontaneous pneumothorax
+176,acute pulmonary edema,acute pulmonary edema
+177,pneumonia,pneumonia
+178,pericarditis,pericarditis
+179,influenza,influenza
+180,sarcoidosis,sarcoidosis
+181,pneumonia,pneumonia
+182,influenza,influenza
+183,boerhaave syndrome,boerhaave syndrome
+184,anaphylaxis,anaphylaxis
+185,influenza,influenza
+186,epiglottitis,epiglottitis
+187,sle,sle
+188,anaphylaxis,anaphylaxis
+189,acute rhinosinusitis,acute rhinosinusitis
+190,sarcoidosis,sarcoidosis
+191,acute dystonic reactions,acute dystonic reactions
+192,influenza,influenza
+193,bronchiectasis,bronchiectasis
+194,hiv initial infection,hiv initial infection
+195,cluster headache,cluster headache
+196,tuberculosis,tuberculosis
+197,possible nstemi stemi,possible nstemi stemi
+198,atrial fibrillation,atrial fibrillation
+199,acute dystonic reactions,acute dystonic reactions
+200,panic attack,panic attack
+201,stable angina,stable angina
+202,anemia,anemia
+203,acute otitis media,acute otitis media
+204,pneumonia,pneumonia
+205,acute rhinosinusitis,acute rhinosinusitis
+206,myasthenia gravis,myasthenia gravis
+207,epiglottitis,epiglottitis
+208,anemia,anemia
+209,guillain barre syndrome,guillain barre syndrome
+210,larygospasm,larygospasm
+211,cluster headache,cluster headache
+212,acute dystonic reactions,acute dystonic reactions
+213,pulmonary neoplasm,pulmonary neoplasm
+214,sarcoidosis,sarcoidosis
+215,pericarditis,pericarditis
+216,acute copd exacerbation infection,acute copd exacerbation infection
+217,anaphylaxis,anaphylaxis
+218,chronic rhinosinusitis,chronic rhinosinusitis
+219,bronchospasm acute asthma exacerbation,bronchospasm acute asthma exacerbation
+220,acute copd exacerbation infection,acute copd exacerbation infection
+221,croup,croup
+222,pulmonary neoplasm,pulmonary neoplasm
+223,pulmonary neoplasm,pulmonary neoplasm
+224,unstable angina,unstable angina
+225,anaphylaxis,anaphylaxis
+226,possible nstemi stemi,possible nstemi stemi
+227,ebola,ebola
+228,ebola,ebola
+229,stable angina,stable angina
+230,acute copd exacerbation infection,acute copd exacerbation infection
+231,pancreatic neoplasm,pancreatic neoplasm
+232,acute copd exacerbation infection,acute copd exacerbation infection
+233,influenza,influenza
+234,boerhaave syndrome,boerhaave syndrome
+235,epiglottitis,epiglottitis
+236,unstable angina,unstable angina
+237,ebola,ebola
+238,influenza,influenza
+239,pancreatic neoplasm,pancreatic neoplasm
+240,anemia,anemia
+241,viral pharyngitis,viral pharyngitis
+242,hiv initial infection,hiv initial infection
+243,sarcoidosis,sarcoidosis
+244,boerhaave syndrome,boerhaave syndrome
+245,spontaneous pneumothorax,spontaneous pneumothorax
+246,croup,croup
+247,sarcoidosis,sarcoidosis
+248,acute dystonic reactions,acute dystonic reactions
+249,myasthenia gravis,myasthenia gravis
+250,epiglottitis,epiglottitis
+251,scombroid food poisoning,scombroid food poisoning
+252,localized edema,localized edema
+253,sarcoidosis,sarcoidosis
+254,gerd,gerd
+255,inguinal hernia,inguinal hernia
+256,guillain barre syndrome,guillain barre syndrome
+257,panic attack,panic attack
+258,epiglottitis,epiglottitis
+259,inguinal hernia,inguinal hernia
+260,panic attack,panic attack
+261,myasthenia gravis,myasthenia gravis
+262,myasthenia gravis,myasthenia gravis
+263,pancreatic neoplasm,pancreatic neoplasm
+264,sarcoidosis,sarcoidosis
+265,epiglottitis,epiglottitis
+266,acute laryngitis,acute laryngitis
+267,pulmonary embolism,pulmonary embolism
+268,epiglottitis,epiglottitis
+269,psvt,psvt
+270,localized edema,localized edema
+271,bronchiolitis,bronchiolitis
+272,cluster headache,cluster headache
+273,acute otitis media,acute otitis media
+274,acute pulmonary edema,acute pulmonary edema
+275,myasthenia gravis,myasthenia gravis
+276,boerhaave syndrome,boerhaave syndrome
+277,unstable angina,unstable angina
+278,unstable angina,unstable angina
+279,atrial fibrillation,atrial fibrillation
+280,larygospasm,larygospasm
+281,urti,urti
+282,bronchitis,bronchitis
+283,scombroid food poisoning,scombroid food poisoning
+284,tuberculosis,tuberculosis
+285,bronchiolitis,bronchiolitis
+286,spontaneous rib fracture,spontaneous rib fracture
+287,pulmonary neoplasm,pulmonary neoplasm
+288,bronchiolitis,bronchiolitis
+289,acute otitis media,acute otitis media
+290,pericarditis,pericarditis
+291,sle,sle
+292,ebola,ebola
+293,psvt,psvt
+294,inguinal hernia,inguinal hernia
+295,gerd,gerd
+296,inguinal hernia,inguinal hernia
+297,spontaneous rib fracture,spontaneous rib fracture
+298,epiglottitis,epiglottitis
+299,pancreatic neoplasm,pancreatic neoplasm
+300,anaphylaxis,anaphylaxis
+301,urti,urti
+302,acute otitis media,acute otitis media
+303,possible nstemi stemi,possible nstemi stemi
+304,bronchitis,bronchitis
+305,hiv initial infection,hiv initial infection
+306,chagas,chagas
+307,unstable angina,unstable angina
+308,boerhaave syndrome,boerhaave syndrome
+309,tuberculosis,tuberculosis
+310,pulmonary neoplasm,pulmonary neoplasm
+311,acute dystonic reactions,acute dystonic reactions
+312,viral pharyngitis,viral pharyngitis
+313,bronchiectasis,bronchiectasis
+314,panic attack,panic attack
+315,tuberculosis,tuberculosis
+316,acute copd exacerbation infection,acute copd exacerbation infection
+317,acute rhinosinusitis,acute rhinosinusitis
+318,cluster headache,cluster headache
+319,allergic sinusitis,allergic sinusitis
+320,urti,urti
+321,pulmonary neoplasm,pulmonary neoplasm
+322,acute rhinosinusitis,acute rhinosinusitis
+323,pancreatic neoplasm,pancreatic neoplasm
+324,anemia,anemia
+325,tuberculosis,tuberculosis
+326,pulmonary embolism,pulmonary embolism
+327,acute dystonic reactions,acute dystonic reactions
+328,acute pulmonary edema,acute pulmonary edema
+329,whooping cough,whooping cough
+330,localized edema,localized edema
+331,guillain barre syndrome,guillain barre syndrome
+332,acute rhinosinusitis,acute rhinosinusitis
+333,guillain barre syndrome,guillain barre syndrome
+334,pulmonary neoplasm,pulmonary neoplasm
+335,hiv initial infection,hiv initial infection
+336,chronic rhinosinusitis,chronic rhinosinusitis
+337,urti,urti
+338,acute copd exacerbation infection,acute copd exacerbation infection
+339,gerd,gerd
+340,pneumonia,pneumonia
+341,bronchitis,bronchitis
+342,spontaneous rib fracture,spontaneous rib fracture
+343,acute otitis media,acute otitis media

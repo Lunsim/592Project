@@ -1,0 +1,32 @@
+{
+  "Participant No.": "train_862",
+  "Age": 24,
+  "Sex": "M",
+  "Initial Evidence": "E_201",
+  "Evidences": [
+    "E_1",
+    "E_53",
+    "E_54_@_V_161",
+    "E_54_@_V_192",
+    "E_55_@_V_130",
+    "E_56_@_5",
+    "E_57_@_V_123",
+    "E_58_@_8",
+    "E_59_@_2",
+    "E_91",
+    "E_181",
+    "E_201",
+    "E_204_@_V_10",
+    "E_209"
+  ],
+  "Case Text": "The patient is 24 years old and sex is M. Reported clinical evidence: Are you currently being treated or have you recently been treated with an oral antibiotic for an ear infection? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: Answer: sensitive. Characterize your pain: Answer: sharp. Do you feel pain somewhere? Answer: ear(L). How intense is the pain? Answer: 5. Does the pain radiate to another location? Answer: nowhere. How precisely is the pain located? Answer: 8. How fast did the pain appear? Answer: 2. Do you have a fever (either felt or measured with a thermometer)? Do you have nasal congestion or a clear runny nose? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your vaccinations up to date?",
+  "Pain Presentation and Description": "The patient is 24 years old and sex is M. Reported clinical evidence: Are you currently being treated or have you recently been treated with an oral antibiotic for an ear infection? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: Answer: sensitive. Characterize your pain: Answer: sharp. Do you feel pain somewhere? Answer: ear(L). How intense is the pain? Answer: 5. Does the pain radiate to another location? Answer: nowhere. How precisely is the pain located? Answer: 8. How fast did the pain appear? Answer: 2. Do you have a fever (either felt or measured with a thermometer)? Do you have nasal congestion or a clear runny nose? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your vaccinations up to date?",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 24 years old and sex is M. Reported clinical evidence: Are you currently being treated or have you recently been treated with an oral antibiotic for an ear infection? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: Answer: sensitive. Characterize your pain: Answer: sharp. Do you feel pain somewhere? Answer: ear(L). How intense is the pain? Answer: 5. Does the pain radiate to another location? Answer: nowhere. How precisely is the pain located? Answer: 8. How fast did the pain appear? Answer: 2. Do you have a fever (either felt or measured with a thermometer)? Do you have nasal congestion or a clear runny nose? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your vaccinations up to date?",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 24 years old and sex is M. Reported clinical evidence: Are you currently being treated or have you recently been treated with an oral antibiotic for an ear infection? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: Answer: sensitive. Characterize your pain: Answer: sharp. Do you feel pain somewhere? Answer: ear(L). How intense is the pain? Answer: 5. Does the pain radiate to another location? Answer: nowhere. How precisely is the pain located? Answer: 8. How fast did the pain appear? Answer: 2. Do you have a fever (either felt or measured with a thermometer)? Do you have nasal congestion or a clear runny nose? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your vaccinations up to date?",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 24 years old and sex is M. Reported clinical evidence: Are you currently being treated or have you recently been treated with an oral antibiotic for an ear infection? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: Answer: sensitive. Characterize your pain: Answer: sharp. Do you feel pain somewhere? Answer: ear(L). How intense is the pain? Answer: 5. Does the pain radiate to another location? Answer: nowhere. How precisely is the pain located? Answer: 8. How fast did the pain appear? Answer: 2. Do you have a fever (either felt or measured with a thermometer)? Do you have nasal congestion or a clear runny nose? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your vaccinations up to date?",
+  "Pain restriction": "The patient is 24 years old and sex is M. Reported clinical evidence: Are you currently being treated or have you recently been treated with an oral antibiotic for an ear infection? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: Answer: sensitive. Characterize your pain: Answer: sharp. Do you feel pain somewhere? Answer: ear(L). How intense is the pain? Answer: 5. Does the pain radiate to another location? Answer: nowhere. How precisely is the pain located? Answer: 8. How fast did the pain appear? Answer: 2. Do you have a fever (either felt or measured with a thermometer)? Do you have nasal congestion or a clear runny nose? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your vaccinations up to date?",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Acute otitis media"
+}

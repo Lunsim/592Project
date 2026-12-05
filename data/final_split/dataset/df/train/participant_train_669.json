@@ -1,0 +1,22 @@
+{
+  "Participant No.": "train_669",
+  "Age": 66,
+  "Sex": "M",
+  "Initial Evidence": "E_194",
+  "Evidences": [
+    "E_116",
+    "E_125",
+    "E_194",
+    "E_204_@_V_10"
+  ],
+  "Case Text": "The patient is 66 years old and male. Chief complaint: Have you noticed a high pitched sound when breathing in? Symptoms: Have you noticed a high pitched sound when breathing in? Yes. Medical history and risk factors: Have you had a cold in the last 2 weeks? Yes. Have you ever been diagnosed with gastroesophageal reflux? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain Presentation and Description": "The patient is 66 years old and male. Chief complaint: Have you noticed a high pitched sound when breathing in? Symptoms: Have you noticed a high pitched sound when breathing in? Yes. Medical history and risk factors: Have you had a cold in the last 2 weeks? Yes. Have you ever been diagnosed with gastroesophageal reflux? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 66 years old and male. Chief complaint: Have you noticed a high pitched sound when breathing in? Symptoms: Have you noticed a high pitched sound when breathing in? Yes. Medical history and risk factors: Have you had a cold in the last 2 weeks? Yes. Have you ever been diagnosed with gastroesophageal reflux? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 66 years old and male. Chief complaint: Have you noticed a high pitched sound when breathing in? Symptoms: Have you noticed a high pitched sound when breathing in? Yes. Medical history and risk factors: Have you had a cold in the last 2 weeks? Yes. Have you ever been diagnosed with gastroesophageal reflux? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 66 years old and male. Chief complaint: Have you noticed a high pitched sound when breathing in? Symptoms: Have you noticed a high pitched sound when breathing in? Yes. Medical history and risk factors: Have you had a cold in the last 2 weeks? Yes. Have you ever been diagnosed with gastroesophageal reflux? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain restriction": "The patient is 66 years old and male. Chief complaint: Have you noticed a high pitched sound when breathing in? Symptoms: Have you noticed a high pitched sound when breathing in? Yes. Medical history and risk factors: Have you had a cold in the last 2 weeks? Yes. Have you ever been diagnosed with gastroesophageal reflux? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Larygospasm"
+}

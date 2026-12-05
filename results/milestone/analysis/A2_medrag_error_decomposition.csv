@@ -1,0 +1,7 @@
+retrieved case,KG hint,n,correct,wrong,error rate %,wrong after normaliser,error % after normaliser
+correct,correct,171,151,20,11.7,12,7.0
+correct,empty,39,34,5,12.8,0,0.0
+correct,wrong,237,174,63,26.6,57,24.1
+wrong,correct,35,20,15,42.9,15,42.9
+wrong,empty,1,0,1,100.0,1,100.0
+wrong,wrong,68,23,45,66.2,41,60.3

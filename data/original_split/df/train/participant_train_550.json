@@ -1,0 +1,26 @@
+{
+  "Participant No.": "train_550",
+  "Age": 65,
+  "Sex": "M",
+  "Initial Evidence": "E_63",
+  "Evidences": [
+    "E_28",
+    "E_38",
+    "E_63",
+    "E_65",
+    "E_84",
+    "E_172",
+    "E_176",
+    "E_204_@_V_10"
+  ],
+  "Case Text": "The patient is 65 years old and sex is M. Reported clinical evidence: Are there any members of your family who have been diagnosed myasthenia gravis? Do you have pain or weakness in your jaw? Do you have difficulty articulating words/speaking? Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing? Do you feel weakness in both arms and/or both legs? Do you have a hard time opening/raising one or both eyelids? Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain Presentation and Description": "The patient is 65 years old and sex is M. Reported clinical evidence: Are there any members of your family who have been diagnosed myasthenia gravis? Do you have pain or weakness in your jaw? Do you have difficulty articulating words/speaking? Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing? Do you feel weakness in both arms and/or both legs? Do you have a hard time opening/raising one or both eyelids? Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 65 years old and sex is M. Reported clinical evidence: Are there any members of your family who have been diagnosed myasthenia gravis? Do you have pain or weakness in your jaw? Do you have difficulty articulating words/speaking? Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing? Do you feel weakness in both arms and/or both legs? Do you have a hard time opening/raising one or both eyelids? Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 65 years old and sex is M. Reported clinical evidence: Are there any members of your family who have been diagnosed myasthenia gravis? Do you have pain or weakness in your jaw? Do you have difficulty articulating words/speaking? Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing? Do you feel weakness in both arms and/or both legs? Do you have a hard time opening/raising one or both eyelids? Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 65 years old and sex is M. Reported clinical evidence: Are there any members of your family who have been diagnosed myasthenia gravis? Do you have pain or weakness in your jaw? Do you have difficulty articulating words/speaking? Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing? Do you feel weakness in both arms and/or both legs? Do you have a hard time opening/raising one or both eyelids? Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain restriction": "The patient is 65 years old and sex is M. Reported clinical evidence: Are there any members of your family who have been diagnosed myasthenia gravis? Do you have pain or weakness in your jaw? Do you have difficulty articulating words/speaking? Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing? Do you feel weakness in both arms and/or both legs? Do you have a hard time opening/raising one or both eyelids? Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Myasthenia gravis"
+}

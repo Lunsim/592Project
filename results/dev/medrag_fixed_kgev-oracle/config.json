@@ -1,0 +1,15 @@
+{
+  "system": "medrag",
+  "prompt": "fixed",
+  "case": "retrieved",
+  "kg": "original",
+  "kg_evidence": "oracle",
+  "input": "once",
+  "samples": 1,
+  "split": "dev",
+  "model": "gpt-6-luna",
+  "workers": 12,
+  "limit": null,
+  "dry_run": false,
+  "name": "medrag_fixed_kgev-oracle"
+}

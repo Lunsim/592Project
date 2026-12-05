@@ -1,0 +1,27 @@
+{
+  "Participant No.": "train_799",
+  "Age": 8,
+  "Sex": "F",
+  "Initial Evidence": "E_202",
+  "Evidences": [
+    "E_4",
+    "E_66",
+    "E_181",
+    "E_190",
+    "E_194",
+    "E_202",
+    "E_204_@_V_10",
+    "E_209",
+    "E_219"
+  ],
+  "Case Text": "The patient is 8 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Do you have nasal congestion or a clear runny nose? Yes. Have you noticed that you produce more saliva than usual? Yes. Have you noticed a high pitched sound when breathing in? Yes. Does the person have a whooping cough? Yes. Are your symptoms more prominent at night? Yes. Medical history and risk factors: Have you or any member of your family ever had croup? Yes. Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain Presentation and Description": "The patient is 8 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Do you have nasal congestion or a clear runny nose? Yes. Have you noticed that you produce more saliva than usual? Yes. Have you noticed a high pitched sound when breathing in? Yes. Does the person have a whooping cough? Yes. Are your symptoms more prominent at night? Yes. Medical history and risk factors: Have you or any member of your family ever had croup? Yes. Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 8 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Do you have nasal congestion or a clear runny nose? Yes. Have you noticed that you produce more saliva than usual? Yes. Have you noticed a high pitched sound when breathing in? Yes. Does the person have a whooping cough? Yes. Are your symptoms more prominent at night? Yes. Medical history and risk factors: Have you or any member of your family ever had croup? Yes. Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 8 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Do you have nasal congestion or a clear runny nose? Yes. Have you noticed that you produce more saliva than usual? Yes. Have you noticed a high pitched sound when breathing in? Yes. Does the person have a whooping cough? Yes. Are your symptoms more prominent at night? Yes. Medical history and risk factors: Have you or any member of your family ever had croup? Yes. Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 8 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Do you have nasal congestion or a clear runny nose? Yes. Have you noticed that you produce more saliva than usual? Yes. Have you noticed a high pitched sound when breathing in? Yes. Does the person have a whooping cough? Yes. Are your symptoms more prominent at night? Yes. Medical history and risk factors: Have you or any member of your family ever had croup? Yes. Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain restriction": "The patient is 8 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Do you have nasal congestion or a clear runny nose? Yes. Have you noticed that you produce more saliva than usual? Yes. Have you noticed a high pitched sound when breathing in? Yes. Does the person have a whooping cough? Yes. Are your symptoms more prominent at night? Yes. Medical history and risk factors: Have you or any member of your family ever had croup? Yes. Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Croup"
+}

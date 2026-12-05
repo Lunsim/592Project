@@ -1,0 +1,25 @@
+{
+  "Participant No.": "train_467",
+  "Age": 29,
+  "Sex": "M",
+  "Initial Evidence": "E_201",
+  "Evidences": [
+    "E_61",
+    "E_66",
+    "E_69",
+    "E_162",
+    "E_201",
+    "E_204_@_V_10",
+    "E_208"
+  ],
+  "Case Text": "The patient is 29 years old and male. Chief complaint: Do you have a cough? Symptoms: Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Are you currently using intravenous drugs? Yes. Do you have diabetes? Yes. Have you traveled out of the country in the last 4 weeks? N. Is your BMI less than 18.5, or are you underweight? Yes.",
+  "Pain Presentation and Description": "The patient is 29 years old and male. Chief complaint: Do you have a cough? Symptoms: Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Are you currently using intravenous drugs? Yes. Do you have diabetes? Yes. Have you traveled out of the country in the last 4 weeks? N. Is your BMI less than 18.5, or are you underweight? Yes.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 29 years old and male. Chief complaint: Do you have a cough? Symptoms: Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Are you currently using intravenous drugs? Yes. Do you have diabetes? Yes. Have you traveled out of the country in the last 4 weeks? N. Is your BMI less than 18.5, or are you underweight? Yes.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 29 years old and male. Chief complaint: Do you have a cough? Symptoms: Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Are you currently using intravenous drugs? Yes. Do you have diabetes? Yes. Have you traveled out of the country in the last 4 weeks? N. Is your BMI less than 18.5, or are you underweight? Yes.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 29 years old and male. Chief complaint: Do you have a cough? Symptoms: Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Are you currently using intravenous drugs? Yes. Do you have diabetes? Yes. Have you traveled out of the country in the last 4 weeks? N. Is your BMI less than 18.5, or are you underweight? Yes.",
+  "Pain restriction": "The patient is 29 years old and male. Chief complaint: Do you have a cough? Symptoms: Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Are you currently using intravenous drugs? Yes. Do you have diabetes? Yes. Have you traveled out of the country in the last 4 weeks? N. Is your BMI less than 18.5, or are you underweight? Yes.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Tuberculosis"
+}

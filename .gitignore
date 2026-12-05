@@ -1,0 +1,21 @@
+# secrets
+.env
+# local / OS
+.DS_Store
+__pycache__/
+*.pyc
+# LLM and embedding caches (large; regenerated on demand)
+results/cache/
+# teammate's original code and outputs (kept locally only)
+teammate/
+# large or unused data
+data/original_split/document_embeddings.npy
+data/final_split/Embeddings_saved/
+data/archive/
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.out
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz

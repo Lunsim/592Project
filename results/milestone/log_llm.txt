@@ -1,0 +1,3 @@
+[llm_gpt-6-luna] 551 done, 0 to run
+llm_gpt-6-luna: 0it [00:00, ?it/s]llm_gpt-6-luna: 0it [00:00, ?it/s]
+wrote /Users/fdely/Desktop/Intro AI/592Project/results/llm_gpt-6-luna.csv (551/551 cases, 5 unparsed)

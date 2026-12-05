@@ -1,0 +1,33 @@
+{
+  "Participant No.": "train_868",
+  "Age": 44,
+  "Sex": "M",
+  "Initial Evidence": "E_66",
+  "Evidences": [
+    "E_45",
+    "E_54_@_V_11",
+    "E_55_@_V_123",
+    "E_56_@_0",
+    "E_57_@_V_123",
+    "E_58_@_0",
+    "E_59_@_0",
+    "E_66",
+    "E_79",
+    "E_161",
+    "E_162",
+    "E_191",
+    "E_201",
+    "E_204_@_V_10",
+    "E_222"
+  ],
+  "Case Text": "The patient is 44 years old and male. Chief complaint: Are you experiencing shortness of breath or difficulty breathing in a significant way? Symptoms: Have you been coughing up blood? Yes. Characterize your pain: NA. Do you feel pain somewhere? nowhere. How intense is the pain? 0. Does the pain radiate to another location? nowhere. How precisely is the pain located? 0. How fast did the pain appear? 0. Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Have you recently had a loss of appetite or do you get full more quickly then usually? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Do you smoke cigarettes? Yes. Are you a former smoker? Yes. Have you traveled out of the country in the last 4 weeks? N. Are you exposed to secondhand cigarette smoke on a daily basis? Yes.",
+  "Pain Presentation and Description": "The patient is 44 years old and male. Chief complaint: Are you experiencing shortness of breath or difficulty breathing in a significant way? Symptoms: Have you been coughing up blood? Yes. Characterize your pain: NA. Do you feel pain somewhere? nowhere. How intense is the pain? 0. Does the pain radiate to another location? nowhere. How precisely is the pain located? 0. How fast did the pain appear? 0. Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Have you recently had a loss of appetite or do you get full more quickly then usually? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Do you smoke cigarettes? Yes. Are you a former smoker? Yes. Have you traveled out of the country in the last 4 weeks? N. Are you exposed to secondhand cigarette smoke on a daily basis? Yes.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 44 years old and male. Chief complaint: Are you experiencing shortness of breath or difficulty breathing in a significant way? Symptoms: Have you been coughing up blood? Yes. Characterize your pain: NA. Do you feel pain somewhere? nowhere. How intense is the pain? 0. Does the pain radiate to another location? nowhere. How precisely is the pain located? 0. How fast did the pain appear? 0. Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Have you recently had a loss of appetite or do you get full more quickly then usually? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Do you smoke cigarettes? Yes. Are you a former smoker? Yes. Have you traveled out of the country in the last 4 weeks? N. Are you exposed to secondhand cigarette smoke on a daily basis? Yes.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 44 years old and male. Chief complaint: Are you experiencing shortness of breath or difficulty breathing in a significant way? Symptoms: Have you been coughing up blood? Yes. Characterize your pain: NA. Do you feel pain somewhere? nowhere. How intense is the pain? 0. Does the pain radiate to another location? nowhere. How precisely is the pain located? 0. How fast did the pain appear? 0. Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Have you recently had a loss of appetite or do you get full more quickly then usually? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Do you smoke cigarettes? Yes. Are you a former smoker? Yes. Have you traveled out of the country in the last 4 weeks? N. Are you exposed to secondhand cigarette smoke on a daily basis? Yes.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 44 years old and male. Chief complaint: Are you experiencing shortness of breath or difficulty breathing in a significant way? Symptoms: Have you been coughing up blood? Yes. Characterize your pain: NA. Do you feel pain somewhere? nowhere. How intense is the pain? 0. Does the pain radiate to another location? nowhere. How precisely is the pain located? 0. How fast did the pain appear? 0. Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Have you recently had a loss of appetite or do you get full more quickly then usually? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Do you smoke cigarettes? Yes. Are you a former smoker? Yes. Have you traveled out of the country in the last 4 weeks? N. Are you exposed to secondhand cigarette smoke on a daily basis? Yes.",
+  "Pain restriction": "The patient is 44 years old and male. Chief complaint: Are you experiencing shortness of breath or difficulty breathing in a significant way? Symptoms: Have you been coughing up blood? Yes. Characterize your pain: NA. Do you feel pain somewhere? nowhere. How intense is the pain? 0. Does the pain radiate to another location? nowhere. How precisely is the pain located? 0. How fast did the pain appear? 0. Are you experiencing shortness of breath or difficulty breathing in a significant way? Yes. Have you recently had a loss of appetite or do you get full more quickly then usually? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Do you smoke cigarettes? Yes. Are you a former smoker? Yes. Have you traveled out of the country in the last 4 weeks? N. Are you exposed to secondhand cigarette smoke on a daily basis? Yes.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Pulmonary neoplasm"
+}

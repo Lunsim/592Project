@@ -1,0 +1,32 @@
+{
+  "Participant No.": "train_87",
+  "Age": 26,
+  "Sex": "F",
+  "Initial Evidence": "E_155",
+  "Evidences": [
+    "E_3",
+    "E_53",
+    "E_54_@_V_192",
+    "E_55_@_V_29",
+    "E_55_@_V_160",
+    "E_55_@_V_197",
+    "E_56_@_9",
+    "E_57_@_V_39",
+    "E_57_@_V_171",
+    "E_58_@_5",
+    "E_59_@_3",
+    "E_155",
+    "E_204_@_V_10",
+    "E_220"
+  ],
+  "Case Text": "The patient is 26 years old and female. Chief complaint: Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: sharp. Do you feel pain somewhere? lower chest, breast(L), epigastric. How intense is the pain? 9. Does the pain radiate to another location? thoracic spine, posterior chest wall(L). How precisely is the pain located? 5. How fast did the pain appear? 3. Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Yes. Do you have pain that is increased when you breathe in deeply? Yes. Medical history and risk factors: Have you ever had a pericarditis? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain Presentation and Description": "The patient is 26 years old and female. Chief complaint: Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: sharp. Do you feel pain somewhere? lower chest, breast(L), epigastric. How intense is the pain? 9. Does the pain radiate to another location? thoracic spine, posterior chest wall(L). How precisely is the pain located? 5. How fast did the pain appear? 3. Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Yes. Do you have pain that is increased when you breathe in deeply? Yes. Medical history and risk factors: Have you ever had a pericarditis? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 26 years old and female. Chief complaint: Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: sharp. Do you feel pain somewhere? lower chest, breast(L), epigastric. How intense is the pain? 9. Does the pain radiate to another location? thoracic spine, posterior chest wall(L). How precisely is the pain located? 5. How fast did the pain appear? 3. Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Yes. Do you have pain that is increased when you breathe in deeply? Yes. Medical history and risk factors: Have you ever had a pericarditis? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 26 years old and female. Chief complaint: Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: sharp. Do you feel pain somewhere? lower chest, breast(L), epigastric. How intense is the pain? 9. Does the pain radiate to another location? thoracic spine, posterior chest wall(L). How precisely is the pain located? 5. How fast did the pain appear? 3. Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Yes. Do you have pain that is increased when you breathe in deeply? Yes. Medical history and risk factors: Have you ever had a pericarditis? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 26 years old and female. Chief complaint: Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: sharp. Do you feel pain somewhere? lower chest, breast(L), epigastric. How intense is the pain? 9. Does the pain radiate to another location? thoracic spine, posterior chest wall(L). How precisely is the pain located? 5. How fast did the pain appear? 3. Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Yes. Do you have pain that is increased when you breathe in deeply? Yes. Medical history and risk factors: Have you ever had a pericarditis? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain restriction": "The patient is 26 years old and female. Chief complaint: Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: sharp. Do you feel pain somewhere? lower chest, breast(L), epigastric. How intense is the pain? 9. Does the pain radiate to another location? thoracic spine, posterior chest wall(L). How precisely is the pain located? 5. How fast did the pain appear? 3. Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Yes. Do you have pain that is increased when you breathe in deeply? Yes. Medical history and risk factors: Have you ever had a pericarditis? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Pericarditis"
+}

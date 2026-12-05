@@ -1,0 +1,10 @@
+,LLM-only,Naive RAG,MedRAG
+valid,490,498,505
+parse_miss,5 (4),5 (4),9 (6)
+multiple,31 (12),25 (11),10 (3)
+hedged,17 (11),11 (9),16 (14)
+synonym,2 (1),3 (2),1 (0)
+refusal,6 (0),9 (0),10 (0)
+empty,0 (0),0 (0),0 (0)
+out_of_list,0 (0),0 (0),0 (0)
+not valid,61,53,46

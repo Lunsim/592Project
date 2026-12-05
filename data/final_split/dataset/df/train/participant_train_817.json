@@ -1,0 +1,33 @@
+{
+  "Participant No.": "train_817",
+  "Age": 11,
+  "Sex": "M",
+  "Initial Evidence": "E_91",
+  "Evidences": [
+    "E_41",
+    "E_45",
+    "E_49",
+    "E_53",
+    "E_54_@_V_181",
+    "E_55_@_V_20",
+    "E_55_@_V_21",
+    "E_55_@_V_148",
+    "E_55_@_V_163",
+    "E_56_@_5",
+    "E_57_@_V_123",
+    "E_58_@_4",
+    "E_59_@_0",
+    "E_91",
+    "E_204_@_V_10"
+  ],
+  "Case Text": "The patient is 11 years old and male. Chief complaint: Do you have a fever (either felt or measured with a thermometer)? Symptoms: Have you been coughing up blood? Yes. Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: burning. Do you feel pain somewhere? tonsil(R), tonsil(L), pharynx, under the jaw. How intense is the pain? 5. Does the pain radiate to another location? nowhere. How precisely is the pain located? 4. How fast did the pain appear? 0. Do you have a fever (either felt or measured with a thermometer)? Yes. Medical history and risk factors: Have you been in contact with a person with similar symptoms in the past 2 weeks? Yes. Do you attend or work in a daycare? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain Presentation and Description": "The patient is 11 years old and male. Chief complaint: Do you have a fever (either felt or measured with a thermometer)? Symptoms: Have you been coughing up blood? Yes. Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: burning. Do you feel pain somewhere? tonsil(R), tonsil(L), pharynx, under the jaw. How intense is the pain? 5. Does the pain radiate to another location? nowhere. How precisely is the pain located? 4. How fast did the pain appear? 0. Do you have a fever (either felt or measured with a thermometer)? Yes. Medical history and risk factors: Have you been in contact with a person with similar symptoms in the past 2 weeks? Yes. Do you attend or work in a daycare? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 11 years old and male. Chief complaint: Do you have a fever (either felt or measured with a thermometer)? Symptoms: Have you been coughing up blood? Yes. Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: burning. Do you feel pain somewhere? tonsil(R), tonsil(L), pharynx, under the jaw. How intense is the pain? 5. Does the pain radiate to another location? nowhere. How precisely is the pain located? 4. How fast did the pain appear? 0. Do you have a fever (either felt or measured with a thermometer)? Yes. Medical history and risk factors: Have you been in contact with a person with similar symptoms in the past 2 weeks? Yes. Do you attend or work in a daycare? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 11 years old and male. Chief complaint: Do you have a fever (either felt or measured with a thermometer)? Symptoms: Have you been coughing up blood? Yes. Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: burning. Do you feel pain somewhere? tonsil(R), tonsil(L), pharynx, under the jaw. How intense is the pain? 5. Does the pain radiate to another location? nowhere. How precisely is the pain located? 4. How fast did the pain appear? 0. Do you have a fever (either felt or measured with a thermometer)? Yes. Medical history and risk factors: Have you been in contact with a person with similar symptoms in the past 2 weeks? Yes. Do you attend or work in a daycare? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 11 years old and male. Chief complaint: Do you have a fever (either felt or measured with a thermometer)? Symptoms: Have you been coughing up blood? Yes. Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: burning. Do you feel pain somewhere? tonsil(R), tonsil(L), pharynx, under the jaw. How intense is the pain? 5. Does the pain radiate to another location? nowhere. How precisely is the pain located? 4. How fast did the pain appear? 0. Do you have a fever (either felt or measured with a thermometer)? Yes. Medical history and risk factors: Have you been in contact with a person with similar symptoms in the past 2 weeks? Yes. Do you attend or work in a daycare? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain restriction": "The patient is 11 years old and male. Chief complaint: Do you have a fever (either felt or measured with a thermometer)? Symptoms: Have you been coughing up blood? Yes. Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: burning. Do you feel pain somewhere? tonsil(R), tonsil(L), pharynx, under the jaw. How intense is the pain? 5. Does the pain radiate to another location? nowhere. How precisely is the pain located? 4. How fast did the pain appear? 0. Do you have a fever (either felt or measured with a thermometer)? Yes. Medical history and risk factors: Have you been in contact with a person with similar symptoms in the past 2 weeks? Yes. Do you attend or work in a daycare? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Viral pharyngitis"
+}

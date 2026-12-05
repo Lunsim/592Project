@@ -1,0 +1,307 @@
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\urlstyle{same}
+\setlist{nosep,topsep=2pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\emergencystretch=2em
+\pagestyle{plain}
+
+\renewcommand{\cite}[1]{\textsuperscript{#1}}
+\newcommand{\heading}[1]{\par\vspace{8pt}{\large #1}\par\vspace{2pt}}
+
+\begin{document}
+
+\begin{center}
+{\LARGE Improving LLM Medical Diagnosis with Knowledge-Graph-Enhanced Retrieval}
+\end{center}
+\vspace{4pt}
+
+Group Member: Jiaqi Li jiaqilee 35600108, Jessica Liu liuyhan 07780287
+
+% ---------------------------------------------------------------------------
+\heading{Problem Motivation and Description:}
+
+\textbf{Motivation:} People increasingly consult large language models (LLMs)
+about their symptoms before visiting a clinician, and an incorrect or
+overconfident diagnosis could delay needed care. LLMs hold broad medical
+knowledge,\cite{1,2} but as stand-alone diagnosticians they can ignore the set
+of allowed answers, hedge, or confuse diseases with overlapping symptoms
+(e.g.\ URTI, viral pharyngitis and influenza). Retrieval-augmented generation
+(RAG) grounds the answer in similar, already-diagnosed cases,\cite{3} but
+retrieved cases do not say which features separate neighbouring diagnoses.
+MedRAG\cite{4} addresses this by adding a diagnostic knowledge graph (KG).
+
+\textbf{Problem Statement:} The input is a patient record from
+DDXPlus:\cite{5} age, sex, chief complaint, and symptoms and medical history
+given as structured evidence. The output is a structured diagnostic report
+whose diagnosis must be one of 48 pathologies. We measure how much
+similar-case retrieval and KG knowledge each contribute to diagnostic accuracy,
+identify whether errors come from retrieval or from reasoning, and propose
+extensions to how retrieved evidence is selected and used.
+
+% ---------------------------------------------------------------------------
+\heading{Related Work:}
+
+\textbf{LLMs for medical diagnosis:} General-purpose LLMs reach expert-level
+scores on medical licensing exams,\cite{1} and careful prompting, such as
+selecting similar solved questions as examples and chain-of-thought
+reasoning, closes much of the gap to domain-tuned models.\cite{2} These
+results come from multiple-choice QA with a handful of options; diagnosis is
+harder because the model must choose among dozens of diseases that share
+symptoms. DDXPlus\cite{5} was built for this setting: about 1.3 million
+synthetic patients covering 49 pathologies, each with a ground-truth diagnosis
+and differential diagnosis. It was originally used to train dedicated
+symptom-checking models rather than to evaluate LLMs.
+
+\textbf{Retrieval-augmented generation:} RAG conditions an LLM's answer on
+retrieved documents, so the model can draw on knowledge it was not trained
+on.\cite{3} Later methods decide when and what to retrieve during generation,
+such as FLARE\cite{6} and Self-RAG.\cite{7} In medicine, Xiong et al.\
+benchmarked RAG across medical corpora, retrievers and LLMs and found that
+these choices change accuracy substantially (their toolkit is also called
+MedRAG but is a different system).\cite{8} A recent systematic study of
+retrieval pipelines for medical QA similarly finds that query reformulation
+and reranking matter.\cite{9} All of these retrieve unstructured text, and
+none explicitly models how candidate diagnoses relate to each other.
+
+\textbf{Knowledge-graph-enhanced RAG:} Graph-based methods organise knowledge
+as entities and relations. GraphRAG builds an entity graph over a corpus to
+answer global questions,\cite{10} and KG-RAG injects a biomedical KG into
+prompts to ground biomedical answers.\cite{11} MedRAG (Zhao et al.)\cite{4}
+targets diagnosis directly. It builds a four-level diagnostic KG by clustering
+diseases into categories and using an LLM to add the manifestations that
+distinguish similar diseases. For each patient it retrieves the relevant part
+of the KG together with similar patient records. On DDXPlus with GPT-4o it
+reports 68.01\% accuracy at the specific-disease level, versus 56.84\% for
+naive RAG and 31--67\% for adaptive RAG methods such as FLARE. However, it
+does not report an LLM-only baseline on DDXPlus, so it is unclear how much of
+the gain comes from retrieval itself. Our study adds that baseline and
+compares all three systems with a newer backbone model.
+
+% ---------------------------------------------------------------------------
+\heading{Method:}
+
+Our method has two parts. We first build three reference systems, including
+MedRAG, under one shared pipeline, so we can measure what retrieval and the KG
+each contribute. We then propose extensions that change how retrieved cases
+and KG knowledge are \emph{selected} and \emph{used}, aimed at the weaknesses
+the reference systems reveal.
+
+\textbf{Reference systems.} All three use the same GPT-6 Luna model, patient
+input, output format, answer parser and evaluation script. The system prompt
+is MedRAG's with only the KG instructions removed (and, for LLM-only, the
+retrieval instruction as well), so the systems differ only in the context given
+to the model.
+\begin{itemize}
+  \item \textbf{LLM-only:} predicts the diagnosis directly from the patient's
+  clinical evidence and the list of allowed diagnoses. MedRAG does not report
+  this baseline on DDXPlus.
+  \item \textbf{Naive RAG:} additionally retrieves the most similar training
+  case (OpenAI \texttt{text-\allowbreak embedding-\allowbreak 3-\allowbreak large}
+  embeddings, inner-product search, top-1) and adds it to the prompt with its
+  confirmed diagnosis.
+  \item \textbf{MedRAG:} further adds disease-level facts from the DDXPlus KG
+  (associated symptoms, medical history, exposures, lifestyle factors and
+  treatments). The public code implements MedRAG's KG step only for its
+  chronic-pain dataset, so we use a label-free adaptation: embed the patient
+  description, match it to the five most similar KG facts, rank diseases by the
+  number of matched facts, and pass the facts of the top-ranked disease.
+\end{itemize}
+We also fixed a bug in the public MedRAG implementation, which embeds the
+training files' \emph{paths} instead of their contents. This makes case
+retrieval effectively random: in our run, the retrieved case had the correct
+disease for only 2.36\% of test patients. We embed the case contents instead.
+
+\textbf{Our extensions.}
+\begin{itemize}
+  \item \textbf{E1. Symptom-level KG retrieval with multiple candidates.}
+  Instead of embedding the whole patient description as one query, we match
+  each reported finding to KG facts separately, aggregate the matches per
+  disease, and pass the top-3 candidate diseases with the facts that
+  distinguish them. We also repair the DDXPlus KG, where only 22 of 54 disease
+  nodes are linked to a disease category and several names are inconsistent,
+  so that sibling diseases in the same category can be compared directly.
+  \item \textbf{E2. Multi-case retrieval with evidence comparison.} We retrieve
+  the top-$K$ similar cases ($K$ = 3 to 10) and prompt the model to list the
+  candidate diagnoses suggested by the cases and the KG, check the patient's
+  findings against each candidate, and only then choose one. The aim is to make
+  the model use good evidence rather than override it.
+  \item \textbf{E3. Constrained diagnosis output.} The model returns exactly one
+  label from the allowed list as structured JSON, followed by a shared label
+  normaliser, removing hedged, multi-label and synonym answers that the parser
+  cannot score.
+  \item \textbf{E4. Error-source diagnostics.} Beyond MedRAG's accuracy metric,
+  we measure the disease prediction rate, case-retrieval Recall@$K$, and how
+  often the KG step selects the true disease. Together these separate
+  retrieval failures from reasoning failures.
+\end{itemize}
+
+\textbf{Implementation.} The pipeline runs cases in parallel, reducing a full
+551-case run from about 2 hours to about 9 minutes; all systems can be
+re-evaluated in under 15 minutes, which makes ablations practical.
+
+% ---------------------------------------------------------------------------
+\heading{Preliminary Evaluation:}
+
+\textbf{Current status:} At this milestone we have implemented and evaluated
+the three reference systems, the retrieval fix, and the diagnostics of E4.
+Extensions E1--E3 are designed but not yet run; the results below are the
+baselines they will be compared against, and they show where each extension is
+needed.
+
+\textbf{Experiment setup:} All systems are evaluated on the same 551 test cases:
+the first 551 cases of the official DDXPlus test split, which follow the
+dataset's natural label distribution (47 diseases, 2 to 31 cases each; a
+balanced setting is part of our completion plan). The
+retrieval database is 1{,}000 cases randomly drawn from the official training
+split; no patient appears in both sets. Each record's evidence codes are
+converted to English using the official evidence definitions, stating every
+present finding explicitly and separating symptoms from medical history. All
+systems use GPT-6 Luna and retrieve the top-1 case, as in MedRAG's default
+setting.
+
+\textbf{Evaluation metrics:}
+\begin{itemize}
+  \item \textbf{Hierarchical diagnostic accuracy}, computed with MedRAG's
+  evaluation script. Each diagnosis maps to a three-level hierarchy:
+  L1 = top-level group (e.g.\ organ systems), L2 = sub-category
+  (e.g.\ respiratory system), L3 = the specific disease.
+  \item \textbf{Disease prediction rate:} the share of generated reports whose
+  diagnosis can be mapped to a valid DDXPlus label.
+  \item \textbf{Retrieval Recall@K:} the share of test cases whose true
+  diagnosis appears among the top-$K$ retrieved training cases.
+\end{itemize}
+
+\textbf{Results:}
+
+\begin{center}
+\small
+Diagnostic accuracy of the reference systems on the 551-case test set (GPT-6 Luna).\\[3pt]
+\begin{tabular}{lcccc}
+\toprule
+Method & Level 1 & Level 2 & Level 3 & Prediction rate\\
+\midrule
+LLM-only    & 80.77\% & 79.85\% & 68.68\% & 89.11\%\\
+Naive RAG   & 87.18\% & 87.00\% & 75.64\% & 90.56\%\\
+MedRAG      & \textbf{88.75\%} & \textbf{88.01\%} & \textbf{76.01\%} & \textbf{91.65\%}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+  \item \textbf{Retrieval provides most of the gain.} Adding one similar case
+  raises Level 3 accuracy by 7.0 points over LLM-only.
+  \item \textbf{The KG adds little so far, because KG retrieval is weak.}
+  MedRAG is the best system on every metric, but only 0.37 points above Naive
+  RAG at Level 3, and the two disagree on few cases (Naive RAG alone is correct
+  on 30, MedRAG alone on 28). The KG step selects the true disease for only
+  37.39\% of patients and finds no matching disease for 40 of them. This
+  motivates E1.
+  \item \textbf{Good evidence is available but not fully used.} Recall@1 is
+  81.13\%, above every system's Level 3 accuracy, and Recall@10 reaches
+  92.92\%. The correct diagnosis is often in front of the model or just outside
+  the top-1. This motivates E2.
+  \item \textbf{Some answers cannot be scored.} 8--11\% of answers do not map to
+  a valid label (e.g.\ ``Inguinal hernia (suspected)'' or several diagnoses at
+  once). This motivates E3.
+\end{itemize}
+
+% ---------------------------------------------------------------------------
+\heading{Completion Plan:}
+
+\textbf{1. Implement and evaluate our extensions.} We will add E1--E3 to
+MedRAG one at a time and report each on the same 551 cases, so the gain of each
+component is visible:
+\begin{itemize}
+  \item \textbf{E1:} compare whole-description vs.\ symptom-level KG matching,
+  and top-1 vs.\ top-3 KG candidates, reporting both how often the true disease
+  is retrieved and the final accuracy.
+  \item \textbf{E2:} vary $K$ = 1, 3, 5, 10 with and without the
+  evidence-comparison prompt.
+  \item \textbf{E3:} compare free-text and constrained JSON output, reporting
+  the prediction rate and accuracy.
+  \item \textbf{Ablation:} KG without retrieved cases, to measure the KG's own
+  contribution.
+\end{itemize}
+
+\textbf{2. What to fix.} Repair the KG (normalise names, add the missing
+category links) as part of E1, and add \emph{Localized edema} (16 test cases)
+to the allowed labels; it is currently impossible for any system to predict.
+
+\textbf{3. Experimental setting and evaluation.}
+\begin{itemize}
+  \item \textbf{Balanced test set:} the current 551 cases follow DDXPlus's
+  natural distribution (from 31 URTI cases down to 2 Ebola cases), so accuracy
+  is dominated by a few common diseases, and Ebola has no example in the
+  retrieval database at all. Following MedRAG's sampling procedure (seed 42),
+  we have already built a class-balanced split: 7 test cases for each of the 48
+  diseases (336 cases) and a retrieval database with 20--21 cases per disease.
+  We will re-run all systems on it to check that our conclusions hold for every
+  disease, not just the frequent ones.
+  \item \textbf{Strict accuracy:} MedRAG's script drops cases with an empty
+  prediction, which inflates accuracy more for systems that fail more often. We
+  will also report accuracy over all test cases with failed answers counted as
+  wrong.
+  \item \textbf{Significance:} differences between systems are small, so we
+  will add a paired significance test and report per-disease accuracy.
+\end{itemize}
+
+\textbf{4. Future extensions.} Scale the balanced evaluation up to the paper's
+full test set (1{,}470 cases); compare open-weight backbones; test on real
+(non-synthetic) clinical notes; and use the KG to suggest follow-up questions
+that best separate the remaining candidate diagnoses.
+
+% ---------------------------------------------------------------------------
+\heading{Reference:}
+\small
+\begin{enumerate}[label=\textsuperscript{\arabic*},leftmargin=*,itemsep=4pt]
+  \item Singhal, K., Azizi, S., Tu, T., Mahdavi, S. S., Wei, J., Chung, H. W., et al.
+  (2023). Large language models encode clinical knowledge. \emph{Nature, 620},
+  172--180. \url{https://arxiv.org/abs/2212.13138}
+  \item Nori, H., Lee, Y. T., Zhang, S., Carignan, D., Edgar, R., Fusi, N., et al.
+  (2023). Can generalist foundation models outcompete special-purpose tuning?
+  Case study in medicine. \emph{arXiv}. \url{https://arxiv.org/abs/2311.16452}
+  \item Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N.,
+  K\"uttler, H., Lewis, M., Yih, W.-T., Rockt\"aschel, T., Riedel, S., \& Kiela, D.
+  (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks.
+  \emph{Advances in Neural Information Processing Systems, 33}.
+  \url{https://arxiv.org/abs/2005.11401}
+  \item Zhao, X., Liu, S., Yang, S.-Y., \& Miao, C. (2025). MedRAG: Enhancing
+  retrieval-augmented generation with knowledge graph-elicited reasoning for
+  healthcare copilot. \emph{Proceedings of the ACM Web Conference 2025},
+  4442--4457. \url{https://arxiv.org/abs/2502.04413}
+  \item Fansi Tchango, A., Goel, R., Wen, Z., Martel, J., \& Ghosn, J. (2022).
+  DDXPlus: A new dataset for automatic medical diagnosis. \emph{NeurIPS 2022
+  Datasets and Benchmarks Track}. \url{https://arxiv.org/abs/2205.09148}
+  \item Jiang, Z., Xu, F. F., Gao, L., Sun, Z., Liu, Q., Dwivedi-Yu, J., Yang, Y.,
+  Callan, J., \& Neubig, G. (2023). Active retrieval augmented generation.
+  \emph{EMNLP 2023}. \url{https://arxiv.org/abs/2305.06983}
+  \item Asai, A., Wu, Z., Wang, Y., Sil, A., \& Hajishirzi, H. (2024). Self-RAG:
+  Learning to retrieve, generate, and critique through self-reflection.
+  \emph{ICLR 2024}. \url{https://arxiv.org/abs/2310.11511}
+  \item Xiong, G., Jin, Q., Lu, Z., \& Zhang, A. (2024). Benchmarking
+  retrieval-augmented generation for medicine. \emph{Findings of the Association
+  for Computational Linguistics: ACL 2024}, 6233--6251.
+  \url{https://aclanthology.org/2024.findings-acl.372/}
+  \item Sultana, N., Moosa, A. M., Rahman, K. A., \& Banik, S. C. (2026). A
+  systematic study of retrieval pipeline design for retrieval-augmented medical
+  question answering. \emph{arXiv}. \url{https://arxiv.org/abs/2604.07274}
+  \item Edge, D., Trinh, H., Cheng, N., Bradley, J., Chao, A., Mody, A., Truitt,
+  S., \& Larson, J. (2024). From local to global: A graph RAG approach to
+  query-focused summarization. \emph{arXiv}.
+  \url{https://arxiv.org/abs/2404.16130}
+  \item Soman, K., Rose, P. W., Morris, J. H., Akbas, R. E., Smith, B., Peetoom,
+  B., et al. (2024). Biomedical knowledge graph-optimized prompt generation for
+  large language models. \emph{Bioinformatics, 40}(9).
+  \url{https://arxiv.org/abs/2311.17330}
+\end{enumerate}
+
+\end{document}

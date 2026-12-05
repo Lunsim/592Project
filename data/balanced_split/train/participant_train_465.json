@@ -1,0 +1,22 @@
+{
+  "Participant No.": "train_465",
+  "Age": 2,
+  "Sex": "F",
+  "Initial Evidence": "E_202",
+  "Evidences": [
+    "E_4",
+    "E_202",
+    "E_204_@_V_10",
+    "E_219"
+  ],
+  "Case Text": "The patient is 2 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Does the person have a whooping cough? Yes. Are your symptoms more prominent at night? Yes. Medical history and risk factors: Have you or any member of your family ever had croup? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain Presentation and Description": "The patient is 2 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Does the person have a whooping cough? Yes. Are your symptoms more prominent at night? Yes. Medical history and risk factors: Have you or any member of your family ever had croup? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 2 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Does the person have a whooping cough? Yes. Are your symptoms more prominent at night? Yes. Medical history and risk factors: Have you or any member of your family ever had croup? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 2 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Does the person have a whooping cough? Yes. Are your symptoms more prominent at night? Yes. Medical history and risk factors: Have you or any member of your family ever had croup? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 2 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Does the person have a whooping cough? Yes. Are your symptoms more prominent at night? Yes. Medical history and risk factors: Have you or any member of your family ever had croup? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain restriction": "The patient is 2 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Does the person have a whooping cough? Yes. Are your symptoms more prominent at night? Yes. Medical history and risk factors: Have you or any member of your family ever had croup? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Croup"
+}

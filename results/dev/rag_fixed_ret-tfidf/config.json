@@ -1,0 +1,22 @@
+{
+  "system": "rag",
+  "prompt": "fixed",
+  "case": "retrieved",
+  "case_k": 1,
+  "case_use": "plain",
+  "kg": "original",
+  "kg_retriever": "medrag",
+  "kg_topn": 1,
+  "kg_use": "hint",
+  "kg_evidence": "retrieved",
+  "retriever": "tfidf",
+  "case_select": "nearest",
+  "input": "once",
+  "samples": 1,
+  "split": "dev",
+  "model": "gpt-6-luna",
+  "workers": 10,
+  "limit": null,
+  "dry_run": false,
+  "name": "rag_fixed_ret-tfidf"
+}

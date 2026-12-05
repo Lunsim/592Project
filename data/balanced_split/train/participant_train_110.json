@@ -1,0 +1,32 @@
+{
+  "Participant No.": "train_110",
+  "Age": 69,
+  "Sex": "M",
+  "Initial Evidence": "E_89",
+  "Evidences": [
+    "E_45",
+    "E_54_@_V_11",
+    "E_55_@_V_123",
+    "E_56_@_0",
+    "E_57_@_V_123",
+    "E_58_@_0",
+    "E_59_@_0",
+    "E_79",
+    "E_89",
+    "E_162",
+    "E_191",
+    "E_204_@_V_10",
+    "E_222",
+    "E_224"
+  ],
+  "Case Text": "The patient is 69 years old and male. Chief complaint: Do you constantly feel fatigued or do you have non-restful sleep? Symptoms: Have you been coughing up blood? Yes. Characterize your pain: NA. Do you feel pain somewhere? nowhere. How intense is the pain? 0. Does the pain radiate to another location? nowhere. How precisely is the pain located? 0. How fast did the pain appear? 0. Do you constantly feel fatigued or do you have non-restful sleep? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Medical history and risk factors: Do you smoke cigarettes? Yes. Are you a former smoker? Yes. Have you traveled out of the country in the last 4 weeks? N. Are you exposed to secondhand cigarette smoke on a daily basis? Yes. Do you have family members who have had lung cancer? Yes.",
+  "Pain Presentation and Description": "The patient is 69 years old and male. Chief complaint: Do you constantly feel fatigued or do you have non-restful sleep? Symptoms: Have you been coughing up blood? Yes. Characterize your pain: NA. Do you feel pain somewhere? nowhere. How intense is the pain? 0. Does the pain radiate to another location? nowhere. How precisely is the pain located? 0. How fast did the pain appear? 0. Do you constantly feel fatigued or do you have non-restful sleep? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Medical history and risk factors: Do you smoke cigarettes? Yes. Are you a former smoker? Yes. Have you traveled out of the country in the last 4 weeks? N. Are you exposed to secondhand cigarette smoke on a daily basis? Yes. Do you have family members who have had lung cancer? Yes.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 69 years old and male. Chief complaint: Do you constantly feel fatigued or do you have non-restful sleep? Symptoms: Have you been coughing up blood? Yes. Characterize your pain: NA. Do you feel pain somewhere? nowhere. How intense is the pain? 0. Does the pain radiate to another location? nowhere. How precisely is the pain located? 0. How fast did the pain appear? 0. Do you constantly feel fatigued or do you have non-restful sleep? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Medical history and risk factors: Do you smoke cigarettes? Yes. Are you a former smoker? Yes. Have you traveled out of the country in the last 4 weeks? N. Are you exposed to secondhand cigarette smoke on a daily basis? Yes. Do you have family members who have had lung cancer? Yes.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 69 years old and male. Chief complaint: Do you constantly feel fatigued or do you have non-restful sleep? Symptoms: Have you been coughing up blood? Yes. Characterize your pain: NA. Do you feel pain somewhere? nowhere. How intense is the pain? 0. Does the pain radiate to another location? nowhere. How precisely is the pain located? 0. How fast did the pain appear? 0. Do you constantly feel fatigued or do you have non-restful sleep? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Medical history and risk factors: Do you smoke cigarettes? Yes. Are you a former smoker? Yes. Have you traveled out of the country in the last 4 weeks? N. Are you exposed to secondhand cigarette smoke on a daily basis? Yes. Do you have family members who have had lung cancer? Yes.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 69 years old and male. Chief complaint: Do you constantly feel fatigued or do you have non-restful sleep? Symptoms: Have you been coughing up blood? Yes. Characterize your pain: NA. Do you feel pain somewhere? nowhere. How intense is the pain? 0. Does the pain radiate to another location? nowhere. How precisely is the pain located? 0. How fast did the pain appear? 0. Do you constantly feel fatigued or do you have non-restful sleep? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Medical history and risk factors: Do you smoke cigarettes? Yes. Are you a former smoker? Yes. Have you traveled out of the country in the last 4 weeks? N. Are you exposed to secondhand cigarette smoke on a daily basis? Yes. Do you have family members who have had lung cancer? Yes.",
+  "Pain restriction": "The patient is 69 years old and male. Chief complaint: Do you constantly feel fatigued or do you have non-restful sleep? Symptoms: Have you been coughing up blood? Yes. Characterize your pain: NA. Do you feel pain somewhere? nowhere. How intense is the pain? 0. Does the pain radiate to another location? nowhere. How precisely is the pain located? 0. How fast did the pain appear? 0. Do you constantly feel fatigued or do you have non-restful sleep? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Medical history and risk factors: Do you smoke cigarettes? Yes. Are you a former smoker? Yes. Have you traveled out of the country in the last 4 weeks? N. Are you exposed to secondhand cigarette smoke on a daily basis? Yes. Do you have family members who have had lung cancer? Yes.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Pulmonary neoplasm"
+}

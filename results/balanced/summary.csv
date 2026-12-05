@@ -1,0 +1,7 @@
+run,n,raw_medrag_L1,raw_medrag_L2,raw_medrag_L3,raw_strict_L3,norm_L1,norm_L2,norm_L3,pred_rate_raw,needs_normaliser,calls/case,prompt_tokens/case,completion_tokens/case,reasoning_tokens/case,k_vote,only_this/only_ref,p_vs_ref
+llm_fixed,343,94.46,92.71,78.13,78.13,94.46,92.71,78.13,100.0,0,1.0,1080.2,946.8,434.8,1,11/35,0.0005
+medrag_fixed,343,96.5,96.21,85.13,85.13,96.5,96.21,85.13,100.0,0,1.0,1625.2,846.0,353.9,1,0/0,1.0
+rag_fixed,343,95.63,95.63,86.59,86.59,95.63,95.63,86.59,100.0,0,1.0,1354.5,920.4,392.3,1,11/6,0.3323
+rag_fixed_cases3_use-compare,343,95.92,95.92,87.17,87.17,95.92,95.92,87.17,100.0,0,1.0,1928.6,929.9,397.1,1,14/7,0.1892
+rag_fixed_ret-tfidf,343,98.25,97.96,90.67,90.67,98.25,97.96,90.67,100.0,0,1.0,1356.2,902.1,377.0,1,24/5,0.0005
+rag_fixed_ret-tfidf_cases3_use-compare,343,98.83,98.83,93.88,93.88,99.13,99.13,93.88,99.71,1,1.0,1934.0,918.6,389.6,1,31/1,0.0

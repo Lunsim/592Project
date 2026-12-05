@@ -1,0 +1,32 @@
+{
+  "Participant No.": "train_40",
+  "Age": 34,
+  "Sex": "M",
+  "Initial Evidence": "E_76",
+  "Evidences": [
+    "E_53",
+    "E_54_@_V_179",
+    "E_54_@_V_180",
+    "E_54_@_V_183",
+    "E_55_@_V_25",
+    "E_55_@_V_167",
+    "E_56_@_8",
+    "E_57_@_V_123",
+    "E_58_@_6",
+    "E_59_@_7",
+    "E_76",
+    "E_82",
+    "E_155",
+    "E_204_@_V_10"
+  ],
+  "Case Text": "The patient is 34 years old and male. Chief complaint: Do you feel slightly dizzy or lightheaded? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: a knife stroke, tugging, heavy. Do you feel pain somewhere? back of head, temple(L). How intense is the pain? 8. Does the pain radiate to another location? nowhere. How precisely is the pain located? 6. How fast did the pain appear? 7. Do you feel slightly dizzy or lightheaded? Yes. Do you feel lightheaded and dizzy or do you feel like you are about to faint? Yes. Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain Presentation and Description": "The patient is 34 years old and male. Chief complaint: Do you feel slightly dizzy or lightheaded? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: a knife stroke, tugging, heavy. Do you feel pain somewhere? back of head, temple(L). How intense is the pain? 8. Does the pain radiate to another location? nowhere. How precisely is the pain located? 6. How fast did the pain appear? 7. Do you feel slightly dizzy or lightheaded? Yes. Do you feel lightheaded and dizzy or do you feel like you are about to faint? Yes. Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 34 years old and male. Chief complaint: Do you feel slightly dizzy or lightheaded? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: a knife stroke, tugging, heavy. Do you feel pain somewhere? back of head, temple(L). How intense is the pain? 8. Does the pain radiate to another location? nowhere. How precisely is the pain located? 6. How fast did the pain appear? 7. Do you feel slightly dizzy or lightheaded? Yes. Do you feel lightheaded and dizzy or do you feel like you are about to faint? Yes. Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 34 years old and male. Chief complaint: Do you feel slightly dizzy or lightheaded? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: a knife stroke, tugging, heavy. Do you feel pain somewhere? back of head, temple(L). How intense is the pain? 8. Does the pain radiate to another location? nowhere. How precisely is the pain located? 6. How fast did the pain appear? 7. Do you feel slightly dizzy or lightheaded? Yes. Do you feel lightheaded and dizzy or do you feel like you are about to faint? Yes. Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 34 years old and male. Chief complaint: Do you feel slightly dizzy or lightheaded? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: a knife stroke, tugging, heavy. Do you feel pain somewhere? back of head, temple(L). How intense is the pain? 8. Does the pain radiate to another location? nowhere. How precisely is the pain located? 6. How fast did the pain appear? 7. Do you feel slightly dizzy or lightheaded? Yes. Do you feel lightheaded and dizzy or do you feel like you are about to faint? Yes. Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain restriction": "The patient is 34 years old and male. Chief complaint: Do you feel slightly dizzy or lightheaded? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: a knife stroke, tugging, heavy. Do you feel pain somewhere? back of head, temple(L). How intense is the pain? 8. Does the pain radiate to another location? nowhere. How precisely is the pain located? 6. How fast did the pain appear? 7. Do you feel slightly dizzy or lightheaded? Yes. Do you feel lightheaded and dizzy or do you feel like you are about to faint? Yes. Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "PSVT"
+}

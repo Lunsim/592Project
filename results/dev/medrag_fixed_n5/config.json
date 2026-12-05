@@ -1,0 +1,22 @@
+{
+  "system": "medrag",
+  "prompt": "fixed",
+  "case": "retrieved",
+  "case_k": 1,
+  "case_use": "plain",
+  "kg": "original",
+  "kg_retriever": "medrag",
+  "kg_topn": 1,
+  "kg_use": "hint",
+  "kg_evidence": "retrieved",
+  "retriever": "dense",
+  "case_select": "nearest",
+  "input": "once",
+  "samples": 5,
+  "split": "dev",
+  "model": "gpt-6-luna",
+  "workers": 10,
+  "limit": null,
+  "dry_run": false,
+  "name": "medrag_fixed_n5"
+}

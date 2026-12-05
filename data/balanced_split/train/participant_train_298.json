@@ -1,0 +1,25 @@
+{
+  "Participant No.": "train_298",
+  "Age": 25,
+  "Sex": "F",
+  "Initial Evidence": "E_170",
+  "Evidences": [
+    "E_86",
+    "E_87",
+    "E_169",
+    "E_170",
+    "E_181",
+    "E_201",
+    "E_204_@_V_10"
+  ],
+  "Case Text": "The patient is 25 years old and female. Chief complaint: Do you have severe itching in one or both eyes? Symptoms: Is your nose or the back of your throat itchy? Yes. Do you have severe itching in one or both eyes? Yes. Do you have nasal congestion or a clear runny nose? Yes. Do you have a cough? Yes. Medical history and risk factors: Do you have any close family members who suffer from allergies (any type), hay fever or eczema? Yes. Do you have any family members who have asthma? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain Presentation and Description": "The patient is 25 years old and female. Chief complaint: Do you have severe itching in one or both eyes? Symptoms: Is your nose or the back of your throat itchy? Yes. Do you have severe itching in one or both eyes? Yes. Do you have nasal congestion or a clear runny nose? Yes. Do you have a cough? Yes. Medical history and risk factors: Do you have any close family members who suffer from allergies (any type), hay fever or eczema? Yes. Do you have any family members who have asthma? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 25 years old and female. Chief complaint: Do you have severe itching in one or both eyes? Symptoms: Is your nose or the back of your throat itchy? Yes. Do you have severe itching in one or both eyes? Yes. Do you have nasal congestion or a clear runny nose? Yes. Do you have a cough? Yes. Medical history and risk factors: Do you have any close family members who suffer from allergies (any type), hay fever or eczema? Yes. Do you have any family members who have asthma? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 25 years old and female. Chief complaint: Do you have severe itching in one or both eyes? Symptoms: Is your nose or the back of your throat itchy? Yes. Do you have severe itching in one or both eyes? Yes. Do you have nasal congestion or a clear runny nose? Yes. Do you have a cough? Yes. Medical history and risk factors: Do you have any close family members who suffer from allergies (any type), hay fever or eczema? Yes. Do you have any family members who have asthma? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 25 years old and female. Chief complaint: Do you have severe itching in one or both eyes? Symptoms: Is your nose or the back of your throat itchy? Yes. Do you have severe itching in one or both eyes? Yes. Do you have nasal congestion or a clear runny nose? Yes. Do you have a cough? Yes. Medical history and risk factors: Do you have any close family members who suffer from allergies (any type), hay fever or eczema? Yes. Do you have any family members who have asthma? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain restriction": "The patient is 25 years old and female. Chief complaint: Do you have severe itching in one or both eyes? Symptoms: Is your nose or the back of your throat itchy? Yes. Do you have severe itching in one or both eyes? Yes. Do you have nasal congestion or a clear runny nose? Yes. Do you have a cough? Yes. Medical history and risk factors: Do you have any close family members who suffer from allergies (any type), hay fever or eczema? Yes. Do you have any family members who have asthma? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Allergic sinusitis"
+}

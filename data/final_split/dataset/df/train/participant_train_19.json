@@ -1,0 +1,27 @@
+{
+  "Participant No.": "train_19",
+  "Age": 69,
+  "Sex": "M",
+  "Initial Evidence": "E_201",
+  "Evidences": [
+    "E_2",
+    "E_44",
+    "E_61",
+    "E_69",
+    "E_78",
+    "E_91",
+    "E_162",
+    "E_201",
+    "E_204_@_V_10"
+  ],
+  "Case Text": "The patient is 69 years old and male. Chief complaint: Do you have a cough? Symptoms: Do you have a fever (either felt or measured with a thermometer)? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Are you infected with the human immunodeficiency virus (HIV)? Yes. Do you take corticosteroids? Yes. Are you currently using intravenous drugs? Yes. Do you have diabetes? Yes. Do you drink alcohol excessively or do you have an addiction to alcohol? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain Presentation and Description": "The patient is 69 years old and male. Chief complaint: Do you have a cough? Symptoms: Do you have a fever (either felt or measured with a thermometer)? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Are you infected with the human immunodeficiency virus (HIV)? Yes. Do you take corticosteroids? Yes. Are you currently using intravenous drugs? Yes. Do you have diabetes? Yes. Do you drink alcohol excessively or do you have an addiction to alcohol? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 69 years old and male. Chief complaint: Do you have a cough? Symptoms: Do you have a fever (either felt or measured with a thermometer)? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Are you infected with the human immunodeficiency virus (HIV)? Yes. Do you take corticosteroids? Yes. Are you currently using intravenous drugs? Yes. Do you have diabetes? Yes. Do you drink alcohol excessively or do you have an addiction to alcohol? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 69 years old and male. Chief complaint: Do you have a cough? Symptoms: Do you have a fever (either felt or measured with a thermometer)? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Are you infected with the human immunodeficiency virus (HIV)? Yes. Do you take corticosteroids? Yes. Are you currently using intravenous drugs? Yes. Do you have diabetes? Yes. Do you drink alcohol excessively or do you have an addiction to alcohol? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 69 years old and male. Chief complaint: Do you have a cough? Symptoms: Do you have a fever (either felt or measured with a thermometer)? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Are you infected with the human immunodeficiency virus (HIV)? Yes. Do you take corticosteroids? Yes. Are you currently using intravenous drugs? Yes. Do you have diabetes? Yes. Do you drink alcohol excessively or do you have an addiction to alcohol? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain restriction": "The patient is 69 years old and male. Chief complaint: Do you have a cough? Symptoms: Do you have a fever (either felt or measured with a thermometer)? Yes. Have you had an involuntary weight loss over the last 3 months? Yes. Do you have a cough? Yes. Medical history and risk factors: Are you infected with the human immunodeficiency virus (HIV)? Yes. Do you take corticosteroids? Yes. Are you currently using intravenous drugs? Yes. Do you have diabetes? Yes. Do you drink alcohol excessively or do you have an addiction to alcohol? Yes. Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Tuberculosis"
+}

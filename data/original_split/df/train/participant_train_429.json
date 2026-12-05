@@ -1,0 +1,27 @@
+{
+  "Participant No.": "train_429",
+  "Age": 27,
+  "Sex": "M",
+  "Initial Evidence": "E_45",
+  "Evidences": [
+    "E_2",
+    "E_44",
+    "E_45",
+    "E_69",
+    "E_78",
+    "E_91",
+    "E_162",
+    "E_201",
+    "E_204_@_V_10"
+  ],
+  "Case Text": "The patient is 27 years old and sex is M. Reported clinical evidence: Are you infected with the human immunodeficiency virus (HIV)? Do you take corticosteroids? Have you been coughing up blood? Do you have diabetes? Do you drink alcohol excessively or do you have an addiction to alcohol? Do you have a fever (either felt or measured with a thermometer)? Have you had an involuntary weight loss over the last 3 months? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain Presentation and Description": "The patient is 27 years old and sex is M. Reported clinical evidence: Are you infected with the human immunodeficiency virus (HIV)? Do you take corticosteroids? Have you been coughing up blood? Do you have diabetes? Do you drink alcohol excessively or do you have an addiction to alcohol? Do you have a fever (either felt or measured with a thermometer)? Have you had an involuntary weight loss over the last 3 months? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 27 years old and sex is M. Reported clinical evidence: Are you infected with the human immunodeficiency virus (HIV)? Do you take corticosteroids? Have you been coughing up blood? Do you have diabetes? Do you drink alcohol excessively or do you have an addiction to alcohol? Do you have a fever (either felt or measured with a thermometer)? Have you had an involuntary weight loss over the last 3 months? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 27 years old and sex is M. Reported clinical evidence: Are you infected with the human immunodeficiency virus (HIV)? Do you take corticosteroids? Have you been coughing up blood? Do you have diabetes? Do you drink alcohol excessively or do you have an addiction to alcohol? Do you have a fever (either felt or measured with a thermometer)? Have you had an involuntary weight loss over the last 3 months? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 27 years old and sex is M. Reported clinical evidence: Are you infected with the human immunodeficiency virus (HIV)? Do you take corticosteroids? Have you been coughing up blood? Do you have diabetes? Do you drink alcohol excessively or do you have an addiction to alcohol? Do you have a fever (either felt or measured with a thermometer)? Have you had an involuntary weight loss over the last 3 months? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain restriction": "The patient is 27 years old and sex is M. Reported clinical evidence: Are you infected with the human immunodeficiency virus (HIV)? Do you take corticosteroids? Have you been coughing up blood? Do you have diabetes? Do you drink alcohol excessively or do you have an addiction to alcohol? Do you have a fever (either felt or measured with a thermometer)? Have you had an involuntary weight loss over the last 3 months? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Tuberculosis"
+}

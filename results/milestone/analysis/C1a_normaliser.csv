@@ -1,0 +1,13 @@
+system,output,protocol,n,L1,L2,L3,pred_rate
+LLM-only,raw,medrag,546,80.77,79.85,68.68,89.11
+LLM-only,raw,strict,551,78.77,77.86,66.79,89.11
+LLM-only,+ normaliser,medrag,545,87.52,86.24,72.48,98.91
+LLM-only,+ normaliser,strict,551,86.57,85.3,71.69,98.91
+Naive RAG,raw,medrag,546,87.18,87.0,75.64,90.56
+Naive RAG,raw,strict,551,84.75,84.57,73.32,90.56
+Naive RAG,+ normaliser,medrag,542,92.62,92.07,79.34,98.37
+Naive RAG,+ normaliser,strict,551,91.11,90.56,78.04,98.37
+MedRAG,raw,medrag,542,88.75,88.01,76.01,91.65
+MedRAG,raw,strict,551,85.48,84.75,72.96,91.65
+MedRAG,+ normaliser,medrag,541,92.79,92.05,78.56,98.19
+MedRAG,+ normaliser,strict,551,91.11,90.38,77.13,98.19

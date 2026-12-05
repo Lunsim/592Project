@@ -1,0 +1,24 @@
+{
+  "Participant No.": "train_790",
+  "Age": 56,
+  "Sex": "F",
+  "Initial Evidence": "E_91",
+  "Evidences": [
+    "E_2",
+    "E_44",
+    "E_61",
+    "E_91",
+    "E_201",
+    "E_204_@_V_10"
+  ],
+  "Case Text": "The patient is 56 years old and sex is F. Reported clinical evidence: Are you infected with the human immunodeficiency virus (HIV)? Do you take corticosteroids? Are you currently using intravenous drugs? Do you have a fever (either felt or measured with a thermometer)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain Presentation and Description": "The patient is 56 years old and sex is F. Reported clinical evidence: Are you infected with the human immunodeficiency virus (HIV)? Do you take corticosteroids? Are you currently using intravenous drugs? Do you have a fever (either felt or measured with a thermometer)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 56 years old and sex is F. Reported clinical evidence: Are you infected with the human immunodeficiency virus (HIV)? Do you take corticosteroids? Are you currently using intravenous drugs? Do you have a fever (either felt or measured with a thermometer)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 56 years old and sex is F. Reported clinical evidence: Are you infected with the human immunodeficiency virus (HIV)? Do you take corticosteroids? Are you currently using intravenous drugs? Do you have a fever (either felt or measured with a thermometer)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 56 years old and sex is F. Reported clinical evidence: Are you infected with the human immunodeficiency virus (HIV)? Do you take corticosteroids? Are you currently using intravenous drugs? Do you have a fever (either felt or measured with a thermometer)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain restriction": "The patient is 56 years old and sex is F. Reported clinical evidence: Are you infected with the human immunodeficiency virus (HIV)? Do you take corticosteroids? Are you currently using intravenous drugs? Do you have a fever (either felt or measured with a thermometer)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Tuberculosis"
+}

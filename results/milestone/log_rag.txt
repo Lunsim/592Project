@@ -1,0 +1,3 @@
+[rag_gpt-6-luna_top1] 551 done, 0 to run
+rag_gpt-6-luna_top1: 0it [00:00, ?it/s]rag_gpt-6-luna_top1: 0it [00:00, ?it/s]
+wrote /Users/fdely/Desktop/Intro AI/592Project/results/rag_gpt-6-luna_top1.csv (551/551 cases, 5 unparsed)

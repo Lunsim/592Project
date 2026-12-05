@@ -1,0 +1,24 @@
+{
+  "Participant No.": "train_966",
+  "Age": 2,
+  "Sex": "F",
+  "Initial Evidence": "E_170",
+  "Evidences": [
+    "E_86",
+    "E_124",
+    "E_170",
+    "E_181",
+    "E_204_@_V_10",
+    "E_207"
+  ],
+  "Case Text": "The patient is 2 years old and sex is F. Reported clinical evidence: Do you have any close family members who suffer from allergies (any type), hay fever or eczema? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have severe itching in one or both eyes? Do you have nasal congestion or a clear runny nose? Have you traveled out of the country in the last 4 weeks? Answer: N. Do you live in in a big city?",
+  "Pain Presentation and Description": "The patient is 2 years old and sex is F. Reported clinical evidence: Do you have any close family members who suffer from allergies (any type), hay fever or eczema? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have severe itching in one or both eyes? Do you have nasal congestion or a clear runny nose? Have you traveled out of the country in the last 4 weeks? Answer: N. Do you live in in a big city?",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 2 years old and sex is F. Reported clinical evidence: Do you have any close family members who suffer from allergies (any type), hay fever or eczema? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have severe itching in one or both eyes? Do you have nasal congestion or a clear runny nose? Have you traveled out of the country in the last 4 weeks? Answer: N. Do you live in in a big city?",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 2 years old and sex is F. Reported clinical evidence: Do you have any close family members who suffer from allergies (any type), hay fever or eczema? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have severe itching in one or both eyes? Do you have nasal congestion or a clear runny nose? Have you traveled out of the country in the last 4 weeks? Answer: N. Do you live in in a big city?",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 2 years old and sex is F. Reported clinical evidence: Do you have any close family members who suffer from allergies (any type), hay fever or eczema? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have severe itching in one or both eyes? Do you have nasal congestion or a clear runny nose? Have you traveled out of the country in the last 4 weeks? Answer: N. Do you live in in a big city?",
+  "Pain restriction": "The patient is 2 years old and sex is F. Reported clinical evidence: Do you have any close family members who suffer from allergies (any type), hay fever or eczema? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have severe itching in one or both eyes? Do you have nasal congestion or a clear runny nose? Have you traveled out of the country in the last 4 weeks? Answer: N. Do you live in in a big city?",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Allergic sinusitis"
+}

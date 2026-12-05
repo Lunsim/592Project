@@ -1,0 +1,30 @@
+{
+  "Participant No.": "train_207",
+  "Age": 78,
+  "Sex": "F",
+  "Initial Evidence": "E_219",
+  "Evidences": [
+    "E_54_@_V_11",
+    "E_55_@_V_123",
+    "E_56_@_0",
+    "E_57_@_V_123",
+    "E_58_@_0",
+    "E_59_@_0",
+    "E_77",
+    "E_97",
+    "E_123",
+    "E_201",
+    "E_204_@_V_10",
+    "E_219"
+  ],
+  "Case Text": "The patient is 78 years old and sex is F. Reported clinical evidence: Characterize your pain: Answer: NA. Do you feel pain somewhere? Answer: nowhere. How intense is the pain? Answer: 0. Does the pain radiate to another location? Answer: nowhere. How precisely is the pain located? Answer: 0. How fast did the pain appear? Answer: 0. Do you have a cough that produces colored or more abundant sputum than usual? Do you have a sore throat? Do you have a chronic obstructive pulmonary disease (COPD)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your symptoms more prominent at night?",
+  "Pain Presentation and Description": "The patient is 78 years old and sex is F. Reported clinical evidence: Characterize your pain: Answer: NA. Do you feel pain somewhere? Answer: nowhere. How intense is the pain? Answer: 0. Does the pain radiate to another location? Answer: nowhere. How precisely is the pain located? Answer: 0. How fast did the pain appear? Answer: 0. Do you have a cough that produces colored or more abundant sputum than usual? Do you have a sore throat? Do you have a chronic obstructive pulmonary disease (COPD)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your symptoms more prominent at night?",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 78 years old and sex is F. Reported clinical evidence: Characterize your pain: Answer: NA. Do you feel pain somewhere? Answer: nowhere. How intense is the pain? Answer: 0. Does the pain radiate to another location? Answer: nowhere. How precisely is the pain located? Answer: 0. How fast did the pain appear? Answer: 0. Do you have a cough that produces colored or more abundant sputum than usual? Do you have a sore throat? Do you have a chronic obstructive pulmonary disease (COPD)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your symptoms more prominent at night?",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 78 years old and sex is F. Reported clinical evidence: Characterize your pain: Answer: NA. Do you feel pain somewhere? Answer: nowhere. How intense is the pain? Answer: 0. Does the pain radiate to another location? Answer: nowhere. How precisely is the pain located? Answer: 0. How fast did the pain appear? Answer: 0. Do you have a cough that produces colored or more abundant sputum than usual? Do you have a sore throat? Do you have a chronic obstructive pulmonary disease (COPD)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your symptoms more prominent at night?",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 78 years old and sex is F. Reported clinical evidence: Characterize your pain: Answer: NA. Do you feel pain somewhere? Answer: nowhere. How intense is the pain? Answer: 0. Does the pain radiate to another location? Answer: nowhere. How precisely is the pain located? Answer: 0. How fast did the pain appear? Answer: 0. Do you have a cough that produces colored or more abundant sputum than usual? Do you have a sore throat? Do you have a chronic obstructive pulmonary disease (COPD)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your symptoms more prominent at night?",
+  "Pain restriction": "The patient is 78 years old and sex is F. Reported clinical evidence: Characterize your pain: Answer: NA. Do you feel pain somewhere? Answer: nowhere. How intense is the pain? Answer: 0. Does the pain radiate to another location? Answer: nowhere. How precisely is the pain located? Answer: 0. How fast did the pain appear? Answer: 0. Do you have a cough that produces colored or more abundant sputum than usual? Do you have a sore throat? Do you have a chronic obstructive pulmonary disease (COPD)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are your symptoms more prominent at night?",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Bronchitis"
+}

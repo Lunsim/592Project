@@ -1,0 +1,30 @@
+{
+  "Participant No.": "train_304",
+  "Age": 43,
+  "Sex": "F",
+  "Initial Evidence": "E_114",
+  "Evidences": [
+    "E_53",
+    "E_54_@_V_161",
+    "E_55_@_V_130",
+    "E_56_@_4",
+    "E_57_@_V_123",
+    "E_58_@_6",
+    "E_59_@_4",
+    "E_91",
+    "E_114",
+    "E_181",
+    "E_204_@_V_10",
+    "E_209"
+  ],
+  "Case Text": "The patient is 43 years old and female. Chief complaint: Are you more irritable or has your mood been very unstable recently? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: sensitive. Do you feel pain somewhere? ear(L). How intense is the pain? 4. Does the pain radiate to another location? nowhere. How precisely is the pain located? 6. How fast did the pain appear? 4. Do you have a fever (either felt or measured with a thermometer)? Yes. Are you more irritable or has your mood been very unstable recently? Yes. Do you have nasal congestion or a clear runny nose? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain Presentation and Description": "The patient is 43 years old and female. Chief complaint: Are you more irritable or has your mood been very unstable recently? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: sensitive. Do you feel pain somewhere? ear(L). How intense is the pain? 4. Does the pain radiate to another location? nowhere. How precisely is the pain located? 6. How fast did the pain appear? 4. Do you have a fever (either felt or measured with a thermometer)? Yes. Are you more irritable or has your mood been very unstable recently? Yes. Do you have nasal congestion or a clear runny nose? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 43 years old and female. Chief complaint: Are you more irritable or has your mood been very unstable recently? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: sensitive. Do you feel pain somewhere? ear(L). How intense is the pain? 4. Does the pain radiate to another location? nowhere. How precisely is the pain located? 6. How fast did the pain appear? 4. Do you have a fever (either felt or measured with a thermometer)? Yes. Are you more irritable or has your mood been very unstable recently? Yes. Do you have nasal congestion or a clear runny nose? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 43 years old and female. Chief complaint: Are you more irritable or has your mood been very unstable recently? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: sensitive. Do you feel pain somewhere? ear(L). How intense is the pain? 4. Does the pain radiate to another location? nowhere. How precisely is the pain located? 6. How fast did the pain appear? 4. Do you have a fever (either felt or measured with a thermometer)? Yes. Are you more irritable or has your mood been very unstable recently? Yes. Do you have nasal congestion or a clear runny nose? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 43 years old and female. Chief complaint: Are you more irritable or has your mood been very unstable recently? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: sensitive. Do you feel pain somewhere? ear(L). How intense is the pain? 4. Does the pain radiate to another location? nowhere. How precisely is the pain located? 6. How fast did the pain appear? 4. Do you have a fever (either felt or measured with a thermometer)? Yes. Are you more irritable or has your mood been very unstable recently? Yes. Do you have nasal congestion or a clear runny nose? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain restriction": "The patient is 43 years old and female. Chief complaint: Are you more irritable or has your mood been very unstable recently? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: sensitive. Do you feel pain somewhere? ear(L). How intense is the pain? 4. Does the pain radiate to another location? nowhere. How precisely is the pain located? 6. How fast did the pain appear? 4. Do you have a fever (either felt or measured with a thermometer)? Yes. Are you more irritable or has your mood been very unstable recently? Yes. Do you have nasal congestion or a clear runny nose? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Acute otitis media"
+}

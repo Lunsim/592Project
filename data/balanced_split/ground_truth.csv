@@ -1,0 +1,344 @@
+PATIENT_ID,Filtered_Diagnoses,PATHOLOGY,src_row
+1,['epiglottitis'],Epiglottitis,90477
+2,['unstable angina'],Unstable angina,3987
+3,['myocarditis'],Myocarditis,74167
+4,['bronchiectasis'],Bronchiectasis,42222
+5,['urti'],URTI,17032
+6,['acute pulmonary edema'],Acute pulmonary edema,29635
+7,['possible nstemi stemi'],Possible NSTEMI / STEMI,4980
+8,['psvt'],PSVT,55362
+9,['spontaneous rib fracture'],Spontaneous rib fracture,5929
+10,['spontaneous pneumothorax'],Spontaneous pneumothorax,109493
+11,['anaphylaxis'],Anaphylaxis,17187
+12,['acute pulmonary edema'],Acute pulmonary edema,57804
+13,['croup'],Croup,31661
+14,['acute rhinosinusitis'],Acute rhinosinusitis,8435
+15,['inguinal hernia'],Inguinal hernia,59014
+16,['guillain barre syndrome'],Guillain-Barré syndrome,32271
+17,['anemia'],Anemia,24346
+18,['ebola'],Ebola,273
+19,['panic attack'],Panic attack,68835
+20,['atrial fibrillation'],Atrial fibrillation,13501
+21,['pericarditis'],Pericarditis,82217
+22,['anaphylaxis'],Anaphylaxis,78598
+23,['acute copd exacerbation infection'],Acute COPD exacerbation / infection,111009
+24,['acute laryngitis'],Acute laryngitis,126501
+25,['bronchitis'],Bronchitis,58252
+26,['psvt'],PSVT,100668
+27,['atrial fibrillation'],Atrial fibrillation,81964
+28,['influenza'],Influenza,126077
+29,['bronchiolitis'],Bronchiolitis,40967
+30,['atrial fibrillation'],Atrial fibrillation,93961
+31,['myocarditis'],Myocarditis,19588
+32,['influenza'],Influenza,68002
+33,['pericarditis'],Pericarditis,106507
+34,['spontaneous rib fracture'],Spontaneous rib fracture,110225
+35,['pulmonary embolism'],Pulmonary embolism,6311
+36,['larygospasm'],Larygospasm,26851
+37,['spontaneous rib fracture'],Spontaneous rib fracture,121568
+38,['psvt'],PSVT,18319
+39,['pericarditis'],Pericarditis,126441
+40,['urti'],URTI,24489
+41,['acute laryngitis'],Acute laryngitis,111063
+42,['pulmonary embolism'],Pulmonary embolism,1428
+43,['acute copd exacerbation infection'],Acute COPD exacerbation / infection,103426
+44,['sle'],SLE,3603
+45,['localized edema'],Localized edema,16242
+46,['pericarditis'],Pericarditis,95969
+47,['pulmonary embolism'],Pulmonary embolism,117898
+48,['pulmonary embolism'],Pulmonary embolism,1188
+49,['bronchiectasis'],Bronchiectasis,70536
+50,['chagas'],Chagas,108018
+51,['anaphylaxis'],Anaphylaxis,71638
+52,['acute laryngitis'],Acute laryngitis,27236
+53,['whooping cough'],Whooping cough,127060
+54,['bronchiolitis'],Bronchiolitis,21590
+55,['anaphylaxis'],Anaphylaxis,15485
+56,['atrial fibrillation'],Atrial fibrillation,63706
+57,['sle'],SLE,132828
+58,['anemia'],Anemia,41457
+59,['cluster headache'],Cluster headache,41491
+60,['psvt'],PSVT,92692
+61,['gerd'],GERD,37013
+62,['pericarditis'],Pericarditis,33062
+63,['localized edema'],Localized edema,77622
+64,['bronchiectasis'],Bronchiectasis,35279
+65,['chronic rhinosinusitis'],Chronic rhinosinusitis,65535
+66,['tuberculosis'],Tuberculosis,23032
+67,['larygospasm'],Larygospasm,82042
+68,['acute dystonic reactions'],Acute dystonic reactions,110279
+69,['chronic rhinosinusitis'],Chronic rhinosinusitis,5463
+70,['scombroid food poisoning'],Scombroid food poisoning,32924
+71,['viral pharyngitis'],Viral pharyngitis,19967
+72,['localized edema'],Localized edema,57903
+73,['acute pulmonary edema'],Acute pulmonary edema,124740
+74,['chronic rhinosinusitis'],Chronic rhinosinusitis,103178
+75,['ebola'],Ebola,31599
+76,['sle'],SLE,109696
+77,['panic attack'],Panic attack,26846
+78,['cluster headache'],Cluster headache,18610
+79,['pneumonia'],Pneumonia,2885
+80,['stable angina'],Stable angina,61401
+81,['chagas'],Chagas,45486
+82,['hiv initial infection'],HIV (initial infection),80233
+83,['bronchiolitis'],Bronchiolitis,127560
+84,['influenza'],Influenza,30256
+85,['panic attack'],Panic attack,57017
+86,['pulmonary embolism'],Pulmonary embolism,127140
+87,['viral pharyngitis'],Viral pharyngitis,87728
+88,['bronchospasm acute asthma exacerbation'],Bronchospasm / acute asthma exacerbation,30403
+89,['gerd'],GERD,19756
+90,['possible nstemi stemi'],Possible NSTEMI / STEMI,47164
+91,['viral pharyngitis'],Viral pharyngitis,130745
+92,['stable angina'],Stable angina,23135
+93,['myasthenia gravis'],Myasthenia gravis,89092
+94,['whooping cough'],Whooping cough,93444
+95,['croup'],Croup,3971
+96,['atrial fibrillation'],Atrial fibrillation,85006
+97,['spontaneous pneumothorax'],Spontaneous pneumothorax,93004
+98,['gerd'],GERD,95982
+99,['ebola'],Ebola,10694
+100,['bronchitis'],Bronchitis,73365
+101,['urti'],URTI,29612
+102,['scombroid food poisoning'],Scombroid food poisoning,86572
+103,['spontaneous rib fracture'],Spontaneous rib fracture,50905
+104,['whooping cough'],Whooping cough,133766
+105,['myocarditis'],Myocarditis,77785
+106,['bronchiolitis'],Bronchiolitis,102939
+107,['spontaneous pneumothorax'],Spontaneous pneumothorax,53446
+108,['myocarditis'],Myocarditis,27806
+109,['hiv initial infection'],HIV (initial infection),117661
+110,['sle'],SLE,107104
+111,['whooping cough'],Whooping cough,129048
+112,['acute copd exacerbation infection'],Acute COPD exacerbation / infection,54732
+113,['possible nstemi stemi'],Possible NSTEMI / STEMI,73700
+114,['boerhaave syndrome'],Boerhaave,17805
+115,['allergic sinusitis'],Allergic sinusitis,4787
+116,['myocarditis'],Myocarditis,51640
+117,['stable angina'],Stable angina,48674
+118,['whooping cough'],Whooping cough,111202
+119,['bronchospasm acute asthma exacerbation'],Bronchospasm / acute asthma exacerbation,75980
+120,['allergic sinusitis'],Allergic sinusitis,8494
+121,['gerd'],GERD,40188
+122,['acute otitis media'],Acute otitis media,72948
+123,['guillain barre syndrome'],Guillain-Barré syndrome,43887
+124,['bronchospasm acute asthma exacerbation'],Bronchospasm / acute asthma exacerbation,20995
+125,['larygospasm'],Larygospasm,123796
+126,['sle'],SLE,69660
+127,['chagas'],Chagas,13016
+128,['localized edema'],Localized edema,44290
+129,['acute pulmonary edema'],Acute pulmonary edema,25528
+130,['urti'],URTI,101530
+131,['possible nstemi stemi'],Possible NSTEMI / STEMI,93872
+132,['allergic sinusitis'],Allergic sinusitis,81723
+133,['bronchospasm acute asthma exacerbation'],Bronchospasm / acute asthma exacerbation,129635
+134,['larygospasm'],Larygospasm,63693
+135,['acute laryngitis'],Acute laryngitis,130300
+136,['possible nstemi stemi'],Possible NSTEMI / STEMI,21930
+137,['spontaneous pneumothorax'],Spontaneous pneumothorax,18603
+138,['chronic rhinosinusitis'],Chronic rhinosinusitis,112951
+139,['allergic sinusitis'],Allergic sinusitis,53653
+140,['viral pharyngitis'],Viral pharyngitis,43692
+141,['myasthenia gravis'],Myasthenia gravis,81627
+142,['bronchitis'],Bronchitis,42118
+143,['hiv initial infection'],HIV (initial infection),41237
+144,['pneumonia'],Pneumonia,2768
+145,['acute rhinosinusitis'],Acute rhinosinusitis,67762
+146,['pericarditis'],Pericarditis,110550
+147,['tuberculosis'],Tuberculosis,123834
+148,['stable angina'],Stable angina,103752
+149,['allergic sinusitis'],Allergic sinusitis,88377
+150,['inguinal hernia'],Inguinal hernia,31673
+151,['unstable angina'],Unstable angina,63804
+152,['whooping cough'],Whooping cough,128868
+153,['epiglottitis'],Epiglottitis,85447
+154,['guillain barre syndrome'],Guillain-Barré syndrome,21588
+155,['pneumonia'],Pneumonia,34311
+156,['viral pharyngitis'],Viral pharyngitis,128843
+157,['hiv initial infection'],HIV (initial infection),94100
+158,['acute laryngitis'],Acute laryngitis,99482
+159,['pancreatic neoplasm'],Pancreatic neoplasm,129507
+160,['cluster headache'],Cluster headache,20609
+161,['stable angina'],Stable angina,34247
+162,['boerhaave syndrome'],Boerhaave,89545
+163,['inguinal hernia'],Inguinal hernia,6948
+164,['anemia'],Anemia,96190
+165,['allergic sinusitis'],Allergic sinusitis,131187
+166,['spontaneous pneumothorax'],Spontaneous pneumothorax,53109
+167,['psvt'],PSVT,111996
+168,['pancreatic neoplasm'],Pancreatic neoplasm,6430
+169,['bronchospasm acute asthma exacerbation'],Bronchospasm / acute asthma exacerbation,134359
+170,['larygospasm'],Larygospasm,33763
+171,['acute rhinosinusitis'],Acute rhinosinusitis,6904
+172,['bronchospasm acute asthma exacerbation'],Bronchospasm / acute asthma exacerbation,10801
+173,['scombroid food poisoning'],Scombroid food poisoning,66034
+174,['acute copd exacerbation infection'],Acute COPD exacerbation / infection,93437
+175,['spontaneous pneumothorax'],Spontaneous pneumothorax,27568
+176,['acute pulmonary edema'],Acute pulmonary edema,106775
+177,['pneumonia'],Pneumonia,108772
+178,['pericarditis'],Pericarditis,90323
+179,['chagas'],Chagas,77358
+180,['sarcoidosis'],Sarcoidosis,84399
+181,['pneumonia'],Pneumonia,86097
+182,['influenza'],Influenza,77523
+183,['boerhaave syndrome'],Boerhaave,122870
+184,['scombroid food poisoning'],Scombroid food poisoning,40439
+185,['influenza'],Influenza,38373
+186,['epiglottitis'],Epiglottitis,6599
+187,['sle'],SLE,67205
+188,['scombroid food poisoning'],Scombroid food poisoning,26200
+189,['acute rhinosinusitis'],Acute rhinosinusitis,78966
+190,['sarcoidosis'],Sarcoidosis,13532
+191,['acute dystonic reactions'],Acute dystonic reactions,36795
+192,['urti'],URTI,116858
+193,['bronchiectasis'],Bronchiectasis,91199
+194,['chagas'],Chagas,97047
+195,['cluster headache'],Cluster headache,84270
+196,['tuberculosis'],Tuberculosis,54385
+197,['possible nstemi stemi'],Possible NSTEMI / STEMI,7220
+198,['atrial fibrillation'],Atrial fibrillation,13898
+199,['acute dystonic reactions'],Acute dystonic reactions,126382
+200,['panic attack'],Panic attack,91502
+201,['stable angina'],Stable angina,109812
+202,['anemia'],Anemia,34066
+203,['acute otitis media'],Acute otitis media,35576
+204,['pneumonia'],Pneumonia,72598
+205,['acute rhinosinusitis'],Acute rhinosinusitis,54337
+206,['myasthenia gravis'],Myasthenia gravis,123518
+207,['epiglottitis'],Epiglottitis,95443
+208,['anemia'],Anemia,104390
+209,['guillain barre syndrome'],Guillain-Barré syndrome,45970
+210,['larygospasm'],Larygospasm,69919
+211,['cluster headache'],Cluster headache,116842
+212,['acute dystonic reactions'],Acute dystonic reactions,79424
+213,['pulmonary neoplasm'],Pulmonary neoplasm,119214
+214,['sarcoidosis'],Sarcoidosis,28483
+215,['myocarditis'],Myocarditis,15898
+216,['bronchitis'],Bronchitis,93436
+217,['anaphylaxis'],Anaphylaxis,70270
+218,['chronic rhinosinusitis'],Chronic rhinosinusitis,44573
+219,['bronchospasm acute asthma exacerbation'],Bronchospasm / acute asthma exacerbation,77121
+220,['acute copd exacerbation infection'],Acute COPD exacerbation / infection,6964
+221,['croup'],Croup,103058
+222,['pulmonary neoplasm'],Pulmonary neoplasm,71651
+223,['pulmonary neoplasm'],Pulmonary neoplasm,55518
+224,['unstable angina'],Unstable angina,76960
+225,['anaphylaxis'],Anaphylaxis,79994
+226,['possible nstemi stemi'],Possible NSTEMI / STEMI,99354
+227,['ebola'],Ebola,6530
+228,['ebola'],Ebola,126681
+229,['stable angina'],Stable angina,47552
+230,['acute copd exacerbation infection'],Acute COPD exacerbation / infection,19477
+231,['pancreatic neoplasm'],Pancreatic neoplasm,30128
+232,['bronchitis'],Bronchitis,78810
+233,['influenza'],Influenza,77717
+234,['boerhaave syndrome'],Boerhaave,41333
+235,['croup'],Croup,47000
+236,['unstable angina'],Unstable angina,98228
+237,['ebola'],Ebola,129361
+238,['influenza'],Influenza,76873
+239,['pancreatic neoplasm'],Pancreatic neoplasm,92434
+240,['anemia'],Anemia,20058
+241,['viral pharyngitis'],Viral pharyngitis,14554
+242,['hiv initial infection'],HIV (initial infection),23936
+243,['sarcoidosis'],Sarcoidosis,100912
+244,['boerhaave syndrome'],Boerhaave,88175
+245,['spontaneous pneumothorax'],Spontaneous pneumothorax,61385
+246,['croup'],Croup,89376
+247,['sarcoidosis'],Sarcoidosis,57586
+248,['acute dystonic reactions'],Acute dystonic reactions,15803
+249,['myasthenia gravis'],Myasthenia gravis,1848
+250,['epiglottitis'],Epiglottitis,7222
+251,['scombroid food poisoning'],Scombroid food poisoning,67447
+252,['localized edema'],Localized edema,78485
+253,['sarcoidosis'],Sarcoidosis,19249
+254,['gerd'],GERD,72635
+255,['inguinal hernia'],Inguinal hernia,105183
+256,['guillain barre syndrome'],Guillain-Barré syndrome,73054
+257,['panic attack'],Panic attack,106087
+258,['croup'],Croup,7763
+259,['inguinal hernia'],Inguinal hernia,93869
+260,['panic attack'],Panic attack,15987
+261,['myasthenia gravis'],Myasthenia gravis,97452
+262,['myasthenia gravis'],Myasthenia gravis,15656
+263,['pancreatic neoplasm'],Pancreatic neoplasm,34227
+264,['sarcoidosis'],Sarcoidosis,81539
+265,['epiglottitis'],Epiglottitis,28165
+266,['acute laryngitis'],Acute laryngitis,111552
+267,['pulmonary embolism'],Pulmonary embolism,112884
+268,['epiglottitis'],Epiglottitis,105946
+269,['psvt'],PSVT,86158
+270,['localized edema'],Localized edema,28717
+271,['bronchiolitis'],Bronchiolitis,40981
+272,['cluster headache'],Cluster headache,13852
+273,['acute otitis media'],Acute otitis media,100338
+274,['acute pulmonary edema'],Acute pulmonary edema,134281
+275,['myasthenia gravis'],Myasthenia gravis,99053
+276,['boerhaave syndrome'],Boerhaave,127828
+277,['unstable angina'],Unstable angina,130886
+278,['unstable angina'],Unstable angina,24175
+279,['atrial fibrillation'],Atrial fibrillation,21513
+280,['larygospasm'],Larygospasm,56777
+281,['viral pharyngitis'],Viral pharyngitis,1638
+282,['bronchitis'],Bronchitis,40162
+283,['scombroid food poisoning'],Scombroid food poisoning,102234
+284,['tuberculosis'],Tuberculosis,105419
+285,['bronchiolitis'],Bronchiolitis,43542
+286,['spontaneous rib fracture'],Spontaneous rib fracture,97106
+287,['pulmonary neoplasm'],Pulmonary neoplasm,4140
+288,['bronchiolitis'],Bronchiolitis,55458
+289,['acute otitis media'],Acute otitis media,21145
+290,['myocarditis'],Myocarditis,50729
+291,['sle'],SLE,71731
+292,['ebola'],Ebola,51343
+293,['psvt'],PSVT,42483
+294,['inguinal hernia'],Inguinal hernia,95295
+295,['gerd'],GERD,96529
+296,['inguinal hernia'],Inguinal hernia,102088
+297,['spontaneous rib fracture'],Spontaneous rib fracture,45630
+298,['croup'],Croup,46494
+299,['pancreatic neoplasm'],Pancreatic neoplasm,113346
+300,['anaphylaxis'],Anaphylaxis,1308
+301,['urti'],URTI,103526
+302,['acute otitis media'],Acute otitis media,19635
+303,['chagas'],Chagas,58347
+304,['bronchiectasis'],Bronchiectasis,35879
+305,['hiv initial infection'],HIV (initial infection),113953
+306,['chagas'],Chagas,55796
+307,['unstable angina'],Unstable angina,17562
+308,['boerhaave syndrome'],Boerhaave,11184
+309,['tuberculosis'],Tuberculosis,116677
+310,['pulmonary neoplasm'],Pulmonary neoplasm,131289
+311,['acute dystonic reactions'],Acute dystonic reactions,120961
+312,['acute laryngitis'],Acute laryngitis,102782
+313,['bronchiectasis'],Bronchiectasis,12923
+314,['panic attack'],Panic attack,121290
+315,['tuberculosis'],Tuberculosis,2481
+316,['bronchiectasis'],Bronchiectasis,71596
+317,['acute rhinosinusitis'],Acute rhinosinusitis,59892
+318,['cluster headache'],Cluster headache,26775
+319,['allergic sinusitis'],Allergic sinusitis,87131
+320,['acute otitis media'],Acute otitis media,130395
+321,['pulmonary neoplasm'],Pulmonary neoplasm,122712
+322,['acute rhinosinusitis'],Acute rhinosinusitis,30634
+323,['pancreatic neoplasm'],Pancreatic neoplasm,101317
+324,['anemia'],Anemia,94810
+325,['tuberculosis'],Tuberculosis,77252
+326,['pulmonary embolism'],Pulmonary embolism,122226
+327,['acute dystonic reactions'],Acute dystonic reactions,6824
+328,['acute pulmonary edema'],Acute pulmonary edema,17141
+329,['whooping cough'],Whooping cough,129096
+330,['localized edema'],Localized edema,10493
+331,['guillain barre syndrome'],Guillain-Barré syndrome,11872
+332,['chronic rhinosinusitis'],Chronic rhinosinusitis,98922
+333,['guillain barre syndrome'],Guillain-Barré syndrome,27134
+334,['pulmonary neoplasm'],Pulmonary neoplasm,112130
+335,['hiv initial infection'],HIV (initial infection),24764
+336,['chronic rhinosinusitis'],Chronic rhinosinusitis,10234
+337,['urti'],URTI,8604
+338,['acute copd exacerbation infection'],Acute COPD exacerbation / infection,111267
+339,['gerd'],GERD,83661
+340,['pneumonia'],Pneumonia,8355
+341,['bronchitis'],Bronchitis,71843
+342,['spontaneous rib fracture'],Spontaneous rib fracture,64396
+343,['acute otitis media'],Acute otitis media,59199

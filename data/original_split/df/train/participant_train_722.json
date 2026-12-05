@@ -1,0 +1,23 @@
+{
+  "Participant No.": "train_722",
+  "Age": 49,
+  "Sex": "M",
+  "Initial Evidence": "E_181",
+  "Evidences": [
+    "E_87",
+    "E_124",
+    "E_169",
+    "E_181",
+    "E_204_@_V_10"
+  ],
+  "Case Text": "The patient is 49 years old and sex is M. Reported clinical evidence: Do you have any family members who have asthma? Do you have asthma or have you ever had to use a bronchodilator in the past? Is your nose or the back of your throat itchy? Do you have nasal congestion or a clear runny nose? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain Presentation and Description": "The patient is 49 years old and sex is M. Reported clinical evidence: Do you have any family members who have asthma? Do you have asthma or have you ever had to use a bronchodilator in the past? Is your nose or the back of your throat itchy? Do you have nasal congestion or a clear runny nose? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 49 years old and sex is M. Reported clinical evidence: Do you have any family members who have asthma? Do you have asthma or have you ever had to use a bronchodilator in the past? Is your nose or the back of your throat itchy? Do you have nasal congestion or a clear runny nose? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 49 years old and sex is M. Reported clinical evidence: Do you have any family members who have asthma? Do you have asthma or have you ever had to use a bronchodilator in the past? Is your nose or the back of your throat itchy? Do you have nasal congestion or a clear runny nose? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 49 years old and sex is M. Reported clinical evidence: Do you have any family members who have asthma? Do you have asthma or have you ever had to use a bronchodilator in the past? Is your nose or the back of your throat itchy? Do you have nasal congestion or a clear runny nose? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain restriction": "The patient is 49 years old and sex is M. Reported clinical evidence: Do you have any family members who have asthma? Do you have asthma or have you ever had to use a bronchodilator in the past? Is your nose or the back of your throat itchy? Do you have nasal congestion or a clear runny nose? Have you traveled out of the country in the last 4 weeks? Answer: N.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Allergic sinusitis"
+}

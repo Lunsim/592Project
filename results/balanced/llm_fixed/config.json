@@ -1,0 +1,20 @@
+{
+  "system": "llm",
+  "prompt": "fixed",
+  "case": "retrieved",
+  "case_k": 1,
+  "case_use": "plain",
+  "kg": "original",
+  "kg_retriever": "medrag",
+  "kg_topn": 1,
+  "kg_use": "hint",
+  "kg_evidence": "retrieved",
+  "input": "once",
+  "samples": 1,
+  "split": "balanced",
+  "model": "gpt-6-luna",
+  "workers": 12,
+  "limit": null,
+  "dry_run": false,
+  "name": "llm_fixed"
+}

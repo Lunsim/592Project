@@ -1,0 +1,33 @@
+{
+  "Participant No.": "train_281",
+  "Age": 12,
+  "Sex": "F",
+  "Initial Evidence": "E_181",
+  "Evidences": [
+    "E_53",
+    "E_54_@_V_112",
+    "E_54_@_V_179",
+    "E_54_@_V_180",
+    "E_55_@_V_89",
+    "E_55_@_V_108",
+    "E_55_@_V_109",
+    "E_55_@_V_125",
+    "E_55_@_V_126",
+    "E_56_@_10",
+    "E_57_@_V_123",
+    "E_58_@_9",
+    "E_59_@_10",
+    "E_181",
+    "E_204_@_V_10"
+  ],
+  "Case Text": "The patient is 12 years old and female. Chief complaint: Do you have nasal congestion or a clear runny nose? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: haunting, a knife stroke, tugging. Do you feel pain somewhere? forehead, cheek(R), cheek(L), eye(R), eye(L). How intense is the pain? 10. Does the pain radiate to another location? nowhere. How precisely is the pain located? 9. How fast did the pain appear? 10. Do you have nasal congestion or a clear runny nose? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain Presentation and Description": "The patient is 12 years old and female. Chief complaint: Do you have nasal congestion or a clear runny nose? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: haunting, a knife stroke, tugging. Do you feel pain somewhere? forehead, cheek(R), cheek(L), eye(R), eye(L). How intense is the pain? 10. Does the pain radiate to another location? nowhere. How precisely is the pain located? 9. How fast did the pain appear? 10. Do you have nasal congestion or a clear runny nose? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 12 years old and female. Chief complaint: Do you have nasal congestion or a clear runny nose? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: haunting, a knife stroke, tugging. Do you feel pain somewhere? forehead, cheek(R), cheek(L), eye(R), eye(L). How intense is the pain? 10. Does the pain radiate to another location? nowhere. How precisely is the pain located? 9. How fast did the pain appear? 10. Do you have nasal congestion or a clear runny nose? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 12 years old and female. Chief complaint: Do you have nasal congestion or a clear runny nose? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: haunting, a knife stroke, tugging. Do you feel pain somewhere? forehead, cheek(R), cheek(L), eye(R), eye(L). How intense is the pain? 10. Does the pain radiate to another location? nowhere. How precisely is the pain located? 9. How fast did the pain appear? 10. Do you have nasal congestion or a clear runny nose? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 12 years old and female. Chief complaint: Do you have nasal congestion or a clear runny nose? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: haunting, a knife stroke, tugging. Do you feel pain somewhere? forehead, cheek(R), cheek(L), eye(R), eye(L). How intense is the pain? 10. Does the pain radiate to another location? nowhere. How precisely is the pain located? 9. How fast did the pain appear? 10. Do you have nasal congestion or a clear runny nose? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain restriction": "The patient is 12 years old and female. Chief complaint: Do you have nasal congestion or a clear runny nose? Symptoms: Do you have pain somewhere, related to your reason for consulting? Yes. Characterize your pain: haunting, a knife stroke, tugging. Do you feel pain somewhere? forehead, cheek(R), cheek(L), eye(R), eye(L). How intense is the pain? 10. Does the pain radiate to another location? nowhere. How precisely is the pain located? 9. How fast did the pain appear? 10. Do you have nasal congestion or a clear runny nose? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Cluster headache"
+}

@@ -1,0 +1,25 @@
+{
+  "Participant No.": "train_511",
+  "Age": 72,
+  "Sex": "M",
+  "Initial Evidence": "E_201",
+  "Evidences": [
+    "E_18",
+    "E_45",
+    "E_77",
+    "E_124",
+    "E_201",
+    "E_204_@_V_10",
+    "E_227"
+  ],
+  "Case Text": "The patient is 72 years old and sex is M. Reported clinical evidence: Do you have cystic fibrosis? Have you been coughing up blood? Do you have a cough that produces colored or more abundant sputum than usual? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are you immunosuppressed?",
+  "Pain Presentation and Description": "The patient is 72 years old and sex is M. Reported clinical evidence: Do you have cystic fibrosis? Have you been coughing up blood? Do you have a cough that produces colored or more abundant sputum than usual? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are you immunosuppressed?",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 72 years old and sex is M. Reported clinical evidence: Do you have cystic fibrosis? Have you been coughing up blood? Do you have a cough that produces colored or more abundant sputum than usual? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are you immunosuppressed?",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 72 years old and sex is M. Reported clinical evidence: Do you have cystic fibrosis? Have you been coughing up blood? Do you have a cough that produces colored or more abundant sputum than usual? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are you immunosuppressed?",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 72 years old and sex is M. Reported clinical evidence: Do you have cystic fibrosis? Have you been coughing up blood? Do you have a cough that produces colored or more abundant sputum than usual? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are you immunosuppressed?",
+  "Pain restriction": "The patient is 72 years old and sex is M. Reported clinical evidence: Do you have cystic fibrosis? Have you been coughing up blood? Do you have a cough that produces colored or more abundant sputum than usual? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have a cough? Have you traveled out of the country in the last 4 weeks? Answer: N. Are you immunosuppressed?",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Bronchiectasis"
+}

@@ -1,0 +1,552 @@
+PATIENT_ID,Filtered_Diagnoses,PATHOLOGY
+1,['gerd'],GERD
+2,['bronchitis'],Bronchitis
+3,['acute dystonic reactions'],Acute dystonic reactions
+4,['acute laryngitis'],Acute laryngitis
+5,['urti'],URTI
+6,['urti'],URTI
+7,['inguinal hernia'],Inguinal hernia
+8,['spontaneous pneumothorax'],Spontaneous pneumothorax
+9,['bronchitis'],Bronchitis
+10,['gerd'],GERD
+11,['bronchitis'],Bronchitis
+12,['bronchitis'],Bronchitis
+13,['urti'],URTI
+14,['anemia'],Anemia
+15,['larygospasm'],Larygospasm
+16,['urti'],URTI
+17,['urti'],URTI
+18,['chronic rhinosinusitis'],Chronic rhinosinusitis
+19,['bronchitis'],Bronchitis
+20,['panic attack'],Panic attack
+21,['pulmonary embolism'],Pulmonary embolism
+22,['spontaneous pneumothorax'],Spontaneous pneumothorax
+23,['influenza'],Influenza
+24,['panic attack'],Panic attack
+25,['influenza'],Influenza
+26,['acute dystonic reactions'],Acute dystonic reactions
+27,['acute otitis media'],Acute otitis media
+28,['pulmonary embolism'],Pulmonary embolism
+29,['spontaneous rib fracture'],Spontaneous rib fracture
+30,['atrial fibrillation'],Atrial fibrillation
+31,['pneumonia'],Pneumonia
+32,['spontaneous rib fracture'],Spontaneous rib fracture
+33,['anemia'],Anemia
+34,['urti'],URTI
+35,['gerd'],GERD
+36,['influenza'],Influenza
+37,['viral pharyngitis'],Viral pharyngitis
+38,['viral pharyngitis'],Viral pharyngitis
+39,['localized edema'],Localized edema
+40,['localized edema'],Localized edema
+41,['gerd'],GERD
+42,['atrial fibrillation'],Atrial fibrillation
+43,['inguinal hernia'],Inguinal hernia
+44,['bronchitis'],Bronchitis
+45,['epiglottitis'],Epiglottitis
+46,['pulmonary embolism'],Pulmonary embolism
+47,['hiv initial infection'],HIV (initial infection)
+48,['pericarditis'],Pericarditis
+49,['pancreatic neoplasm'],Pancreatic neoplasm
+50,['acute laryngitis'],Acute laryngitis
+51,['acute rhinosinusitis'],Acute rhinosinusitis
+52,['viral pharyngitis'],Viral pharyngitis
+53,['urti'],URTI
+54,['anemia'],Anemia
+55,['cluster headache'],Cluster headache
+56,['sarcoidosis'],Sarcoidosis
+57,['epiglottitis'],Epiglottitis
+58,['pericarditis'],Pericarditis
+59,['larygospasm'],Larygospasm
+60,['acute otitis media'],Acute otitis media
+61,['panic attack'],Panic attack
+62,['stable angina'],Stable angina
+63,['acute dystonic reactions'],Acute dystonic reactions
+64,['atrial fibrillation'],Atrial fibrillation
+65,['pneumonia'],Pneumonia
+66,['inguinal hernia'],Inguinal hernia
+67,['pneumonia'],Pneumonia
+68,['epiglottitis'],Epiglottitis
+69,['viral pharyngitis'],Viral pharyngitis
+70,['urti'],URTI
+71,['urti'],URTI
+72,['viral pharyngitis'],Viral pharyngitis
+73,['allergic sinusitis'],Allergic sinusitis
+74,['psvt'],PSVT
+75,['urti'],URTI
+76,['pulmonary embolism'],Pulmonary embolism
+77,['possible nstemi stemi'],Possible NSTEMI / STEMI
+78,['panic attack'],Panic attack
+79,['viral pharyngitis'],Viral pharyngitis
+80,['bronchiectasis'],Bronchiectasis
+81,['spontaneous pneumothorax'],Spontaneous pneumothorax
+82,['acute copd exacerbation infection'],Acute COPD exacerbation / infection
+83,['cluster headache'],Cluster headache
+84,['atrial fibrillation'],Atrial fibrillation
+85,['atrial fibrillation'],Atrial fibrillation
+86,['panic attack'],Panic attack
+87,['gerd'],GERD
+88,['anemia'],Anemia
+89,['myocarditis'],Myocarditis
+90,['pulmonary embolism'],Pulmonary embolism
+91,['tuberculosis'],Tuberculosis
+92,['pulmonary embolism'],Pulmonary embolism
+93,['acute laryngitis'],Acute laryngitis
+94,['urti'],URTI
+95,['acute pulmonary edema'],Acute pulmonary edema
+96,['scombroid food poisoning'],Scombroid food poisoning
+97,['localized edema'],Localized edema
+98,['panic attack'],Panic attack
+99,['pulmonary embolism'],Pulmonary embolism
+100,['cluster headache'],Cluster headache
+101,['atrial fibrillation'],Atrial fibrillation
+102,['acute dystonic reactions'],Acute dystonic reactions
+103,['bronchospasm acute asthma exacerbation'],Bronchospasm / acute asthma exacerbation
+104,['myasthenia gravis'],Myasthenia gravis
+105,['acute otitis media'],Acute otitis media
+106,['pericarditis'],Pericarditis
+107,['anemia'],Anemia
+108,['sle'],SLE
+109,['sarcoidosis'],Sarcoidosis
+110,['anemia'],Anemia
+111,['viral pharyngitis'],Viral pharyngitis
+112,['sarcoidosis'],Sarcoidosis
+113,['urti'],URTI
+114,['cluster headache'],Cluster headache
+115,['hiv initial infection'],HIV (initial infection)
+116,['panic attack'],Panic attack
+117,['acute dystonic reactions'],Acute dystonic reactions
+118,['pulmonary neoplasm'],Pulmonary neoplasm
+119,['anemia'],Anemia
+120,['stable angina'],Stable angina
+121,['localized edema'],Localized edema
+122,['cluster headache'],Cluster headache
+123,['hiv initial infection'],HIV (initial infection)
+124,['hiv initial infection'],HIV (initial infection)
+125,['spontaneous rib fracture'],Spontaneous rib fracture
+126,['anaphylaxis'],Anaphylaxis
+127,['bronchitis'],Bronchitis
+128,['boerhaave syndrome'],Boerhaave
+129,['acute laryngitis'],Acute laryngitis
+130,['urti'],URTI
+131,['viral pharyngitis'],Viral pharyngitis
+132,['anemia'],Anemia
+133,['allergic sinusitis'],Allergic sinusitis
+134,['acute laryngitis'],Acute laryngitis
+135,['tuberculosis'],Tuberculosis
+136,['viral pharyngitis'],Viral pharyngitis
+137,['allergic sinusitis'],Allergic sinusitis
+138,['gerd'],GERD
+139,['atrial fibrillation'],Atrial fibrillation
+140,['sarcoidosis'],Sarcoidosis
+141,['anaphylaxis'],Anaphylaxis
+142,['acute copd exacerbation infection'],Acute COPD exacerbation / infection
+143,['acute laryngitis'],Acute laryngitis
+144,['pulmonary embolism'],Pulmonary embolism
+145,['guillain barre syndrome'],Guillain-Barré syndrome
+146,['boerhaave syndrome'],Boerhaave
+147,['anaphylaxis'],Anaphylaxis
+148,['inguinal hernia'],Inguinal hernia
+149,['scombroid food poisoning'],Scombroid food poisoning
+150,['myocarditis'],Myocarditis
+151,['acute dystonic reactions'],Acute dystonic reactions
+152,['spontaneous pneumothorax'],Spontaneous pneumothorax
+153,['bronchitis'],Bronchitis
+154,['spontaneous rib fracture'],Spontaneous rib fracture
+155,['hiv initial infection'],HIV (initial infection)
+156,['pericarditis'],Pericarditis
+157,['possible nstemi stemi'],Possible NSTEMI / STEMI
+158,['influenza'],Influenza
+159,['urti'],URTI
+160,['hiv initial infection'],HIV (initial infection)
+161,['myocarditis'],Myocarditis
+162,['spontaneous pneumothorax'],Spontaneous pneumothorax
+163,['influenza'],Influenza
+164,['acute copd exacerbation infection'],Acute COPD exacerbation / infection
+165,['sarcoidosis'],Sarcoidosis
+166,['atrial fibrillation'],Atrial fibrillation
+167,['acute otitis media'],Acute otitis media
+168,['cluster headache'],Cluster headache
+169,['influenza'],Influenza
+170,['viral pharyngitis'],Viral pharyngitis
+171,['tuberculosis'],Tuberculosis
+172,['bronchospasm acute asthma exacerbation'],Bronchospasm / acute asthma exacerbation
+173,['epiglottitis'],Epiglottitis
+174,['boerhaave syndrome'],Boerhaave
+175,['influenza'],Influenza
+176,['urti'],URTI
+177,['acute otitis media'],Acute otitis media
+178,['scombroid food poisoning'],Scombroid food poisoning
+179,['bronchospasm acute asthma exacerbation'],Bronchospasm / acute asthma exacerbation
+180,['pulmonary neoplasm'],Pulmonary neoplasm
+181,['cluster headache'],Cluster headache
+182,['pneumonia'],Pneumonia
+183,['anaphylaxis'],Anaphylaxis
+184,['pancreatic neoplasm'],Pancreatic neoplasm
+185,['chronic rhinosinusitis'],Chronic rhinosinusitis
+186,['sle'],SLE
+187,['atrial fibrillation'],Atrial fibrillation
+188,['psvt'],PSVT
+189,['localized edema'],Localized edema
+190,['chronic rhinosinusitis'],Chronic rhinosinusitis
+191,['anaphylaxis'],Anaphylaxis
+192,['hiv initial infection'],HIV (initial infection)
+193,['guillain barre syndrome'],Guillain-Barré syndrome
+194,['bronchiectasis'],Bronchiectasis
+195,['pulmonary embolism'],Pulmonary embolism
+196,['scombroid food poisoning'],Scombroid food poisoning
+197,['pneumonia'],Pneumonia
+198,['croup'],Croup
+199,['pericarditis'],Pericarditis
+200,['urti'],URTI
+201,['pancreatic neoplasm'],Pancreatic neoplasm
+202,['gerd'],GERD
+203,['pericarditis'],Pericarditis
+204,['localized edema'],Localized edema
+205,['viral pharyngitis'],Viral pharyngitis
+206,['pancreatic neoplasm'],Pancreatic neoplasm
+207,['anemia'],Anemia
+208,['atrial fibrillation'],Atrial fibrillation
+209,['hiv initial infection'],HIV (initial infection)
+210,['localized edema'],Localized edema
+211,['stable angina'],Stable angina
+212,['acute rhinosinusitis'],Acute rhinosinusitis
+213,['bronchitis'],Bronchitis
+214,['bronchiectasis'],Bronchiectasis
+215,['bronchiectasis'],Bronchiectasis
+216,['pulmonary neoplasm'],Pulmonary neoplasm
+217,['unstable angina'],Unstable angina
+218,['psvt'],PSVT
+219,['bronchiectasis'],Bronchiectasis
+220,['pneumonia'],Pneumonia
+221,['epiglottitis'],Epiglottitis
+222,['stable angina'],Stable angina
+223,['acute dystonic reactions'],Acute dystonic reactions
+224,['acute otitis media'],Acute otitis media
+225,['larygospasm'],Larygospasm
+226,['stable angina'],Stable angina
+227,['anemia'],Anemia
+228,['boerhaave syndrome'],Boerhaave
+229,['chagas'],Chagas
+230,['boerhaave syndrome'],Boerhaave
+231,['atrial fibrillation'],Atrial fibrillation
+232,['bronchitis'],Bronchitis
+233,['viral pharyngitis'],Viral pharyngitis
+234,['chronic rhinosinusitis'],Chronic rhinosinusitis
+235,['anemia'],Anemia
+236,['psvt'],PSVT
+237,['anaphylaxis'],Anaphylaxis
+238,['scombroid food poisoning'],Scombroid food poisoning
+239,['pulmonary embolism'],Pulmonary embolism
+240,['pancreatic neoplasm'],Pancreatic neoplasm
+241,['myocarditis'],Myocarditis
+242,['bronchospasm acute asthma exacerbation'],Bronchospasm / acute asthma exacerbation
+243,['bronchitis'],Bronchitis
+244,['pancreatic neoplasm'],Pancreatic neoplasm
+245,['inguinal hernia'],Inguinal hernia
+246,['anemia'],Anemia
+247,['hiv initial infection'],HIV (initial infection)
+248,['psvt'],PSVT
+249,['pancreatic neoplasm'],Pancreatic neoplasm
+250,['acute dystonic reactions'],Acute dystonic reactions
+251,['urti'],URTI
+252,['chronic rhinosinusitis'],Chronic rhinosinusitis
+253,['myocarditis'],Myocarditis
+254,['croup'],Croup
+255,['anemia'],Anemia
+256,['chronic rhinosinusitis'],Chronic rhinosinusitis
+257,['sarcoidosis'],Sarcoidosis
+258,['guillain barre syndrome'],Guillain-Barré syndrome
+259,['acute rhinosinusitis'],Acute rhinosinusitis
+260,['chronic rhinosinusitis'],Chronic rhinosinusitis
+261,['possible nstemi stemi'],Possible NSTEMI / STEMI
+262,['urti'],URTI
+263,['anemia'],Anemia
+264,['spontaneous pneumothorax'],Spontaneous pneumothorax
+265,['bronchitis'],Bronchitis
+266,['hiv initial infection'],HIV (initial infection)
+267,['myocarditis'],Myocarditis
+268,['gerd'],GERD
+269,['urti'],URTI
+270,['unstable angina'],Unstable angina
+271,['boerhaave syndrome'],Boerhaave
+272,['panic attack'],Panic attack
+273,['guillain barre syndrome'],Guillain-Barré syndrome
+274,['ebola'],Ebola
+275,['atrial fibrillation'],Atrial fibrillation
+276,['sle'],SLE
+277,['anaphylaxis'],Anaphylaxis
+278,['sarcoidosis'],Sarcoidosis
+279,['epiglottitis'],Epiglottitis
+280,['possible nstemi stemi'],Possible NSTEMI / STEMI
+281,['viral pharyngitis'],Viral pharyngitis
+282,['spontaneous rib fracture'],Spontaneous rib fracture
+283,['tuberculosis'],Tuberculosis
+284,['acute dystonic reactions'],Acute dystonic reactions
+285,['urti'],URTI
+286,['spontaneous pneumothorax'],Spontaneous pneumothorax
+287,['anaphylaxis'],Anaphylaxis
+288,['urti'],URTI
+289,['pancreatic neoplasm'],Pancreatic neoplasm
+290,['tuberculosis'],Tuberculosis
+291,['localized edema'],Localized edema
+292,['acute copd exacerbation infection'],Acute COPD exacerbation / infection
+293,['viral pharyngitis'],Viral pharyngitis
+294,['bronchiectasis'],Bronchiectasis
+295,['gerd'],GERD
+296,['spontaneous pneumothorax'],Spontaneous pneumothorax
+297,['pericarditis'],Pericarditis
+298,['psvt'],PSVT
+299,['guillain barre syndrome'],Guillain-Barré syndrome
+300,['acute dystonic reactions'],Acute dystonic reactions
+301,['localized edema'],Localized edema
+302,['hiv initial infection'],HIV (initial infection)
+303,['unstable angina'],Unstable angina
+304,['hiv initial infection'],HIV (initial infection)
+305,['guillain barre syndrome'],Guillain-Barré syndrome
+306,['panic attack'],Panic attack
+307,['acute dystonic reactions'],Acute dystonic reactions
+308,['viral pharyngitis'],Viral pharyngitis
+309,['hiv initial infection'],HIV (initial infection)
+310,['pneumonia'],Pneumonia
+311,['hiv initial infection'],HIV (initial infection)
+312,['panic attack'],Panic attack
+313,['sarcoidosis'],Sarcoidosis
+314,['unstable angina'],Unstable angina
+315,['acute copd exacerbation infection'],Acute COPD exacerbation / infection
+316,['cluster headache'],Cluster headache
+317,['bronchospasm acute asthma exacerbation'],Bronchospasm / acute asthma exacerbation
+318,['viral pharyngitis'],Viral pharyngitis
+319,['tuberculosis'],Tuberculosis
+320,['gerd'],GERD
+321,['viral pharyngitis'],Viral pharyngitis
+322,['guillain barre syndrome'],Guillain-Barré syndrome
+323,['gerd'],GERD
+324,['myasthenia gravis'],Myasthenia gravis
+325,['chagas'],Chagas
+326,['acute otitis media'],Acute otitis media
+327,['atrial fibrillation'],Atrial fibrillation
+328,['acute pulmonary edema'],Acute pulmonary edema
+329,['myasthenia gravis'],Myasthenia gravis
+330,['anemia'],Anemia
+331,['allergic sinusitis'],Allergic sinusitis
+332,['urti'],URTI
+333,['myasthenia gravis'],Myasthenia gravis
+334,['acute dystonic reactions'],Acute dystonic reactions
+335,['stable angina'],Stable angina
+336,['panic attack'],Panic attack
+337,['anemia'],Anemia
+338,['panic attack'],Panic attack
+339,['acute laryngitis'],Acute laryngitis
+340,['myocarditis'],Myocarditis
+341,['viral pharyngitis'],Viral pharyngitis
+342,['acute laryngitis'],Acute laryngitis
+343,['bronchitis'],Bronchitis
+344,['viral pharyngitis'],Viral pharyngitis
+345,['acute dystonic reactions'],Acute dystonic reactions
+346,['localized edema'],Localized edema
+347,['scombroid food poisoning'],Scombroid food poisoning
+348,['viral pharyngitis'],Viral pharyngitis
+349,['acute pulmonary edema'],Acute pulmonary edema
+350,['allergic sinusitis'],Allergic sinusitis
+351,['pulmonary embolism'],Pulmonary embolism
+352,['acute rhinosinusitis'],Acute rhinosinusitis
+353,['anaphylaxis'],Anaphylaxis
+354,['inguinal hernia'],Inguinal hernia
+355,['acute copd exacerbation infection'],Acute COPD exacerbation / infection
+356,['allergic sinusitis'],Allergic sinusitis
+357,['possible nstemi stemi'],Possible NSTEMI / STEMI
+358,['myocarditis'],Myocarditis
+359,['pulmonary embolism'],Pulmonary embolism
+360,['anemia'],Anemia
+361,['inguinal hernia'],Inguinal hernia
+362,['pulmonary neoplasm'],Pulmonary neoplasm
+363,['unstable angina'],Unstable angina
+364,['stable angina'],Stable angina
+365,['panic attack'],Panic attack
+366,['urti'],URTI
+367,['acute dystonic reactions'],Acute dystonic reactions
+368,['possible nstemi stemi'],Possible NSTEMI / STEMI
+369,['myocarditis'],Myocarditis
+370,['unstable angina'],Unstable angina
+371,['ebola'],Ebola
+372,['anemia'],Anemia
+373,['chronic rhinosinusitis'],Chronic rhinosinusitis
+374,['pulmonary embolism'],Pulmonary embolism
+375,['urti'],URTI
+376,['gerd'],GERD
+377,['pericarditis'],Pericarditis
+378,['acute otitis media'],Acute otitis media
+379,['anaphylaxis'],Anaphylaxis
+380,['pulmonary embolism'],Pulmonary embolism
+381,['myasthenia gravis'],Myasthenia gravis
+382,['viral pharyngitis'],Viral pharyngitis
+383,['unstable angina'],Unstable angina
+384,['anaphylaxis'],Anaphylaxis
+385,['acute rhinosinusitis'],Acute rhinosinusitis
+386,['atrial fibrillation'],Atrial fibrillation
+387,['myocarditis'],Myocarditis
+388,['bronchospasm acute asthma exacerbation'],Bronchospasm / acute asthma exacerbation
+389,['inguinal hernia'],Inguinal hernia
+390,['possible nstemi stemi'],Possible NSTEMI / STEMI
+391,['acute dystonic reactions'],Acute dystonic reactions
+392,['panic attack'],Panic attack
+393,['viral pharyngitis'],Viral pharyngitis
+394,['unstable angina'],Unstable angina
+395,['acute rhinosinusitis'],Acute rhinosinusitis
+396,['inguinal hernia'],Inguinal hernia
+397,['viral pharyngitis'],Viral pharyngitis
+398,['acute laryngitis'],Acute laryngitis
+399,['anaphylaxis'],Anaphylaxis
+400,['pulmonary embolism'],Pulmonary embolism
+401,['gerd'],GERD
+402,['acute otitis media'],Acute otitis media
+403,['bronchitis'],Bronchitis
+404,['epiglottitis'],Epiglottitis
+405,['bronchiectasis'],Bronchiectasis
+406,['bronchitis'],Bronchitis
+407,['acute pulmonary edema'],Acute pulmonary edema
+408,['pulmonary embolism'],Pulmonary embolism
+409,['psvt'],PSVT
+410,['pulmonary embolism'],Pulmonary embolism
+411,['pneumonia'],Pneumonia
+412,['urti'],URTI
+413,['pulmonary embolism'],Pulmonary embolism
+414,['stable angina'],Stable angina
+415,['anemia'],Anemia
+416,['acute pulmonary edema'],Acute pulmonary edema
+417,['viral pharyngitis'],Viral pharyngitis
+418,['hiv initial infection'],HIV (initial infection)
+419,['gerd'],GERD
+420,['spontaneous pneumothorax'],Spontaneous pneumothorax
+421,['anemia'],Anemia
+422,['bronchitis'],Bronchitis
+423,['acute pulmonary edema'],Acute pulmonary edema
+424,['hiv initial infection'],HIV (initial infection)
+425,['anaphylaxis'],Anaphylaxis
+426,['anemia'],Anemia
+427,['pneumonia'],Pneumonia
+428,['pneumonia'],Pneumonia
+429,['acute rhinosinusitis'],Acute rhinosinusitis
+430,['guillain barre syndrome'],Guillain-Barré syndrome
+431,['chronic rhinosinusitis'],Chronic rhinosinusitis
+432,['chronic rhinosinusitis'],Chronic rhinosinusitis
+433,['acute otitis media'],Acute otitis media
+434,['bronchospasm acute asthma exacerbation'],Bronchospasm / acute asthma exacerbation
+435,['acute otitis media'],Acute otitis media
+436,['urti'],URTI
+437,['acute rhinosinusitis'],Acute rhinosinusitis
+438,['sarcoidosis'],Sarcoidosis
+439,['pancreatic neoplasm'],Pancreatic neoplasm
+440,['boerhaave syndrome'],Boerhaave
+441,['influenza'],Influenza
+442,['hiv initial infection'],HIV (initial infection)
+443,['hiv initial infection'],HIV (initial infection)
+444,['scombroid food poisoning'],Scombroid food poisoning
+445,['bronchitis'],Bronchitis
+446,['localized edema'],Localized edema
+447,['stable angina'],Stable angina
+448,['pulmonary neoplasm'],Pulmonary neoplasm
+449,['panic attack'],Panic attack
+450,['acute laryngitis'],Acute laryngitis
+451,['possible nstemi stemi'],Possible NSTEMI / STEMI
+452,['pneumonia'],Pneumonia
+453,['sle'],SLE
+454,['chronic rhinosinusitis'],Chronic rhinosinusitis
+455,['pneumonia'],Pneumonia
+456,['acute otitis media'],Acute otitis media
+457,['acute dystonic reactions'],Acute dystonic reactions
+458,['epiglottitis'],Epiglottitis
+459,['stable angina'],Stable angina
+460,['sle'],SLE
+461,['bronchiectasis'],Bronchiectasis
+462,['sle'],SLE
+463,['guillain barre syndrome'],Guillain-Barré syndrome
+464,['stable angina'],Stable angina
+465,['cluster headache'],Cluster headache
+466,['acute pulmonary edema'],Acute pulmonary edema
+467,['pneumonia'],Pneumonia
+468,['viral pharyngitis'],Viral pharyngitis
+469,['guillain barre syndrome'],Guillain-Barré syndrome
+470,['atrial fibrillation'],Atrial fibrillation
+471,['anemia'],Anemia
+472,['sle'],SLE
+473,['acute laryngitis'],Acute laryngitis
+474,['localized edema'],Localized edema
+475,['possible nstemi stemi'],Possible NSTEMI / STEMI
+476,['acute dystonic reactions'],Acute dystonic reactions
+477,['chronic rhinosinusitis'],Chronic rhinosinusitis
+478,['pericarditis'],Pericarditis
+479,['gerd'],GERD
+480,['allergic sinusitis'],Allergic sinusitis
+481,['anemia'],Anemia
+482,['bronchiectasis'],Bronchiectasis
+483,['anemia'],Anemia
+484,['cluster headache'],Cluster headache
+485,['pancreatic neoplasm'],Pancreatic neoplasm
+486,['acute laryngitis'],Acute laryngitis
+487,['hiv initial infection'],HIV (initial infection)
+488,['tuberculosis'],Tuberculosis
+489,['acute dystonic reactions'],Acute dystonic reactions
+490,['panic attack'],Panic attack
+491,['localized edema'],Localized edema
+492,['panic attack'],Panic attack
+493,['larygospasm'],Larygospasm
+494,['panic attack'],Panic attack
+495,['spontaneous pneumothorax'],Spontaneous pneumothorax
+496,['guillain barre syndrome'],Guillain-Barré syndrome
+497,['myasthenia gravis'],Myasthenia gravis
+498,['pericarditis'],Pericarditis
+499,['localized edema'],Localized edema
+500,['atrial fibrillation'],Atrial fibrillation
+501,['epiglottitis'],Epiglottitis
+502,['acute dystonic reactions'],Acute dystonic reactions
+503,['urti'],URTI
+504,['pneumonia'],Pneumonia
+505,['viral pharyngitis'],Viral pharyngitis
+506,['spontaneous pneumothorax'],Spontaneous pneumothorax
+507,['possible nstemi stemi'],Possible NSTEMI / STEMI
+508,['viral pharyngitis'],Viral pharyngitis
+509,['allergic sinusitis'],Allergic sinusitis
+510,['myocarditis'],Myocarditis
+511,['psvt'],PSVT
+512,['influenza'],Influenza
+513,['acute pulmonary edema'],Acute pulmonary edema
+514,['urti'],URTI
+515,['pericarditis'],Pericarditis
+516,['localized edema'],Localized edema
+517,['anaphylaxis'],Anaphylaxis
+518,['influenza'],Influenza
+519,['urti'],URTI
+520,['localized edema'],Localized edema
+521,['allergic sinusitis'],Allergic sinusitis
+522,['pulmonary neoplasm'],Pulmonary neoplasm
+523,['influenza'],Influenza
+524,['acute dystonic reactions'],Acute dystonic reactions
+525,['gerd'],GERD
+526,['acute copd exacerbation infection'],Acute COPD exacerbation / infection
+527,['atrial fibrillation'],Atrial fibrillation
+528,['epiglottitis'],Epiglottitis
+529,['pericarditis'],Pericarditis
+530,['possible nstemi stemi'],Possible NSTEMI / STEMI
+531,['viral pharyngitis'],Viral pharyngitis
+532,['epiglottitis'],Epiglottitis
+533,['anemia'],Anemia
+534,['acute laryngitis'],Acute laryngitis
+535,['sarcoidosis'],Sarcoidosis
+536,['anaphylaxis'],Anaphylaxis
+537,['viral pharyngitis'],Viral pharyngitis
+538,['guillain barre syndrome'],Guillain-Barré syndrome
+539,['viral pharyngitis'],Viral pharyngitis
+540,['unstable angina'],Unstable angina
+541,['urti'],URTI
+542,['spontaneous pneumothorax'],Spontaneous pneumothorax
+543,['acute laryngitis'],Acute laryngitis
+544,['anaphylaxis'],Anaphylaxis
+545,['urti'],URTI
+546,['scombroid food poisoning'],Scombroid food poisoning
+547,['cluster headache'],Cluster headache
+548,['sarcoidosis'],Sarcoidosis
+549,['boerhaave syndrome'],Boerhaave
+550,['myocarditis'],Myocarditis
+551,['pericarditis'],Pericarditis

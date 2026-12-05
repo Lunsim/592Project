@@ -1,0 +1,7 @@
+split,retriever,R@1,R@3,R@5
+dev,"dense, full record (MedRAG)",81.13,87.11,89.29
+dev,"dense, case text only",92.38,97.64,98.73
+dev,"TF-IDF, case text",96.55,99.09,99.64
+balanced,"dense, full record (MedRAG)",82.22,86.01,89.5
+balanced,"dense, case text only",93.59,98.54,99.13
+balanced,"TF-IDF, case text",99.13,99.71,100.0

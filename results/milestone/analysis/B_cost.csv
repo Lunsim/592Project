@@ -1,0 +1,4 @@
+system,LLM calls/case,embedding calls/case,input tok/case,output tok/case,total tok/case,output tok median
+LLM-only,1,0,2454,539,2993,537
+Naive RAG,1,1,3341,544,3885,540
+MedRAG,1,4,3618,527,4145,522

@@ -1,0 +1,23 @@
+{
+  "Participant No.": "train_490",
+  "Age": 7,
+  "Sex": "F",
+  "Initial Evidence": "E_202",
+  "Evidences": [
+    "E_181",
+    "E_194",
+    "E_202",
+    "E_204_@_V_10",
+    "E_209"
+  ],
+  "Case Text": "The patient is 7 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Do you have nasal congestion or a clear runny nose? Yes. Have you noticed a high pitched sound when breathing in? Yes. Does the person have a whooping cough? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain Presentation and Description": "The patient is 7 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Do you have nasal congestion or a clear runny nose? Yes. Have you noticed a high pitched sound when breathing in? Yes. Does the person have a whooping cough? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain Presentation and Description Areas of pain as per physiotherapy input": "The patient is 7 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Do you have nasal congestion or a clear runny nose? Yes. Have you noticed a high pitched sound when breathing in? Yes. Does the person have a whooping cough? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain descriptions and assorted symptoms (self-report)": "The patient is 7 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Do you have nasal congestion or a clear runny nose? Yes. Have you noticed a high pitched sound when breathing in? Yes. Does the person have a whooping cough? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain descriptions and assorted symptoms (self-report) Associated symptoms include: parasthesia, numbness, weakness, tingling, pins and needles": "The patient is 7 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Do you have nasal congestion or a clear runny nose? Yes. Have you noticed a high pitched sound when breathing in? Yes. Does the person have a whooping cough? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain restriction": "The patient is 7 years old and female. Chief complaint: Does the person have a whooping cough? Symptoms: Do you have nasal congestion or a clear runny nose? Yes. Have you noticed a high pitched sound when breathing in? Yes. Does the person have a whooping cough? Yes. Medical history and risk factors: Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Yes.",
+  "Pain/General Physiotherapist Treatments (Treatments\nSession No.: General Overview\n- Specific interventions/treatments)": "",
+  "Pain Psychologist Treatments (Treatments)": "",
+  "Pain Medicine Treatments (Treatments)": "",
+  "Processed Diagnosis": "Croup"
+}
