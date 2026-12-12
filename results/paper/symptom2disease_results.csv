@@ -1,0 +1,5 @@
+system,n,accuracy,tokens_per_patient,vs_naive_rag_gained/lost,vs_naive_rag_p,run_folder,err_top_wrong,err_top_right,vs_lexical_rag_gained/lost,vs_lexical_rag_p,rescued,top_wrong
+LLM-only,350,67.14,1449,5/74,0.0,results/symptom2disease/llm,,,,,,
+Naive RAG (dense),350,86.86,1483,,,results/symptom2disease/rag-dense,14.0,32.0,,,,
+"Lexical RAG (TF-IDF, 1 case)",350,84.57,1496,8/16,0.1516,results/symptom2disease/rag-tfidf,22.0,32.0,,,,
+"RC-RAG (TF-IDF, compare 5)",350,86.57,1758,13/14,1.0,results/symptom2disease/rc-rag,16.0,31.0,15/8,0.21,25.0,41.0

@@ -1,0 +1,5 @@
+system,split,n,acc_L3,acc_L1,tokens_per_patient,llm_calls_per_patient,run_folder,paper_table,vs_medrag,vs_medrag_gained/lost,vs_medrag_p
+MedRAG,natural,551,83.67,94.92,2500,1.0,results/dev/medrag_fixed,Table 2 (main results),,,
+MedRAG,balanced,343,85.13,96.5,2471,1.0,results/balanced/medrag_fixed,Table 2 (main results),,,
+"MedRAG, repaired KG (profile retriever)",natural,551,82.94,94.56,2414,1.0,results/dev/medrag_fixed_kg-repaired,Table 3 (ablations),MedRAG,12/16,0.5716
+"MedRAG, repaired KG, top-3 as differential",natural,551,81.85,94.19,2670,1.0,results/dev/medrag_fixed_kg-repaired_top3_use-differential,Appendix (all runs),MedRAG,14/24,0.1433

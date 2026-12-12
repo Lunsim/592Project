@@ -14,10 +14,13 @@ data/original_split/document_embeddings.npy
 data/final_split/Embeddings_saved/
 data/archive/
 # LaTeX build files
-report/*.aux
-report/*.log
-report/*.out
-report/*.fls
-report/*.fdb_latexmk
-report/*.synctex.gz
-report/*.synctex*
+report/**/*.aux
+report/**/*.log
+report/**/*.out
+report/**/*.fls
+report/**/*.fdb_latexmk
+report/**/*.synctex*
+
+# reports, posters and course PDFs are kept out of this branch (local files only)
+report/
+docs/*.pdf

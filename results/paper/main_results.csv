@@ -1,0 +1,10 @@
+system,split,n,acc_L3,acc_L1,tokens_per_patient,llm_calls_per_patient,vs_medrag,vs_medrag_gained/lost,vs_medrag_p,run_folder,paper_table,vs_parent,vs_parent_gained/lost,vs_parent_p
+LLM-only,natural,551,74.23,90.2,2056,1.0,MedRAG,17/69,0.0,results/dev/llm_fixed,Table 2 (main results),,,
+LLM-only,balanced,343,78.13,94.46,2027,1.0,MedRAG,11/35,0.0005,results/balanced/llm_fixed,Table 2 (main results),,,
+Naive RAG,natural,551,82.21,94.01,2313,1.0,MedRAG,17/25,0.28,results/dev/rag_fixed,Table 2 (main results),,,
+Naive RAG,balanced,343,86.59,95.63,2275,1.0,MedRAG,11/6,0.3323,results/balanced/rag_fixed,Table 2 (main results),,,
+MedRAG,natural,551,83.67,94.92,2500,1.0,,,,results/dev/medrag_fixed,Table 2 (main results),,,
+MedRAG,balanced,343,85.13,96.5,2471,1.0,,,,results/balanced/medrag_fixed,Table 2 (main results),,,
+MedRAG + self-consistency (vote of 5),natural,551,83.3,94.92,5886,1.0,MedRAG,5/7,0.7744,results/dev/medrag_fixed_n5,Table 2 (main results),,,
+"RC-RAG (lexical + comparison, k=5)",natural,551,90.38,98.19,3477,1.0,MedRAG,43/6,0.0,results/dev/rag_fixed_ret-tfidf_cases5_use-compare,"Tables 2-3 (main, ablations)",Lexical retrieval (1 case),22/5,0.0015
+"RC-RAG (lexical + comparison, k=5)",balanced,343,93.0,98.54,3376,1.0,MedRAG,31/4,0.0,results/balanced/rag_fixed_ret-tfidf_cases5_use-compare,"Tables 2-3 (main, ablations)",Lexical retrieval (1 case),10/2,0.0386

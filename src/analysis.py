@@ -201,7 +201,7 @@ def kg_hits(split="dev"):
     s = data.load(split, with_embeddings=False)
     texts = {i: s.tests[i]["Case Text"] for i in s.ids()}
     rows = []
-    for source, method in [("original", "medrag"), ("repaired", "whole"), ("repaired", "symptom")]:
+    for source, method in [("original", "medrag"), ("repaired", "whole"), ("repaired", "profile"), ("repaired", "symptom")]:
         kg = KG(source)
         kg.prepare(list(texts.values()))
         h1 = h3 = empty = 0

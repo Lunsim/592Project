@@ -1,0 +1,5 @@
+system,split,n,acc_L3,acc_L1,tokens_per_patient,llm_calls_per_patient,run_folder,paper_table,vs_medrag,vs_medrag_gained/lost,vs_medrag_p
+MedRAG,natural,551,83.67,94.92,2500,1.0,results/dev/medrag_fixed,Table 2 (main results),,,
+MedRAG,balanced,343,85.13,96.5,2471,1.0,results/balanced/medrag_fixed,Table 2 (main results),,,
+MedRAG with oracle case,natural,551,88.38,96.01,2496,1.0,results/dev/medrag_fixed_case-oracle,Table 1 (oracle),MedRAG,26/0,0.0
+MedRAG with oracle KG facts,natural,551,88.02,95.83,2520,1.0,results/dev/medrag_fixed_kgev-oracle,Table 1 (oracle),MedRAG,31/7,0.0001

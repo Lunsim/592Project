@@ -1,0 +1,7 @@
+system,errors,top_case_wrong,top_case_right,all_five_cases_right,rescued_of_top_case_wrong
+LLM-only,142,,,,
+Naive RAG,98,52,46,,
+MedRAG,90,42,48,,
+"Comparison, dense retrieval (3 cases)",85,43,42,,
+Lexical retrieval (1 case),70,11,59,,
+"RC-RAG (lexical + comparison, k=5)",53,9,44,30,10/19

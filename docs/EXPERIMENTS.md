@@ -161,7 +161,7 @@ Each run with API calls is confirmed with the user first.
 | `src/parse.py` | Classify and normalise answers | done |
 | `src/run.py` | One runner: `--system --prompt --case --kg-evidence --samples --split --dry-run` | done. Rebuilds all 551 milestone prompts exactly (0 mismatches, 3 systems) |
 | `src/evaluate.py` | 49-label table, `score_run`, McNemar, `summarize(split)` → `results/<split>/summary.csv` | done |
-| `src/build_balanced_split.py` | Held-out split: 343 cases (49 × 7) and a 1,000-case pool, dev format | done. The old 48-disease split is kept as `data/archive/balanced_split_48` |
+| `experiments/data/build_balanced_split.py` | Held-out split: 343 cases (49 × 7) and a 1,000-case pool, dev format | done. The old 48-disease split is kept as `data/archive/balanced_split_48` |
 
 ## Decisions log
 

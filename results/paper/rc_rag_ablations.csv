@@ -1,0 +1,13 @@
+system,split,n,acc_L3,acc_L1,tokens_per_patient,llm_calls_per_patient,vs_parent,vs_parent_gained/lost,vs_parent_p,vs_medrag,vs_medrag_gained/lost,vs_medrag_p,run_folder,paper_table
+Lexical retrieval (1 case),natural,551,87.3,95.83,2290,1.0,Naive RAG,39/11,0.0001,MedRAG,30/10,0.0022,results/dev/rag_fixed_ret-tfidf,Table 3 (ablations)
+Lexical retrieval (1 case),balanced,343,90.67,98.25,2258,1.0,Naive RAG,20/6,0.0094,MedRAG,24/5,0.0005,results/balanced/rag_fixed_ret-tfidf,Table 3 (ablations)
+"Comparison, dense retrieval (3 cases)",natural,551,84.57,96.19,2938,1.0,Naive RAG,29/16,0.0725,MedRAG,24/19,0.5424,results/dev/rag_fixed_cases3_use-compare,Table 3 (ablations)
+"Comparison, dense retrieval (3 cases)",balanced,343,87.17,95.92,2858,1.0,Naive RAG,8/6,0.7905,MedRAG,14/7,0.1892,results/balanced/rag_fixed_cases3_use-compare,Table 3 (ablations)
+"Comparison, dense retrieval (5 cases)",natural,551,85.3,96.55,3474,1.0,Naive RAG,29/12,0.0115,MedRAG,25/16,0.211,results/dev/rag_fixed_cases5_use-compare,Appendix (all runs)
+"Lexical + comparison, k=1",natural,551,87.84,96.01,2356,1.0,Lexical retrieval (1 case),9/6,0.6072,MedRAG,29/6,0.0001,results/dev/rag_fixed_ret-tfidf_use-compare,Table 3 (ablations)
+"Lexical + comparison, k=3",natural,551,89.47,97.64,2926,1.0,Lexical retrieval (1 case),17/5,0.0169,MedRAG,40/8,0.0,results/dev/rag_fixed_ret-tfidf_cases3_use-compare,Table 3 (ablations)
+"Lexical + comparison, k=3",balanced,343,93.88,99.13,2853,1.0,Lexical retrieval (1 case),12/1,0.0034,MedRAG,31/1,0.0,results/balanced/rag_fixed_ret-tfidf_cases3_use-compare,Table 3 (ablations)
+"RC-RAG (lexical + comparison, k=5)",natural,551,90.38,98.19,3477,1.0,Lexical retrieval (1 case),22/5,0.0015,MedRAG,43/6,0.0,results/dev/rag_fixed_ret-tfidf_cases5_use-compare,"Tables 2-3 (main, ablations)"
+"RC-RAG (lexical + comparison, k=5)",balanced,343,93.0,98.54,3376,1.0,Lexical retrieval (1 case),10/2,0.0386,MedRAG,31/4,0.0,results/balanced/rag_fixed_ret-tfidf_cases5_use-compare,"Tables 2-3 (main, ablations)"
+"Lexical + comparison, k=10",natural,551,90.93,97.82,4860,1.0,Lexical retrieval (1 case),24/4,0.0002,MedRAG,44/4,0.0,results/dev/rag_fixed_ret-tfidf_cases10_use-compare,Table 3 (ablations)
+Diverse candidates (5 diagnoses),natural,551,87.11,95.64,3454,1.0,Lexical retrieval (1 case),9/10,1.0,MedRAG,29/10,0.0034,results/dev/rag_fixed_ret-tfidf_sel-distinct_cases5_use-compare,Table 3 (ablations)

@@ -1,0 +1,331 @@
+method,experiment,system,split,metric,value,source
+LLM-only,main results,LLM-only,natural,accuracy L3 (%),74.23,results/dev/llm_fixed
+LLM-only,main results,LLM-only,natural,accuracy L1 (%),90.2,results/dev/llm_fixed
+LLM-only,main results,LLM-only,natural,tokens per patient,2056,results/dev/llm_fixed
+LLM-only,main results,LLM-only,natural,vs MedRAG: gained/lost,17/69,results/dev/llm_fixed
+LLM-only,main results,LLM-only,natural,vs MedRAG: McNemar p,0.0,results/dev/llm_fixed
+LLM-only,main results,LLM-only,balanced,accuracy L3 (%),78.13,results/balanced/llm_fixed
+LLM-only,main results,LLM-only,balanced,accuracy L1 (%),94.46,results/balanced/llm_fixed
+LLM-only,main results,LLM-only,balanced,tokens per patient,2027,results/balanced/llm_fixed
+LLM-only,main results,LLM-only,balanced,vs MedRAG: gained/lost,11/35,results/balanced/llm_fixed
+LLM-only,main results,LLM-only,balanced,vs MedRAG: McNemar p,0.0005,results/balanced/llm_fixed
+Naive RAG,main results,Naive RAG,natural,accuracy L3 (%),82.21,results/dev/rag_fixed
+Naive RAG,main results,Naive RAG,natural,accuracy L1 (%),94.01,results/dev/rag_fixed
+Naive RAG,main results,Naive RAG,natural,tokens per patient,2313,results/dev/rag_fixed
+Naive RAG,main results,Naive RAG,natural,vs MedRAG: gained/lost,17/25,results/dev/rag_fixed
+Naive RAG,main results,Naive RAG,natural,vs MedRAG: McNemar p,0.28,results/dev/rag_fixed
+Naive RAG,main results,Naive RAG,balanced,accuracy L3 (%),86.59,results/balanced/rag_fixed
+Naive RAG,main results,Naive RAG,balanced,accuracy L1 (%),95.63,results/balanced/rag_fixed
+Naive RAG,main results,Naive RAG,balanced,tokens per patient,2275,results/balanced/rag_fixed
+Naive RAG,main results,Naive RAG,balanced,vs MedRAG: gained/lost,11/6,results/balanced/rag_fixed
+Naive RAG,main results,Naive RAG,balanced,vs MedRAG: McNemar p,0.3323,results/balanced/rag_fixed
+MedRAG,main results,MedRAG,natural,accuracy L3 (%),83.67,results/dev/medrag_fixed
+MedRAG,main results,MedRAG,natural,accuracy L1 (%),94.92,results/dev/medrag_fixed
+MedRAG,main results,MedRAG,natural,tokens per patient,2500,results/dev/medrag_fixed
+MedRAG,main results,MedRAG,balanced,accuracy L3 (%),85.13,results/balanced/medrag_fixed
+MedRAG,main results,MedRAG,balanced,accuracy L1 (%),96.5,results/balanced/medrag_fixed
+MedRAG,main results,MedRAG,balanced,tokens per patient,2471,results/balanced/medrag_fixed
+MedRAG,main results,MedRAG + self-consistency (vote of 5),natural,accuracy L3 (%),83.3,results/dev/medrag_fixed_n5
+MedRAG,main results,MedRAG + self-consistency (vote of 5),natural,accuracy L1 (%),94.92,results/dev/medrag_fixed_n5
+MedRAG,main results,MedRAG + self-consistency (vote of 5),natural,tokens per patient,5886,results/dev/medrag_fixed_n5
+MedRAG,main results,MedRAG + self-consistency (vote of 5),natural,vs MedRAG: gained/lost,5/7,results/dev/medrag_fixed_n5
+MedRAG,main results,MedRAG + self-consistency (vote of 5),natural,vs MedRAG: McNemar p,0.7744,results/dev/medrag_fixed_n5
+RC-RAG,main results,"RC-RAG (lexical + comparison, k=5)",natural,accuracy L3 (%),90.38,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,main results,"RC-RAG (lexical + comparison, k=5)",natural,accuracy L1 (%),98.19,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,main results,"RC-RAG (lexical + comparison, k=5)",natural,tokens per patient,3477,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,main results,"RC-RAG (lexical + comparison, k=5)",natural,vs Lexical retrieval (1 case): gained/lost,22/5,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,main results,"RC-RAG (lexical + comparison, k=5)",natural,vs Lexical retrieval (1 case): McNemar p,0.0015,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,main results,"RC-RAG (lexical + comparison, k=5)",natural,vs MedRAG: gained/lost,43/6,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,main results,"RC-RAG (lexical + comparison, k=5)",natural,vs MedRAG: McNemar p,0.0,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,main results,"RC-RAG (lexical + comparison, k=5)",balanced,accuracy L3 (%),93.0,results/balanced/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,main results,"RC-RAG (lexical + comparison, k=5)",balanced,accuracy L1 (%),98.54,results/balanced/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,main results,"RC-RAG (lexical + comparison, k=5)",balanced,tokens per patient,3376,results/balanced/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,main results,"RC-RAG (lexical + comparison, k=5)",balanced,vs Lexical retrieval (1 case): gained/lost,10/2,results/balanced/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,main results,"RC-RAG (lexical + comparison, k=5)",balanced,vs Lexical retrieval (1 case): McNemar p,0.0386,results/balanced/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,main results,"RC-RAG (lexical + comparison, k=5)",balanced,vs MedRAG: gained/lost,31/4,results/balanced/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,main results,"RC-RAG (lexical + comparison, k=5)",balanced,vs MedRAG: McNemar p,0.0,results/balanced/rag_fixed_ret-tfidf_cases5_use-compare
+MedRAG,oracle evidence,MedRAG,natural,accuracy L3 (%),83.67,results/dev/medrag_fixed
+MedRAG,oracle evidence,MedRAG,natural,accuracy L1 (%),94.92,results/dev/medrag_fixed
+MedRAG,oracle evidence,MedRAG,natural,tokens per patient,2500,results/dev/medrag_fixed
+MedRAG,oracle evidence,MedRAG,balanced,accuracy L3 (%),85.13,results/balanced/medrag_fixed
+MedRAG,oracle evidence,MedRAG,balanced,accuracy L1 (%),96.5,results/balanced/medrag_fixed
+MedRAG,oracle evidence,MedRAG,balanced,tokens per patient,2471,results/balanced/medrag_fixed
+MedRAG,oracle evidence,MedRAG with oracle case,natural,accuracy L3 (%),88.38,results/dev/medrag_fixed_case-oracle
+MedRAG,oracle evidence,MedRAG with oracle case,natural,accuracy L1 (%),96.01,results/dev/medrag_fixed_case-oracle
+MedRAG,oracle evidence,MedRAG with oracle case,natural,tokens per patient,2496,results/dev/medrag_fixed_case-oracle
+MedRAG,oracle evidence,MedRAG with oracle case,natural,vs MedRAG: gained/lost,26/0,results/dev/medrag_fixed_case-oracle
+MedRAG,oracle evidence,MedRAG with oracle case,natural,vs MedRAG: McNemar p,0.0,results/dev/medrag_fixed_case-oracle
+MedRAG,oracle evidence,MedRAG with oracle KG facts,natural,accuracy L3 (%),88.02,results/dev/medrag_fixed_kgev-oracle
+MedRAG,oracle evidence,MedRAG with oracle KG facts,natural,accuracy L1 (%),95.83,results/dev/medrag_fixed_kgev-oracle
+MedRAG,oracle evidence,MedRAG with oracle KG facts,natural,tokens per patient,2520,results/dev/medrag_fixed_kgev-oracle
+MedRAG,oracle evidence,MedRAG with oracle KG facts,natural,vs MedRAG: gained/lost,31/7,results/dev/medrag_fixed_kgev-oracle
+MedRAG,oracle evidence,MedRAG with oracle KG facts,natural,vs MedRAG: McNemar p,0.0001,results/dev/medrag_fixed_kgev-oracle
+MedRAG,better KG retrieval,MedRAG,natural,accuracy L3 (%),83.67,results/dev/medrag_fixed
+MedRAG,better KG retrieval,MedRAG,natural,accuracy L1 (%),94.92,results/dev/medrag_fixed
+MedRAG,better KG retrieval,MedRAG,natural,tokens per patient,2500,results/dev/medrag_fixed
+MedRAG,better KG retrieval,MedRAG,balanced,accuracy L3 (%),85.13,results/balanced/medrag_fixed
+MedRAG,better KG retrieval,MedRAG,balanced,accuracy L1 (%),96.5,results/balanced/medrag_fixed
+MedRAG,better KG retrieval,MedRAG,balanced,tokens per patient,2471,results/balanced/medrag_fixed
+MedRAG,better KG retrieval,"MedRAG, repaired KG (profile retriever)",natural,accuracy L3 (%),82.94,results/dev/medrag_fixed_kg-repaired
+MedRAG,better KG retrieval,"MedRAG, repaired KG (profile retriever)",natural,accuracy L1 (%),94.56,results/dev/medrag_fixed_kg-repaired
+MedRAG,better KG retrieval,"MedRAG, repaired KG (profile retriever)",natural,tokens per patient,2414,results/dev/medrag_fixed_kg-repaired
+MedRAG,better KG retrieval,"MedRAG, repaired KG (profile retriever)",natural,vs MedRAG: gained/lost,12/16,results/dev/medrag_fixed_kg-repaired
+MedRAG,better KG retrieval,"MedRAG, repaired KG (profile retriever)",natural,vs MedRAG: McNemar p,0.5716,results/dev/medrag_fixed_kg-repaired
+MedRAG,better KG retrieval,"MedRAG, repaired KG, top-3 as differential",natural,accuracy L3 (%),81.85,results/dev/medrag_fixed_kg-repaired_top3_use-differential
+MedRAG,better KG retrieval,"MedRAG, repaired KG, top-3 as differential",natural,accuracy L1 (%),94.19,results/dev/medrag_fixed_kg-repaired_top3_use-differential
+MedRAG,better KG retrieval,"MedRAG, repaired KG, top-3 as differential",natural,tokens per patient,2670,results/dev/medrag_fixed_kg-repaired_top3_use-differential
+MedRAG,better KG retrieval,"MedRAG, repaired KG, top-3 as differential",natural,vs MedRAG: gained/lost,14/24,results/dev/medrag_fixed_kg-repaired_top3_use-differential
+MedRAG,better KG retrieval,"MedRAG, repaired KG, top-3 as differential",natural,vs MedRAG: McNemar p,0.1433,results/dev/medrag_fixed_kg-repaired_top3_use-differential
+MedRAG,KG retrieval,original / medrag,natural,hit@1,37.6,results/dev/kg_retrieval_hits.csv
+MedRAG,KG retrieval,original / medrag,natural,hit@3,60.4,results/dev/kg_retrieval_hits.csv
+MedRAG,KG retrieval,original / medrag,natural,empty,39,results/dev/kg_retrieval_hits.csv
+MedRAG,KG retrieval,repaired / whole,natural,hit@1,47.2,results/dev/kg_retrieval_hits.csv
+MedRAG,KG retrieval,repaired / whole,natural,hit@3,69.9,results/dev/kg_retrieval_hits.csv
+MedRAG,KG retrieval,repaired / whole,natural,empty,0,results/dev/kg_retrieval_hits.csv
+MedRAG,KG retrieval,repaired / profile,natural,hit@1,55.2,results/dev/kg_retrieval_hits.csv
+MedRAG,KG retrieval,repaired / profile,natural,hit@3,76.2,results/dev/kg_retrieval_hits.csv
+MedRAG,KG retrieval,repaired / profile,natural,empty,0,results/dev/kg_retrieval_hits.csv
+MedRAG,KG retrieval,repaired / symptom,natural,hit@1,32.8,results/dev/kg_retrieval_hits.csv
+MedRAG,KG retrieval,repaired / symptom,natural,hit@3,58.4,results/dev/kg_retrieval_hits.csv
+MedRAG,KG retrieval,repaired / symptom,natural,empty,0,results/dev/kg_retrieval_hits.csv
+MedRAG,setup fixes,"fixed prompt (LLM-only, Naive RAG, MedRAG)",natural,directly scorable answers,1651/1653,"results/dev/{llm,rag,medrag}_fixed"
+MedRAG,setup fixes,milestone (MedRAG's prompt): llm,natural,unscorable answers (%),10.89,results/milestone/scores.csv
+MedRAG,setup fixes,milestone (MedRAG's prompt): rag,natural,unscorable answers (%),9.44,results/milestone/scores.csv
+MedRAG,setup fixes,milestone (MedRAG's prompt): medrag,natural,unscorable answers (%),8.35,results/milestone/scores.csv
+RC-RAG,ablations,Lexical retrieval (1 case),natural,accuracy L3 (%),87.3,results/dev/rag_fixed_ret-tfidf
+RC-RAG,ablations,Lexical retrieval (1 case),natural,accuracy L1 (%),95.83,results/dev/rag_fixed_ret-tfidf
+RC-RAG,ablations,Lexical retrieval (1 case),natural,tokens per patient,2290,results/dev/rag_fixed_ret-tfidf
+RC-RAG,ablations,Lexical retrieval (1 case),natural,vs Naive RAG: gained/lost,39/11,results/dev/rag_fixed_ret-tfidf
+RC-RAG,ablations,Lexical retrieval (1 case),natural,vs Naive RAG: McNemar p,0.0001,results/dev/rag_fixed_ret-tfidf
+RC-RAG,ablations,Lexical retrieval (1 case),natural,vs MedRAG: gained/lost,30/10,results/dev/rag_fixed_ret-tfidf
+RC-RAG,ablations,Lexical retrieval (1 case),natural,vs MedRAG: McNemar p,0.0022,results/dev/rag_fixed_ret-tfidf
+RC-RAG,ablations,Lexical retrieval (1 case),balanced,accuracy L3 (%),90.67,results/balanced/rag_fixed_ret-tfidf
+RC-RAG,ablations,Lexical retrieval (1 case),balanced,accuracy L1 (%),98.25,results/balanced/rag_fixed_ret-tfidf
+RC-RAG,ablations,Lexical retrieval (1 case),balanced,tokens per patient,2258,results/balanced/rag_fixed_ret-tfidf
+RC-RAG,ablations,Lexical retrieval (1 case),balanced,vs Naive RAG: gained/lost,20/6,results/balanced/rag_fixed_ret-tfidf
+RC-RAG,ablations,Lexical retrieval (1 case),balanced,vs Naive RAG: McNemar p,0.0094,results/balanced/rag_fixed_ret-tfidf
+RC-RAG,ablations,Lexical retrieval (1 case),balanced,vs MedRAG: gained/lost,24/5,results/balanced/rag_fixed_ret-tfidf
+RC-RAG,ablations,Lexical retrieval (1 case),balanced,vs MedRAG: McNemar p,0.0005,results/balanced/rag_fixed_ret-tfidf
+RC-RAG,ablations,"Comparison, dense retrieval (3 cases)",natural,accuracy L3 (%),84.57,results/dev/rag_fixed_cases3_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (3 cases)",natural,accuracy L1 (%),96.19,results/dev/rag_fixed_cases3_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (3 cases)",natural,tokens per patient,2938,results/dev/rag_fixed_cases3_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (3 cases)",natural,vs Naive RAG: gained/lost,29/16,results/dev/rag_fixed_cases3_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (3 cases)",natural,vs Naive RAG: McNemar p,0.0725,results/dev/rag_fixed_cases3_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (3 cases)",natural,vs MedRAG: gained/lost,24/19,results/dev/rag_fixed_cases3_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (3 cases)",natural,vs MedRAG: McNemar p,0.5424,results/dev/rag_fixed_cases3_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (3 cases)",balanced,accuracy L3 (%),87.17,results/balanced/rag_fixed_cases3_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (3 cases)",balanced,accuracy L1 (%),95.92,results/balanced/rag_fixed_cases3_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (3 cases)",balanced,tokens per patient,2858,results/balanced/rag_fixed_cases3_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (3 cases)",balanced,vs Naive RAG: gained/lost,8/6,results/balanced/rag_fixed_cases3_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (3 cases)",balanced,vs Naive RAG: McNemar p,0.7905,results/balanced/rag_fixed_cases3_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (3 cases)",balanced,vs MedRAG: gained/lost,14/7,results/balanced/rag_fixed_cases3_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (3 cases)",balanced,vs MedRAG: McNemar p,0.1892,results/balanced/rag_fixed_cases3_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (5 cases)",natural,accuracy L3 (%),85.3,results/dev/rag_fixed_cases5_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (5 cases)",natural,accuracy L1 (%),96.55,results/dev/rag_fixed_cases5_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (5 cases)",natural,tokens per patient,3474,results/dev/rag_fixed_cases5_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (5 cases)",natural,vs Naive RAG: gained/lost,29/12,results/dev/rag_fixed_cases5_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (5 cases)",natural,vs Naive RAG: McNemar p,0.0115,results/dev/rag_fixed_cases5_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (5 cases)",natural,vs MedRAG: gained/lost,25/16,results/dev/rag_fixed_cases5_use-compare
+RC-RAG,ablations,"Comparison, dense retrieval (5 cases)",natural,vs MedRAG: McNemar p,0.211,results/dev/rag_fixed_cases5_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=1",natural,accuracy L3 (%),87.84,results/dev/rag_fixed_ret-tfidf_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=1",natural,accuracy L1 (%),96.01,results/dev/rag_fixed_ret-tfidf_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=1",natural,tokens per patient,2356,results/dev/rag_fixed_ret-tfidf_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=1",natural,vs Lexical retrieval (1 case): gained/lost,9/6,results/dev/rag_fixed_ret-tfidf_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=1",natural,vs Lexical retrieval (1 case): McNemar p,0.6072,results/dev/rag_fixed_ret-tfidf_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=1",natural,vs MedRAG: gained/lost,29/6,results/dev/rag_fixed_ret-tfidf_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=1",natural,vs MedRAG: McNemar p,0.0001,results/dev/rag_fixed_ret-tfidf_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=3",natural,accuracy L3 (%),89.47,results/dev/rag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=3",natural,accuracy L1 (%),97.64,results/dev/rag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=3",natural,tokens per patient,2926,results/dev/rag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=3",natural,vs Lexical retrieval (1 case): gained/lost,17/5,results/dev/rag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=3",natural,vs Lexical retrieval (1 case): McNemar p,0.0169,results/dev/rag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=3",natural,vs MedRAG: gained/lost,40/8,results/dev/rag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=3",natural,vs MedRAG: McNemar p,0.0,results/dev/rag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=3",balanced,accuracy L3 (%),93.88,results/balanced/rag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=3",balanced,accuracy L1 (%),99.13,results/balanced/rag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=3",balanced,tokens per patient,2853,results/balanced/rag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=3",balanced,vs Lexical retrieval (1 case): gained/lost,12/1,results/balanced/rag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=3",balanced,vs Lexical retrieval (1 case): McNemar p,0.0034,results/balanced/rag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=3",balanced,vs MedRAG: gained/lost,31/1,results/balanced/rag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=3",balanced,vs MedRAG: McNemar p,0.0,results/balanced/rag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,ablations,"RC-RAG (lexical + comparison, k=5)",natural,accuracy L3 (%),90.38,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,ablations,"RC-RAG (lexical + comparison, k=5)",natural,accuracy L1 (%),98.19,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,ablations,"RC-RAG (lexical + comparison, k=5)",natural,tokens per patient,3477,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,ablations,"RC-RAG (lexical + comparison, k=5)",natural,vs Lexical retrieval (1 case): gained/lost,22/5,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,ablations,"RC-RAG (lexical + comparison, k=5)",natural,vs Lexical retrieval (1 case): McNemar p,0.0015,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,ablations,"RC-RAG (lexical + comparison, k=5)",natural,vs MedRAG: gained/lost,43/6,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,ablations,"RC-RAG (lexical + comparison, k=5)",natural,vs MedRAG: McNemar p,0.0,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,ablations,"RC-RAG (lexical + comparison, k=5)",balanced,accuracy L3 (%),93.0,results/balanced/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,ablations,"RC-RAG (lexical + comparison, k=5)",balanced,accuracy L1 (%),98.54,results/balanced/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,ablations,"RC-RAG (lexical + comparison, k=5)",balanced,tokens per patient,3376,results/balanced/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,ablations,"RC-RAG (lexical + comparison, k=5)",balanced,vs Lexical retrieval (1 case): gained/lost,10/2,results/balanced/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,ablations,"RC-RAG (lexical + comparison, k=5)",balanced,vs Lexical retrieval (1 case): McNemar p,0.0386,results/balanced/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,ablations,"RC-RAG (lexical + comparison, k=5)",balanced,vs MedRAG: gained/lost,31/4,results/balanced/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,ablations,"RC-RAG (lexical + comparison, k=5)",balanced,vs MedRAG: McNemar p,0.0,results/balanced/rag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=10",natural,accuracy L3 (%),90.93,results/dev/rag_fixed_ret-tfidf_cases10_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=10",natural,accuracy L1 (%),97.82,results/dev/rag_fixed_ret-tfidf_cases10_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=10",natural,tokens per patient,4860,results/dev/rag_fixed_ret-tfidf_cases10_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=10",natural,vs Lexical retrieval (1 case): gained/lost,24/4,results/dev/rag_fixed_ret-tfidf_cases10_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=10",natural,vs Lexical retrieval (1 case): McNemar p,0.0002,results/dev/rag_fixed_ret-tfidf_cases10_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=10",natural,vs MedRAG: gained/lost,44/4,results/dev/rag_fixed_ret-tfidf_cases10_use-compare
+RC-RAG,ablations,"Lexical + comparison, k=10",natural,vs MedRAG: McNemar p,0.0,results/dev/rag_fixed_ret-tfidf_cases10_use-compare
+RC-RAG,ablations,Diverse candidates (5 diagnoses),natural,accuracy L3 (%),87.11,results/dev/rag_fixed_ret-tfidf_sel-distinct_cases5_use-compare
+RC-RAG,ablations,Diverse candidates (5 diagnoses),natural,accuracy L1 (%),95.64,results/dev/rag_fixed_ret-tfidf_sel-distinct_cases5_use-compare
+RC-RAG,ablations,Diverse candidates (5 diagnoses),natural,tokens per patient,3454,results/dev/rag_fixed_ret-tfidf_sel-distinct_cases5_use-compare
+RC-RAG,ablations,Diverse candidates (5 diagnoses),natural,vs Lexical retrieval (1 case): gained/lost,9/10,results/dev/rag_fixed_ret-tfidf_sel-distinct_cases5_use-compare
+RC-RAG,ablations,Diverse candidates (5 diagnoses),natural,vs Lexical retrieval (1 case): McNemar p,1.0,results/dev/rag_fixed_ret-tfidf_sel-distinct_cases5_use-compare
+RC-RAG,ablations,Diverse candidates (5 diagnoses),natural,vs MedRAG: gained/lost,29/10,results/dev/rag_fixed_ret-tfidf_sel-distinct_cases5_use-compare
+RC-RAG,ablations,Diverse candidates (5 diagnoses),natural,vs MedRAG: McNemar p,0.0034,results/dev/rag_fixed_ret-tfidf_sel-distinct_cases5_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + MedRAG's KG,natural,accuracy L3 (%),90.93,results/dev/medrag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + MedRAG's KG,natural,accuracy L1 (%),98.0,results/dev/medrag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + MedRAG's KG,natural,tokens per patient,3135,results/dev/medrag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + MedRAG's KG,natural,"vs Lexical + comparison, k=3: gained/lost",16/8,results/dev/medrag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + MedRAG's KG,natural,"vs Lexical + comparison, k=3: McNemar p",0.1516,results/dev/medrag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + MedRAG's KG,natural,vs MedRAG: gained/lost,43/3,results/dev/medrag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + MedRAG's KG,natural,vs MedRAG: McNemar p,0.0,results/dev/medrag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + MedRAG's KG,balanced,accuracy L3 (%),92.71,results/balanced/medrag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + MedRAG's KG,balanced,accuracy L1 (%),99.13,results/balanced/medrag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + MedRAG's KG,balanced,tokens per patient,3054,results/balanced/medrag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + MedRAG's KG,balanced,"vs Lexical + comparison, k=3: gained/lost",4/8,results/balanced/medrag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + MedRAG's KG,balanced,"vs Lexical + comparison, k=3: McNemar p",0.3877,results/balanced/medrag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + MedRAG's KG,balanced,vs MedRAG: gained/lost,29/3,results/balanced/medrag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + MedRAG's KG,balanced,vs MedRAG: McNemar p,0.0,results/balanced/medrag_fixed_ret-tfidf_cases3_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=5 + MedRAG's KG,natural,accuracy L3 (%),90.56,results/dev/medrag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=5 + MedRAG's KG,natural,accuracy L1 (%),98.19,results/dev/medrag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=5 + MedRAG's KG,natural,tokens per patient,3681,results/dev/medrag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=5 + MedRAG's KG,natural,"vs RC-RAG (lexical + comparison, k=5): gained/lost",11/10,results/dev/medrag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=5 + MedRAG's KG,natural,"vs RC-RAG (lexical + comparison, k=5): McNemar p",1.0,results/dev/medrag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=5 + MedRAG's KG,natural,vs MedRAG: gained/lost,43/5,results/dev/medrag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=5 + MedRAG's KG,natural,vs MedRAG: McNemar p,0.0,results/dev/medrag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=5 + MedRAG's KG,balanced,accuracy L3 (%),93.29,results/balanced/medrag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=5 + MedRAG's KG,balanced,accuracy L1 (%),99.13,results/balanced/medrag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=5 + MedRAG's KG,balanced,tokens per patient,3583,results/balanced/medrag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=5 + MedRAG's KG,balanced,"vs RC-RAG (lexical + comparison, k=5): gained/lost",8/7,results/balanced/medrag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=5 + MedRAG's KG,balanced,"vs RC-RAG (lexical + comparison, k=5): McNemar p",1.0,results/balanced/medrag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=5 + MedRAG's KG,balanced,vs MedRAG: gained/lost,30/2,results/balanced/medrag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=5 + MedRAG's KG,balanced,vs MedRAG: McNemar p,0.0,results/balanced/medrag_fixed_ret-tfidf_cases5_use-compare
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + repaired KG,natural,accuracy L3 (%),90.02,results/dev/medrag_fixed_ret-tfidf_cases3_use-compare_kg-repaired
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + repaired KG,natural,accuracy L1 (%),97.28,results/dev/medrag_fixed_ret-tfidf_cases3_use-compare_kg-repaired
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + repaired KG,natural,tokens per patient,3041,results/dev/medrag_fixed_ret-tfidf_cases3_use-compare_kg-repaired
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + repaired KG,natural,"vs Lexical + comparison, k=3: gained/lost",11/8,results/dev/medrag_fixed_ret-tfidf_cases3_use-compare_kg-repaired
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + repaired KG,natural,"vs Lexical + comparison, k=3: McNemar p",0.6476,results/dev/medrag_fixed_ret-tfidf_cases3_use-compare_kg-repaired
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + repaired KG,natural,vs MedRAG: gained/lost,43/8,results/dev/medrag_fixed_ret-tfidf_cases3_use-compare_kg-repaired
+RC-RAG,KG added to RC-RAG,RC-RAG k=3 + repaired KG,natural,vs MedRAG: McNemar p,0.0,results/dev/medrag_fixed_ret-tfidf_cases3_use-compare_kg-repaired
+RC-RAG,KG added to RC-RAG,Diverse candidates + their KG facts,natural,accuracy L3 (%),87.11,results/dev/medrag_fixed_ret-tfidf_sel-distinct_cases5_use-compare_kg-repaired_kgev-candidates
+RC-RAG,KG added to RC-RAG,Diverse candidates + their KG facts,natural,accuracy L1 (%),96.37,results/dev/medrag_fixed_ret-tfidf_sel-distinct_cases5_use-compare_kg-repaired_kgev-candidates
+RC-RAG,KG added to RC-RAG,Diverse candidates + their KG facts,natural,tokens per patient,3872,results/dev/medrag_fixed_ret-tfidf_sel-distinct_cases5_use-compare_kg-repaired_kgev-candidates
+RC-RAG,KG added to RC-RAG,Diverse candidates + their KG facts,natural,vs Diverse candidates (5 diagnoses): gained/lost,14/14,results/dev/medrag_fixed_ret-tfidf_sel-distinct_cases5_use-compare_kg-repaired_kgev-candidates
+RC-RAG,KG added to RC-RAG,Diverse candidates + their KG facts,natural,vs Diverse candidates (5 diagnoses): McNemar p,1.0,results/dev/medrag_fixed_ret-tfidf_sel-distinct_cases5_use-compare_kg-repaired_kgev-candidates
+RC-RAG,KG added to RC-RAG,Diverse candidates + their KG facts,natural,vs MedRAG: gained/lost,30/11,results/dev/medrag_fixed_ret-tfidf_sel-distinct_cases5_use-compare_kg-repaired_kgev-candidates
+RC-RAG,KG added to RC-RAG,Diverse candidates + their KG facts,natural,vs MedRAG: McNemar p,0.0043,results/dev/medrag_fixed_ret-tfidf_sel-distinct_cases5_use-compare_kg-repaired_kgev-candidates
+Retrieval analysis,case retrieval recall,"dense, full record (MedRAG)",natural,R@1,81.1,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"dense, full record (MedRAG)",natural,R@3,87.1,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"dense, full record (MedRAG)",natural,R@5,89.3,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"dense, case text only",natural,R@1,92.4,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"dense, case text only",natural,R@3,97.6,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"dense, case text only",natural,R@5,98.7,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"TF-IDF, case text (RC-RAG)",natural,R@1,96.6,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"TF-IDF, case text (RC-RAG)",natural,R@3,99.1,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"TF-IDF, case text (RC-RAG)",natural,R@5,99.6,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"BM25, case text",natural,R@1,97.3,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"BM25, case text",natural,R@3,99.1,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"BM25, case text",natural,R@5,99.1,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,Jaccard over finding sets,natural,R@1,96.6,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,Jaccard over finding sets,natural,R@3,99.3,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,Jaccard over finding sets,natural,R@5,99.5,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,RRF of dense full record + TF-IDF + Jaccard,natural,R@1,94.0,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,RRF of dense full record + TF-IDF + Jaccard,natural,R@3,98.4,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,RRF of dense full record + TF-IDF + Jaccard,natural,R@5,99.5,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"dense, full record (MedRAG)",balanced,R@1,82.2,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"dense, full record (MedRAG)",balanced,R@3,86.0,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"dense, full record (MedRAG)",balanced,R@5,89.5,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"dense, case text only",balanced,R@1,93.6,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"dense, case text only",balanced,R@3,98.5,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"dense, case text only",balanced,R@5,99.1,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"TF-IDF, case text (RC-RAG)",balanced,R@1,99.1,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"TF-IDF, case text (RC-RAG)",balanced,R@3,99.7,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"TF-IDF, case text (RC-RAG)",balanced,R@5,100.0,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"BM25, case text",balanced,R@1,99.7,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"BM25, case text",balanced,R@3,100.0,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,"BM25, case text",balanced,R@5,100.0,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,Jaccard over finding sets,balanced,R@1,98.5,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,Jaccard over finding sets,balanced,R@3,99.7,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,Jaccard over finding sets,balanced,R@5,100.0,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,RRF of dense full record + TF-IDF + Jaccard,balanced,R@1,97.4,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,RRF of dense full record + TF-IDF + Jaccard,balanced,R@3,99.4,results/retriever_comparison.csv
+Retrieval analysis,case retrieval recall,RRF of dense full record + TF-IDF + Jaccard,balanced,R@5,99.7,results/retriever_comparison.csv
+Retrieval analysis,label copying without an LLM,dense / 1-NN,natural,n,551,results/dev/R0_knn_baseline.csv
+Retrieval analysis,label copying without an LLM,dense / 1-NN,natural,L1,94.19,results/dev/R0_knn_baseline.csv
+Retrieval analysis,label copying without an LLM,dense / 1-NN,natural,L2,93.28,results/dev/R0_knn_baseline.csv
+Retrieval analysis,label copying without an LLM,dense / 1-NN,natural,L3,81.13,results/dev/R0_knn_baseline.csv
+Retrieval analysis,label copying without an LLM,dense / majority of top 3,natural,n,551,results/dev/R0_knn_baseline.csv
+Retrieval analysis,label copying without an LLM,dense / majority of top 3,natural,L1,94.19,results/dev/R0_knn_baseline.csv
+Retrieval analysis,label copying without an LLM,dense / majority of top 3,natural,L2,93.28,results/dev/R0_knn_baseline.csv
+Retrieval analysis,label copying without an LLM,dense / majority of top 3,natural,L3,80.94,results/dev/R0_knn_baseline.csv
+Retrieval analysis,label copying without an LLM,tfidf / 1-NN,natural,n,551,results/dev/R0_knn_baseline.csv
+Retrieval analysis,label copying without an LLM,tfidf / 1-NN,natural,L1,100.0,results/dev/R0_knn_baseline.csv
+Retrieval analysis,label copying without an LLM,tfidf / 1-NN,natural,L2,100.0,results/dev/R0_knn_baseline.csv
+Retrieval analysis,label copying without an LLM,tfidf / 1-NN,natural,L3,96.55,results/dev/R0_knn_baseline.csv
+Retrieval analysis,label copying without an LLM,tfidf / majority of top 3,natural,n,551,results/dev/R0_knn_baseline.csv
+Retrieval analysis,label copying without an LLM,tfidf / majority of top 3,natural,L1,100.0,results/dev/R0_knn_baseline.csv
+Retrieval analysis,label copying without an LLM,tfidf / majority of top 3,natural,L2,100.0,results/dev/R0_knn_baseline.csv
+Retrieval analysis,label copying without an LLM,tfidf / majority of top 3,natural,L3,96.73,results/dev/R0_knn_baseline.csv
+Retrieval analysis,errors by top retrieved case,LLM-only,natural,errors,142,results/dev/llm_fixed
+Retrieval analysis,errors by top retrieved case,Naive RAG,natural,errors,98,results/dev/rag_fixed
+Retrieval analysis,errors by top retrieved case,Naive RAG,natural,top_case_wrong,52,results/dev/rag_fixed
+Retrieval analysis,errors by top retrieved case,Naive RAG,natural,top_case_right,46,results/dev/rag_fixed
+Retrieval analysis,errors by top retrieved case,MedRAG,natural,errors,90,results/dev/medrag_fixed
+Retrieval analysis,errors by top retrieved case,MedRAG,natural,top_case_wrong,42,results/dev/medrag_fixed
+Retrieval analysis,errors by top retrieved case,MedRAG,natural,top_case_right,48,results/dev/medrag_fixed
+Retrieval analysis,errors by top retrieved case,"Comparison, dense retrieval (3 cases)",natural,errors,85,results/dev/rag_fixed_cases3_use-compare
+Retrieval analysis,errors by top retrieved case,"Comparison, dense retrieval (3 cases)",natural,top_case_wrong,43,results/dev/rag_fixed_cases3_use-compare
+Retrieval analysis,errors by top retrieved case,"Comparison, dense retrieval (3 cases)",natural,top_case_right,42,results/dev/rag_fixed_cases3_use-compare
+Retrieval analysis,errors by top retrieved case,Lexical retrieval (1 case),natural,errors,70,results/dev/rag_fixed_ret-tfidf
+Retrieval analysis,errors by top retrieved case,Lexical retrieval (1 case),natural,top_case_wrong,11,results/dev/rag_fixed_ret-tfidf
+Retrieval analysis,errors by top retrieved case,Lexical retrieval (1 case),natural,top_case_right,59,results/dev/rag_fixed_ret-tfidf
+Retrieval analysis,errors by top retrieved case,"RC-RAG (lexical + comparison, k=5)",natural,errors,53,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+Retrieval analysis,errors by top retrieved case,"RC-RAG (lexical + comparison, k=5)",natural,top_case_wrong,9,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+Retrieval analysis,errors by top retrieved case,"RC-RAG (lexical + comparison, k=5)",natural,top_case_right,44,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+Retrieval analysis,errors by top retrieved case,"RC-RAG (lexical + comparison, k=5)",natural,all_five_cases_right,30,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+Retrieval analysis,errors by top retrieved case,"RC-RAG (lexical + comparison, k=5)",natural,rescued_of_top_case_wrong,10/19,results/dev/rag_fixed_ret-tfidf_cases5_use-compare
+Symptom2Disease,main results,LLM-only,test (350),n,350,results/symptom2disease/llm
+Symptom2Disease,main results,LLM-only,test (350),accuracy,67.14,results/symptom2disease/llm
+Symptom2Disease,main results,LLM-only,test (350),tokens_per_patient,1449,results/symptom2disease/llm
+Symptom2Disease,main results,LLM-only,test (350),vs_naive_rag_gained/lost,5/74,results/symptom2disease/llm
+Symptom2Disease,main results,LLM-only,test (350),vs_naive_rag_p,0.0,results/symptom2disease/llm
+Symptom2Disease,main results,Naive RAG (dense),test (350),n,350,results/symptom2disease/rag-dense
+Symptom2Disease,main results,Naive RAG (dense),test (350),accuracy,86.86,results/symptom2disease/rag-dense
+Symptom2Disease,main results,Naive RAG (dense),test (350),tokens_per_patient,1483,results/symptom2disease/rag-dense
+Symptom2Disease,main results,Naive RAG (dense),test (350),err_top_wrong,14,results/symptom2disease/rag-dense
+Symptom2Disease,main results,Naive RAG (dense),test (350),err_top_right,32,results/symptom2disease/rag-dense
+Symptom2Disease,main results,"Lexical RAG (TF-IDF, 1 case)",test (350),n,350,results/symptom2disease/rag-tfidf
+Symptom2Disease,main results,"Lexical RAG (TF-IDF, 1 case)",test (350),accuracy,84.57,results/symptom2disease/rag-tfidf
+Symptom2Disease,main results,"Lexical RAG (TF-IDF, 1 case)",test (350),tokens_per_patient,1496,results/symptom2disease/rag-tfidf
+Symptom2Disease,main results,"Lexical RAG (TF-IDF, 1 case)",test (350),vs_naive_rag_gained/lost,8/16,results/symptom2disease/rag-tfidf
+Symptom2Disease,main results,"Lexical RAG (TF-IDF, 1 case)",test (350),vs_naive_rag_p,0.1516,results/symptom2disease/rag-tfidf
+Symptom2Disease,main results,"Lexical RAG (TF-IDF, 1 case)",test (350),err_top_wrong,22,results/symptom2disease/rag-tfidf
+Symptom2Disease,main results,"Lexical RAG (TF-IDF, 1 case)",test (350),err_top_right,32,results/symptom2disease/rag-tfidf
+Symptom2Disease,main results,"RC-RAG (TF-IDF, compare 5)",test (350),n,350,results/symptom2disease/rc-rag
+Symptom2Disease,main results,"RC-RAG (TF-IDF, compare 5)",test (350),accuracy,86.57,results/symptom2disease/rc-rag
+Symptom2Disease,main results,"RC-RAG (TF-IDF, compare 5)",test (350),tokens_per_patient,1758,results/symptom2disease/rc-rag
+Symptom2Disease,main results,"RC-RAG (TF-IDF, compare 5)",test (350),vs_naive_rag_gained/lost,13/14,results/symptom2disease/rc-rag
+Symptom2Disease,main results,"RC-RAG (TF-IDF, compare 5)",test (350),vs_naive_rag_p,1.0,results/symptom2disease/rc-rag
+Symptom2Disease,main results,"RC-RAG (TF-IDF, compare 5)",test (350),vs_lexical_rag_gained/lost,15/8,results/symptom2disease/rc-rag
+Symptom2Disease,main results,"RC-RAG (TF-IDF, compare 5)",test (350),vs_lexical_rag_p,0.21,results/symptom2disease/rc-rag
+Symptom2Disease,main results,"RC-RAG (TF-IDF, compare 5)",test (350),err_top_wrong,16,results/symptom2disease/rc-rag
+Symptom2Disease,main results,"RC-RAG (TF-IDF, compare 5)",test (350),err_top_right,31,results/symptom2disease/rc-rag
+Symptom2Disease,main results,"RC-RAG (TF-IDF, compare 5)",test (350),rescued,25,results/symptom2disease/rc-rag
+Symptom2Disease,main results,"RC-RAG (TF-IDF, compare 5)",test (350),top_wrong,41,results/symptom2disease/rc-rag
+Symptom2Disease,case retrieval recall,dense,test (350),R@1,94.3,results/symptom2disease/recall.json
+Symptom2Disease,case retrieval recall,dense,test (350),R@3,96.9,results/symptom2disease/recall.json
+Symptom2Disease,case retrieval recall,dense,test (350),R@5,97.4,results/symptom2disease/recall.json
+Symptom2Disease,case retrieval recall,dense,test (350),vote@5,92.3,results/symptom2disease/recall.json
+Symptom2Disease,case retrieval recall,tfidf,test (350),R@1,88.3,results/symptom2disease/recall.json
+Symptom2Disease,case retrieval recall,tfidf,test (350),R@3,94.0,results/symptom2disease/recall.json
+Symptom2Disease,case retrieval recall,tfidf,test (350),R@5,96.6,results/symptom2disease/recall.json
+Symptom2Disease,case retrieval recall,tfidf,test (350),vote@5,86.3,results/symptom2disease/recall.json
+Symptom2Disease,data,split,-,pool patients,715,results/symptom2disease/split.json
+Symptom2Disease,data,split,-,test patients,350,results/symptom2disease/split.json
+Symptom2Disease,data,split,-,diagnoses,22,results/symptom2disease/split.json
+Symptom2Disease,data,split,-,near-duplicate groups (cos >= 0.9),29,results/symptom2disease/split.json
+Symptom2Disease,data,split,-,max test-pool cosine,0.897,results/symptom2disease/split.json

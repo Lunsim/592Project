@@ -1,0 +1,13 @@
+split,retriever,R@1,R@3,R@5
+natural,"dense, full record (MedRAG)",81.1,87.1,89.3
+natural,"dense, case text only",92.4,97.6,98.7
+natural,"TF-IDF, case text (RC-RAG)",96.6,99.1,99.6
+natural,"BM25, case text",97.3,99.1,99.1
+natural,Jaccard over finding sets,96.6,99.3,99.5
+natural,RRF of dense full record + TF-IDF + Jaccard,94.0,98.4,99.5
+balanced,"dense, full record (MedRAG)",82.2,86.0,89.5
+balanced,"dense, case text only",93.6,98.5,99.1
+balanced,"TF-IDF, case text (RC-RAG)",99.1,99.7,100.0
+balanced,"BM25, case text",99.7,100.0,100.0
+balanced,Jaccard over finding sets,98.5,99.7,100.0
+balanced,RRF of dense full record + TF-IDF + Jaccard,97.4,99.4,99.7
